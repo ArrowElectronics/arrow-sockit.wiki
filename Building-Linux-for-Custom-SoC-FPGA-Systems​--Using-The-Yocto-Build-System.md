@@ -1,6 +1,8 @@
-Overview words here
+# Overview
 
-Add yocto or sockit board image here
+Welcome to the Arrow Electronics wiki site. These pages are dedicated to instructing the reader on how to publish a Linux build System for their custom Intel SoC FPGA based design. Yocto is well suited to providing a deterministic, repeatable build system. 
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/yp-how-it-works-new-diagram.png" width="500" />
 
 # Table of Contents
 1. [Introduction to Yocto](#introduction-to-yocto)  
