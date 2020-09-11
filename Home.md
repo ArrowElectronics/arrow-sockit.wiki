@@ -1,6 +1,5 @@
 # Overview
-
-Welcome to the Arrow Electronics wiki site. These pages are dedicated to instructing the reader on how to publish a Linux build System for their custom Intel SoC FPGA based design. Yocto is well suited to providing a deterministic, repeatable build system. 
+Welcome to the Arrow Electronics wiki site. These pages are dedicated to instructing the reader on how to publish a Linux build System for their custom Intel&reg; SoC FPGA based design. Yocto is well suited to providing a deterministic, repeatable build system. 
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/yp-how-it-works-new-diagram.png" width="500" />
 
@@ -22,4 +21,6 @@ The Yocto Project is an open source collaboration project that helps developers 
 The project provides a standard to delivering hardware support and software stacks, allowing the interchange of software configurations and builds. The tools allow users to build and support customizations for multiple hardware platforms and software stacks in a maintainable and scalable way.
 
 Historically the project grew from, and works with the OpenEmbedded Project which is where the build system and some of the meta-data are derived.
+
+# Initial Setup
 
