@@ -3,7 +3,7 @@ Overview words here
 Add yocto or sockit board image here
 
 # Table of Contents
-1. [Introduction](#introduction)  
+1. [Introduction to Yocto](#introduction-to-yocto)  
 2. [Initial Setup](#initial-setup)
 3. [Create a Custom Board Layer](#create-a-custom-board-layer)
 4. [Final Setup](#final-setup)
@@ -13,4 +13,10 @@ Add yocto or sockit board image here
 8. [Useful Commands](useful-commands)
 9. [Additional Learning](additional-learning)
 
-## Introduction
+## Introduction to Yocto
+
+The Yocto Project is an open source collaboration project that helps developers create custom Linux-based systems for embedded products, regardless of the hardware architecture. The project provides a flexible set of tools and a space where embedded developers worldwide can share technologies, software stacks, configurations and best practices which can be used to create tailored Linux images for embedded devices.
+
+The project provides a standard to delivering hardware support and software stacks, allowing the interchange of software configurations and builds. The tools allow users to build and support customizations for multiple hardware platforms and software stacks in a maintainable and scalable way.
+
+Historically the project grew from, and works with the OpenEmbedded Project which is where the build system and some of the meta-data are derived.
