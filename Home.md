@@ -14,7 +14,7 @@ Welcome to the Arrow Electronics wiki site. These pages are dedicated to instruc
 8. [Useful Commands](useful-commands)
 9. [Additional Learning](additional-learning)
 10. [SoCKit HW Lab](sockit-hw-lab)
-11. [my dummy link](my-dummy-link)
+
 
 ## Introduction to Yocto
 
