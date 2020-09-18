@@ -13,6 +13,7 @@ Welcome to the Arrow Electronics wiki site. These pages are dedicated to instruc
 7. [Debugging the Build](debugging-the-build)
 8. [Useful Commands](useful-commands)
 9. [Additional Learning](additional-learning)
+10. [SoCKit HW Lab](sockit-hw-lab)
 
 ## Introduction to Yocto
 
