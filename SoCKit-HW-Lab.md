@@ -1,10 +1,10 @@
 # Agenda
 
 1. [Introduction and Workshop Objectives](#introduction-and-workshop-objectives)  
-2. [System Architecture Overview](#sys-arch-overview)  
-3. [System Design Overview](#sys-design-overview)  
-4. [System Tool Flow](#sys-tool-flow) [LAB]  
-5. [Cyclone V SoCKit Overview](#cycloneV-sockit-overview)  
+2. [System Architecture Overview](#System-Architecture-Overview)  
+3. [System Design Overview](#System-Design-Overview)  
+4. [System Tool Flow](#system-tool-flow) [LAB]  
+5. [Cyclone V SoCKit Overview](#cyclone-V-sockit-overview)  
 6. [Hardware Debug](#hardware-debug) [LAB]  
 7. [Next Steps](#next-steps)  
 
