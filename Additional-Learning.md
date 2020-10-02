@@ -1,4 +1,4 @@
-# Resources helpful with Linux development using the Yocto Project
+## Resources helpful with Linux development using the Yocto Project
 
 
 ### 1. The [Yocto Project Home Page](https://www.yoctoproject.org/) is the starting point for a wealth of information.  
