@@ -51,7 +51,7 @@ Quartus install: https://fpgasoftware.intel.com/19.1/?edition=lite&platform=wind
 SoCKit Lab Files: 
 
 •	Create the folder C:\Intel PSG_trn on your PC.
-•	Click on the following link to download SoCKIT_Materials_19.1.zip
+•	Click on the following link to download [SoCKIT_Materials_19.1.zip](https://github.com/ArrowElectronics/arrow-sockit/blob/master/SoCKIT_Materials_16.0.zip)
 •	Save it to C:\Intel PSG_trn on your PC
 •	Extract the SoCKIT_Materials_19.1.zip file to the default folder shown below.
 •	The C:\Intel PSG_trn directory should now look like this:
