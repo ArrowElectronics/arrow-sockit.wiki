@@ -2,10 +2,10 @@
 - [Overview](#Overview)  
 - [Getting Started](#Getting-Started)
 - [Lab 1: Examining Architecture of GHRD](Lab-1-Examining-Architecture-of-GHRD)
-- [Lab 2: Create Quartus Project](#Lab-2)
-- [Lab 3: Platform Designer](#Lab-3)
-- [Lab 4: Pin Assignments](#Lab-4)
-- [Lab 5: Validate With System Console](#Lab-5)
+- [Lab 2: Create Quartus Project](Lab-2-Create-Quartus-Project)
+- [Lab 3: Platform Designer](#Lab-3-Platform-Designer)
+- [Lab 4: Pin Assignments](#Lab-4-Pin-Assignments)
+- [Lab 5: Validate With System Console](#Lab-5-Validate-With-System-Console)
 
 ### Hardware Module Summary
 The Hardware labs are based on completing the Golden Hardware Reference Design (GHRD) that is provided with the SoCKit. This is a summary of the modules:
