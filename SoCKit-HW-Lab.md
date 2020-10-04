@@ -57,4 +57,4 @@ If it is not already installed on your computer go to this link to download. Not
   - Extract the SoCKIT_Materials_19.1.zip file to the default folder shown below.
   - The C:\Intel PSG_trn directory should now look like this:  
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/SockitInstallDir16.0.png" width="500"/>   
-
+1.4	Get the Cyclone V SoCKit ready for the Labs 
