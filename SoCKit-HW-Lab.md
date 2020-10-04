@@ -25,6 +25,12 @@ The diagram below shows three main areas of transfer from the hardware to softwa
   2. The .svd file that describes the FPGA peripherals and is used by the DS-5 register function
   3. The sopcinfo file that describes all of the HPS devices selected in Platform Designer and also those custom peripherals added in the FPGA. These are used to build a device tree. The device tree is used by the Linux kernel to determine which device drivers to load at boot time.
 
+# Table of Contents
+1. [Introduction](#introduction)  
+2. [Developer Resources](#developer-resources)
+3. [Reference Designs](#reference-designs)
+4. [Terms of Use](#terms-of-use)
+
 ### Hardware Module Summary
 The Hardware labs are based on completing the Golden Hardware Reference Design (GHRD) that is provided with the SoCKit. This is a summary of the modules:
   - Module 1: Items needed to get started
