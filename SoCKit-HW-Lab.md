@@ -46,6 +46,13 @@ The diagram below shows three main areas of transfer from the hardware to softwa
   3. The sopcinfo file that describes all of the HPS devices selected in Platform Designer and also those custom peripherals added in the FPGA. These are used to build a device tree. The device tree is used by the Linux kernel to determine which device drivers to load at boot time.
 
 ## Getting Started
-Get the stuff in stalled
+Sockit: https://www.arrow.com/en/products/sockit/arrow-development-tools
+Quartus install: https://fpgasoftware.intel.com/19.1/?edition=lite&platform=windows
+SoCKit Lab Files: 
 
+•	Create the folder C:\Intel PSG_trn on your PC.
+•	Click on the following link to download SoCKIT_Materials_19.1.zip
+•	Save it to C:\Intel PSG_trn on your PC
+•	Extract the SoCKIT_Materials_19.1.zip file to the default folder shown below.
+•	The C:\Intel PSG_trn directory should now look like this:
 
