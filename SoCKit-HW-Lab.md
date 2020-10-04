@@ -1,7 +1,7 @@
 ## Table of Contents
 - [Overview](#Overview)  
 - [Getting Started](#Getting-Started)
-- [Lab 1: Examining Architecture of GHRD](Lab-1)
+- [Lab 1: Examining Architecture of GHRD](Lab-1:-Examining)
 - [Lab 2: Create Quartus Project](#Lab-2)
 - [Lab 3: Platform Designer](#Lab-3)
 - [Lab 4: Pin Assignments](#Lab-4)
