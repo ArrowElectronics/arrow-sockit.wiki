@@ -1,3 +1,23 @@
+## Table of Contents
+- [Overview](#Overview)  
+- [Getting Started](#Getting-Started)
+- [Lab 1: Examining Architecture of GHRD](#Lab-1:-Examining-Architecture-of-GHRD)
+- [Lab 2: Create Quartus Project](#Lab-2)
+- [Lab 3: Platform Designer](#Lab-3)
+- [Lab 4: Pin Assignments](#Lab-4)
+- [Lab 5: Validate With System Console](#Lab-5)
+
+### Hardware Module Summary
+The Hardware labs are based on completing the Golden Hardware Reference Design (GHRD) that is provided with the SoCKit. This is a summary of the modules:
+  - Module 1: Items needed to get started
+  - Module 2: Examines the architecture of the GHRD
+  - Module 3: Use Quartus Prime to create a Quartus Prime project
+  - Module 4: 
+    - Utilize Platform Designer to build your HPS based SoC system complete with a set of HPS peripherals to interface to the peripherals on the SoCKit. 
+    - Create a custom set of FPGA peripherals to interface to the HPS that also interface to peripherals on the SoCKit.
+  - Module 5: Complete the Quartus Prime project by including pin assignments and timing constraints for the HPS and FPGA peripherals that were instantiated in Platform Designer.
+  - Module 6: Validate the peripherals created in the FPGA using system console.
+
 ## Overview
 
 The Intel PSG SoC combines a Hard Processing System (HPS) and an FPGA on a single device.  The HPS has dual core ARM Cortex-A9 MPUs and a host of peripherals such as DDR3 controllers, Ethernet MACs, SPI controllers and many more.  
@@ -25,20 +45,5 @@ The diagram below shows three main areas of transfer from the hardware to softwa
   2. The .svd file that describes the FPGA peripherals and is used by the DS-5 register function
   3. The sopcinfo file that describes all of the HPS devices selected in Platform Designer and also those custom peripherals added in the FPGA. These are used to build a device tree. The device tree is used by the Linux kernel to determine which device drivers to load at boot time.
 
-# Table of Contents
-1. [Introduction](#introduction)  
-2. [Developer Resources](#developer-resources)
-3. [Reference Designs](#reference-designs)
-4. [Terms of Use](#terms-of-use)
-
-### Hardware Module Summary
-The Hardware labs are based on completing the Golden Hardware Reference Design (GHRD) that is provided with the SoCKit. This is a summary of the modules:
-  - Module 1: Items needed to get started
-  - Module 2: Examines the architecture of the GHRD
-  - Module 3: Use Quartus Prime to create a Quartus Prime project
-  - Module 4: 
-    - Utilize Platform Designer to build your HPS based SoC system complete with a set of HPS peripherals to interface to the peripherals on the SoCKit. 
-    - Create a custom set of FPGA peripherals to interface to the HPS that also interface to peripherals on the SoCKit.
-  - Module 5: Complete the Quartus Prime project by including pin assignments and timing constraints for the HPS and FPGA peripherals that were instantiated in Platform Designer.
-  - Module 6: Validate the peripherals created in the FPGA using system console.
-
+## Getting Started
+Get the stuff in stalled
