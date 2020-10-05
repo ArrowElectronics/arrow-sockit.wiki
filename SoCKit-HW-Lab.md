@@ -49,7 +49,7 @@ The diagram below shows three main areas of transfer from the hardware to softwa
 - Acquire the SocKit:  
 If you don't already have a SocKit it can be purchased from Arrow here: [Arrow's SocKit](https://www.arrow.com/en/products/sockit/arrow-development-tools)  
 - This lab uses Quartus Lite version 19.1.   
-If it is not already installed on your computer go to this link to download. Note that there is no cost for this version. [Quartus Lite 19.1](https://fpgasoftware.intel.com/19.1/?edition=lite&platform=windows)  
+If it is not already installed on your computer go to this link to download: [Quartus Lite 19.1](https://fpgasoftware.intel.com/19.1/?edition=lite&platform=windows). Note that there is no cost for this version.   
 - Install SoCKit Lab Files:   
   - Create the folder C:\Intel PSG_trn on your PC
   - Download the lab files by following this link and selecting the Download button: [SoCKIT_Materials_19.1.zip](https://github.com/ArrowElectronics/arrow-sockit/blob/master/SoCKIT_Materials_16.0.zip)
@@ -57,21 +57,27 @@ If it is not already installed on your computer go to this link to download. Not
   - Extract the SoCKIT_Materials_19.1.zip file to the default folder shown below.
   - The C:\Intel PSG_trn directory should now look like this:  
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/SockitInstallDir16.0.png" width="500"/>   
-1.4	Get the Cyclone V SoCKit ready for the Labs 
-Please connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
-•	Connect the micro or mini (Rev E) USB cable to the USB host connector on your laptop and to the USB Blaster II connector on the SoCKit.
-•	Connect the Power Supply to the Power connector on the SoCKit.  Do not power on the board at this time.
+
+## Get the Cyclone V SoCKit ready for the Labs  
+Connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
+  - Connect the micro or mini (Rev E) USB cable to the USB host connector on your laptop and to the USB Blaster II connector on the SoCKit.
+  - Connect the Power Supply to the Power connector on the SoCKit.  Do not power on the board at this time.
 There are a few jumpers that require configuring before proceeding with the labs.
-•	BOOTSEL[2..0] jumpers.  These should be configured as "100" to select boot from SD card 3.3V
- •	CLKSEL[1..0] jumpers.  These should be configured as "00" for the slowest HPS peripheral clock speed option.
-Please ensure that the jumpers are configured as indicated below.
+  - BOOTSEL[2..0] jumpers.  These should be configured as "100" to select boot from SD card 3.3V   
+  - CLKSEL[1..0] jumpers.  These should be configured as "00" for the slowest HPS peripheral clock speed option.
+
+Ensure that the jumpers are configured as indicated below.
 Modify the default MSEL bit settings.  The board needs to be set to configure in the FPPx32, fast, compressed mode. This will allow u-boot to configure the FPGA.
 
-•	SW6 is located on the bottom side of the SoCKit. 
-•	Please change MSEL[0:4] to 01010.
+  - SW6 is located on the bottom side of the SoCKit. 
+  - Please change MSEL[0:4] to 01010.
 Verify that the JTAG chain is correctly configured. The JTAG chain switch is located to the right of the green audio connector. 
-•	HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).
+  - HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).
+
 1.5	Install the USB Blaster II Device Driver (Complete if you didn’t install with Quartus Prime in section 1.2)
+
+3.1. Installing the Intel FPGA Download Cable Driver on Windows
+
 •	Turn your SoCKit on by pressing the red power button next to the power connector. 
 •	Open a NIOS II 19.1 Command Shell, select   -> All Programs -> Intel PSG 19.1.0.211 Lite Edition -> NIOS II EDS 19.1.0.211  -> NIOS II 19.1 Command Shell
 •	 Type jtagconfig at the prompt and press enter.
