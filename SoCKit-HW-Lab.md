@@ -60,19 +60,27 @@ If it is not already installed on your computer go to this link to download: [Qu
 
 ## Get the Cyclone V SoCKit ready for the Labs  
 Connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/Sockit.jpg" width="500"/>   
+
   - Connect the micro or mini (Rev E) USB cable to the USB host connector on your laptop and to the USB Blaster II connector on the SoCKit.
   - Connect the Power Supply to the Power connector on the SoCKit.  Do not power on the board at this time.
+
 There are a few jumpers that require configuring before proceeding with the labs.
   - BOOTSEL[2..0] jumpers.  These should be configured as "100" to select boot from SD card 3.3V   
   - CLKSEL[1..0] jumpers.  These should be configured as "00" for the slowest HPS peripheral clock speed option.
 
 Ensure that the jumpers are configured as indicated below.
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/KitJumpers.jpg" width="500"/>   
+
 Modify the default MSEL bit settings.  The board needs to be set to configure in the FPPx32, fast, compressed mode. This will allow u-boot to configure the FPGA.
 
   - SW6 is located on the bottom side of the SoCKit. 
   - Please change MSEL[0:4] to 01010.
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/Switch6.jpg" width="500"/>   
+
 Verify that the JTAG chain is correctly configured. The JTAG chain switch is located to the right of the green audio connector. 
   - HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/SockitInstallDir16.0.png" width="500"/>   
 
 1.5	Install the USB Blaster II Device Driver (Complete if you didn’t install with Quartus Prime in section 1.2)
 
