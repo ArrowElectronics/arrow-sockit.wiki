@@ -68,13 +68,15 @@ Modify the default MSEL bit settings.  The board needs to be set to configure in
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/Switch6.jpg" width="200"/>   
 
 Verify that the JTAG chain is correctly configured. The JTAG chain switch is located to the right of the green audio connector. 
-  - HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).
-   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/SockitInstallDir16.0.png" width="500"/>   
+  - HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).  
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/SW4.jpg" width="500"/>   
 
 ## Verify the USB Blaster II Device Driver is Installed  
 
   - Turn your SoCKit on by pressing the red power button next to the power connector. 
-  - Open a NIOS II 19.1 Command Shell, select   -> All Programs -> Intel PSG 19.1.0.211 Lite Edition -> NIOS II EDS 19.1.0.211  -> NIOS II 19.1 Command Shell
-  - Type jtagconfig at the prompt and press enter.
-  - If the jtagconfig command fails (“No JTAG hardware available”message), then the driver is not installed.
-  - Follow the steps in this document to install the driver [USB BlasterInstall] (https://github.com/ArrowElectronics/arrow-sockit/blob/master/USB_BlasterInstall.jpg). Go to section 3.1. Installing the Intel FPGA Download Cable Driver on Windows.
+  - Open a NIOS II 19.1 Command Shell  
+Select the Windows Start button then go to: Intel PSG 19.1.0.211 Lite Edition -> NIOS II EDS 19.1.0.211 -> NIOS II 19.1 Command Shell  
+  - Type jtagconfig at the prompt and press enter.  
+  - If the jtagconfig command fails (“No JTAG hardware available”message), then the driver is not installed.  
+  - Follow the steps in this document to install the driver [USB BlasterInstall](https://github.com/ArrowElectronics/arrow-sockit/blob/master/USB_BlasterInstall.jpg). Go to section **3.1. Installing the Intel FPGA Download Cable Driver on Windows**.  
+
