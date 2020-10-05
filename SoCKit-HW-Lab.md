@@ -4,13 +4,8 @@
 - [Lab 1: Examining Architecture of GHRD](Lab-1-Examining-Architecture-of-GHRD)
 - [Lab 2: Create Quartus Project](Lab-2-Create-Quartus-Project)
 - [Lab 3: Platform Designer](Lab-3-Platform-Designer)
-- [Lab 4: Pin Assignments](Lab-4-Pin-Assignments)
+- [Lab 4: Pin Assignments and timing constraints](Lab-4-Pin-Assignments-Constraints)
 - [Lab 5: Validate With System Console](Lab-5-Validate-With-System-Console)
-
-
-  - Module 5: Complete the Quartus Prime project by including pin assignments and timing constraints for the HPS and FPGA peripherals that were instantiated in Platform Designer.
-  - Module 6: Validate the peripherals created in the FPGA using system console.
-
 
 ## Overview
 
