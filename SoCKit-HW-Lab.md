@@ -7,16 +7,12 @@
 - [Lab 4: Pin Assignments](#Lab-4-Pin-Assignments)
 - [Lab 5: Validate With System Console](#Lab-5-Validate-With-System-Console)
 
-### Hardware Module Summary
-The Hardware labs are based on completing the Golden Hardware Reference Design (GHRD) that is provided with the SoCKit. This is a summary of the modules:
-  - Module 1: Items needed to get started
-  - Module 2: Examines the architecture of the GHRD
-  - Module 3: Use Quartus Prime to create a Quartus Prime project
-  - Module 4: 
-    - Utilize Platform Designer to build your HPS based SoC system complete with a set of HPS peripherals to interface to the peripherals on the SoCKit. 
-    - Create a custom set of FPGA peripherals to interface to the HPS that also interface to peripherals on the SoCKit.
+
   - Module 5: Complete the Quartus Prime project by including pin assignments and timing constraints for the HPS and FPGA peripherals that were instantiated in Platform Designer.
   - Module 6: Validate the peripherals created in the FPGA using system console.
+
+    - Utilize Platform Designer to build your HPS based SoC system complete with a set of HPS peripherals to interface to the peripherals on the SoCKit. 
+    - Create a custom set of FPGA peripherals to interface to the HPS that also interface to peripherals on the SoCKit.
 
 ## Overview
 
