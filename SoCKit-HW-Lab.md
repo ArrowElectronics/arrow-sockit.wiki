@@ -11,8 +11,6 @@
   - Module 5: Complete the Quartus Prime project by including pin assignments and timing constraints for the HPS and FPGA peripherals that were instantiated in Platform Designer.
   - Module 6: Validate the peripherals created in the FPGA using system console.
 
-    - Utilize Platform Designer to build your HPS based SoC system complete with a set of HPS peripherals to interface to the peripherals on the SoCKit. 
-    - Create a custom set of FPGA peripherals to interface to the HPS that also interface to peripherals on the SoCKit.
 
 ## Overview
 
