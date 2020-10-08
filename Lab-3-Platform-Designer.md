@@ -2,7 +2,9 @@ From the Tools menu, select " Platform Designer".  There may be a slight delay w
 
 Open the File named soc_system.Platform Designer
 
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_1.jpg" width="1000"/>   
  
+
 There will be various components that are already included in the Platform Designer system, while others will need to be built.
 4.2	Build the Platform Designer System 
 The first component that you will verify and change is the HPS (Hard Processor System).    
