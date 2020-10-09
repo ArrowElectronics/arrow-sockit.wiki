@@ -28,3 +28,10 @@ Historically the project grew from, and works with the OpenEmbedded Project whic
 
 git clones etc - take from shell script
 
+# Final Setup
+
+	c. add the meta-myboard layer to build/conf/bblayers.conf
+	d. set MACHINE to myboard in build/conf/local.conf
+	e. set default kernel version in build/conf/local.conf
+	f. enable systemd services in build/conf/local.conf
+
