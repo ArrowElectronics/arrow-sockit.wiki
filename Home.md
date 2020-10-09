@@ -26,3 +26,5 @@ Historically the project grew from, and works with the OpenEmbedded Project whic
 
 # Initial Setup
 
+git clones etc - take from shell script
+
