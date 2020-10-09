@@ -28,35 +28,36 @@ The Hard Processor System (HPS) consists of the dual ARM Cortex A9 with various 
 
   - We will now configure the HPS with the correct pin multiplexing for the peripherals to accommodate the interfaces on the SoCKit. This process will also include configuring the clocks, the Multiport Memory Controller, the three high speed ports: HPS to the FPGA, FPGA to HPS and FPGA to Multiport Memory Controller and various other settings. For complete details please refer to the _Cyclone V Device Handbook, Volume 3: Hard Processor System Technical Reference Manual_.  
 
-Please note that there are multiple tabs for: **FPGA Interfaces**, **Peripheral Pins**, **HPS Clocks** and under the **SDRAM **tab there are sub-tabs that are used to configure the HPS, as shown here.
+Please note that there are multiple tabs for: **FPGA Interfaces**, **Peripheral Pins**, **HPS Clocks** and under the **SDRAM **tab there are sub-tabs that are used to configure the HPS, as shown here.  
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_4.jpg" width="500"/>   
 
 ### Configure the FPGA Interfaces for the HPS
+
 Under the **FPGA Interfaces** tab, there are various options in the **General, AXI Bridges, FPGA to HPS SDRAM, Resets, DMA Peripheral Request**, and **Interrupts **sections.     
 In the General section, verify that the following options are all disabled (unchecked) as shown.  
-•	Enable MPU standby and event signals  
-•	Enable general purpose signals  
-•	Enable Debug APB interface  
-•	Enable FPGA Cross Trigger Interface  
-•	Enable FPGA Trace Port Interface Unit  
-•	Enable FPGA Trace Port Alternate FPGA Interface  
-•	Enable boot from fpga signals  
-•	Enable HGPLI Interface  
+  - Enable MPU standby and event signals  
+  - Enable general purpose signals  
+  - Enable Debug APB interface  
+  - Enable FPGA Cross Trigger Interface  
+  - Enable FPGA Trace Port Interface Unit  
+  - Enable FPGA Trace Port Alternate FPGA Interface  
+  - Enable boot from fpga signals  
+  - Enable HGPLI Interface  
 
 Verify that only the **Enable System Trace Macrocell Hardware events** option is enabled as shown in the figure below.  
 
 Explanation of options:  
 
-•	Enable MPU standby and event signals - Enables signals used to indicate if the microprocessor is in standby mode to the FPGA and can wake up an MPCore processor from a Wait For Event (WFE) state.  
-•	Enable general purpose signals - Enables a pair of 32-bit unidirectional general purpose interfaces between the FPGA and the FPGA Manager in the HPS.  
-   o	The FPGA Manager is used to configure the FPGA, mimics passive parallel 32-bit configuration, Partial Reconfiguration, Compressed FPGA configuration images, AES encrypted configuration images, monitors the configuration-related signals, provides 32 general purpose inputs and outputs to the FPGA.  
-•	Debug APB interface - Enables debug interface to the FPGA, allowing access to debug components in the HPS.  
-•	Enable System Trace Macrocell hardware events - Enables System Trace Macrocell (STM) hardware events, allowing logic inside the FPGA to insert messages into the trace stream.  
-•	Enable FPGA Cross Trigger Interface - Enables the cross trigger interface (CTI), which allows trigger sources and sinks to interface with the embedded cross trigger (ECT).  
-•	Enable FPGA Trace Port Interface Unit - Enables an interface between the trace port interface unit (TPIU) and logic in the FPGA. The TPIU is a bridge between on-chip trace sources and a trace port.  
-•	Enable boot from FPGA ready - Enables an input to the HPS indicating whether a preloader is available in on-chip RAM. If the input is asserted, a preloader image is ready at memory location 0.  
-•	Enable boot from FPGA on failure - Enables an input to the HPS indicating whether a fallback preloader is available in on-chip RAM. If the input is asserted, a fallback preloader image is ready at memory location 0. The fallback preloader is to be used only if the HPS boot ROM does not find a valid preloader image in the selected flash memory device.  
-•	Enable HLGPI Interface - This will instantiate 14 general purpose DDR inputs. If you check these signals will be available in the HPS IO conduit in Platform Designer and are at same IO voltage as the DDR interface.  Please refer to the Pin Connection Guidelines.  
+  - Enable MPU standby and event signals - Enables signals used to indicate if the microprocessor is in standby mode to the FPGA and can wake up an MPCore processor from a Wait For Event (WFE) state.  
+  - Enable general purpose signals - Enables a pair of 32-bit unidirectional general purpose interfaces between the FPGA and the FPGA Manager in the HPS.  
+    - The FPGA Manager is used to configure the FPGA, mimics passive parallel 32-bit configuration, Partial Reconfiguration, Compressed FPGA configuration images, AES encrypted configuration images, monitors the configuration-related signals, provides 32 general purpose inputs and outputs to the FPGA.  
+  - Debug APB interface - Enables debug interface to the FPGA, allowing access to debug components in the HPS.  
+  - Enable System Trace Macrocell hardware events - Enables System Trace Macrocell (STM) hardware events, allowing logic inside the FPGA to insert messages into the trace stream.  
+  - Enable FPGA Cross Trigger Interface - Enables the cross trigger interface (CTI), which allows trigger sources and sinks to interface with the embedded cross trigger (ECT).  
+  - Enable FPGA Trace Port Interface Unit - Enables an interface between the trace port interface unit (TPIU) and logic in the FPGA. The TPIU is a bridge between on-chip trace sources and a trace port.  
+  - Enable boot from FPGA ready - Enables an input to the HPS indicating whether a preloader is available in on-chip RAM. If the input is asserted, a preloader image is ready at memory location 0.  
+  - Enable boot from FPGA on failure - Enables an input to the HPS indicating whether a fallback preloader is available in on-chip RAM. If the input is asserted, a fallback preloader image is ready at memory location 0. The fallback preloader is to be used only if the HPS boot ROM does not find a valid preloader image in the selected flash memory device.  
+  - Enable HLGPI Interface - This will instantiate 14 general purpose DDR inputs. If you check these signals will be available in the HPS IO conduit in Platform Designer and are at same IO voltage as the DDR interface.  Please refer to the Pin Connection Guidelines.  
 
 In the **AXI Bridge** section, ensure that both the **FPGA-to-HPS interface width** is set to **64-bit** and **HPS-to-FPGA** interface width is set to **64-bit**.  Both of these interfaces can be set to 32, 64, 128-bits, or Unused.
 •	Enabling the FPGA to HPS interface allows masters within the FPGA to access to HPS peripherals.   
