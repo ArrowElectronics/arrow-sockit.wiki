@@ -43,59 +43,61 @@ In the General section, verify that the following options are all disabled (unch
 •	Enable boot from fpga signals  
 •	Enable HGPLI Interface  
 
-Verify that only the Enable System Trace Macrocell Hardware events option is enabled as shown in Figure 4.2.1.1.  Refer to the Explanation of options below. 
-Explanation of options:
+Verify that only the **Enable System Trace Macrocell Hardware events** option is enabled as shown in the figure below.  
 
-•	Enable MPU standby and event signals - Enables signals used to indicate if the microprocessor is in standby mode to the FPGA and can wake up an MPCore processor from a Wait For Event (WFE) state.
-•	Enable general purpose signals - Enables a pair of 32-bit unidirectional general purpose interfaces between the FPGA and the FPGA Manager in the HPS.
-o	The FPGA Manager is used to configure the FPGA, mimics passive parallel 32-bit configuration, Partial Reconfiguration, Compressed FPGA configuration images, AES encrypted configuration images, monitors the configuration-related signals, provides 32 general purpose inputs and outputs to the FPGA.
-•	Debug APB interface - Enables debug interface to the FPGA, allowing access to debug components in the HPS.
-•	Enable System Trace Macrocell hardware events - Enables System Trace Macrocell (STM) hardware events, allowing logic inside the FPGA to insert messages into the trace stream.
-•	Enable FPGA Cross Trigger Interface - Enables the cross trigger interface (CTI), which allows trigger sources and sinks to interface with the embedded cross trigger (ECT).
-•	Enable FPGA Trace Port Interface Unit - Enables an interface between the trace port interface unit (TPIU) and logic in the FPGA. The TPIU is a bridge between on-chip trace sources and a trace port.
-•	Enable boot from FPGA ready - Enables an input to the HPS indicating whether a preloader is available in on-chip RAM. If the input is asserted, a preloader image is ready at memory location 0.
-•	Enable boot from FPGA on failure - Enables an input to the HPS indicating whether a fallback preloader is available in on-chip RAM. If the input is asserted, a fallback preloader image is ready at memory location 0. The fallback preloader is to be used only if the HPS boot ROM does not find a valid preloader image in the selected flash memory device.
-•	Enable HLGPI Interface - This will instantiate 14 general purpose DDR inputs. If you check these signals will be available in the HPS IO conduit in Platform Designer and are at same IO voltage as the DDR interface.  Please refer to the Pin Connection Guidelines.
+Explanation of options:  
 
-In the AXI Bridge section, ensure that both the FPGA-to-HPS interface width is set to 64-bit and HPS-to-FPGA interface width is set to 64-bit (as shown in Fig. 4.2.1.1).  Both of these interfaces can be set to 32, 64, 128-bits, or Unused.
-•	Enabling the FPGA to HPS interface allows masters within the FPGA to access to HPS peripherals.  
+•	Enable MPU standby and event signals - Enables signals used to indicate if the microprocessor is in standby mode to the FPGA and can wake up an MPCore processor from a Wait For Event (WFE) state.  
+•	Enable general purpose signals - Enables a pair of 32-bit unidirectional general purpose interfaces between the FPGA and the FPGA Manager in the HPS.  
+   o	The FPGA Manager is used to configure the FPGA, mimics passive parallel 32-bit configuration, Partial Reconfiguration, Compressed FPGA configuration images, AES encrypted configuration images, monitors the configuration-related signals, provides 32 general purpose inputs and outputs to the FPGA.  
+•	Debug APB interface - Enables debug interface to the FPGA, allowing access to debug components in the HPS.  
+•	Enable System Trace Macrocell hardware events - Enables System Trace Macrocell (STM) hardware events, allowing logic inside the FPGA to insert messages into the trace stream.  
+•	Enable FPGA Cross Trigger Interface - Enables the cross trigger interface (CTI), which allows trigger sources and sinks to interface with the embedded cross trigger (ECT).  
+•	Enable FPGA Trace Port Interface Unit - Enables an interface between the trace port interface unit (TPIU) and logic in the FPGA. The TPIU is a bridge between on-chip trace sources and a trace port.  
+•	Enable boot from FPGA ready - Enables an input to the HPS indicating whether a preloader is available in on-chip RAM. If the input is asserted, a preloader image is ready at memory location 0.  
+•	Enable boot from FPGA on failure - Enables an input to the HPS indicating whether a fallback preloader is available in on-chip RAM. If the input is asserted, a fallback preloader image is ready at memory location 0. The fallback preloader is to be used only if the HPS boot ROM does not find a valid preloader image in the selected flash memory device.  
+•	Enable HLGPI Interface - This will instantiate 14 general purpose DDR inputs. If you check these signals will be available in the HPS IO conduit in Platform Designer and are at same IO voltage as the DDR interface.  Please refer to the Pin Connection Guidelines.  
+
+In the **AXI Bridge** section, ensure that both the **FPGA-to-HPS interface width** is set to **64-bit** and **HPS-to-FPGA** interface width is set to **64-bit**.  Both of these interfaces can be set to 32, 64, 128-bits, or Unused.
+•	Enabling the FPGA to HPS interface allows masters within the FPGA to access to HPS peripherals.   
 •	Enabling the HPS to FPGA interfaces allows HPS masters to access the FPGA peripherals.   
 
-Verify that the Lightweight HPS-to-FPGA interface width is set to 32 bit.   A 32 bit AXI interface optimized for low latency is thus enabled (as shown in Fig. 4.2.1.1).
+Verify that the **Lightweight HPS-to-FPGA interface width** is set to **32 bit**.   A 32 bit AXI interface optimized for low latency is thus enabled.
 
 
 
 
 
-After making these changes, the HPS should now look like this:
+After making these changes, the HPS should now look like this:  
+
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_5.jpg" width="500"/>   
+
+Scrolling down the FPGA interface tab, there are more options.  There are sections for the **FPGA-to-HPS SDRAM Interface**, **Resets **and **DMA Peripheral Request**.   
+
+Verify the **FPGA to HPS SDRAM Interface** section **has one entry**: **f2h_sdram0**. 
  
-Figure 4.2.1.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_6.jpg" width="500"/>   
 
-Scrolling down the FPGA interface tab, there are more options.  There are sections for the FPGA-to-HPS SDRAM Interface, Resets and DMA Peripheral Request.  
-Verify the FPGA to HPS SDRAM Interface section has one entry: f2h_sdram0. 
- 
-Figure 4.2.1.2
 •	This enables the FPGA to gain access to the HPS SDRAM subsystem from the FPGA fabric. This particular FPGA to HPS interface provides up to six ports to the HPS’s multiport SDRAM controller. The bus interface provided to the FPGA can be AXI-3 or Avalon Memory Mapped.
 
-Ensure that the Enable FPGA-to-HPS debug reset request,  Enable FPGA-to-HPS warm reset request,  and Enable FPGA-to-HPS cold reset request options are all enabled (as shown in Fig. 4.2.1.3). There are several options and the Reset Manager is very sophisticated.  Therefore, please refer to the Cyclone V Device Handbook Volume 3: Hard Processor System Reference Manual: Section I, Chapter 3 for details on the Reset Manager. 
+Ensure that the **Enable FPGA-to-HPS debug reset request**, **Enable FPGA-to-HPS warm reset request**, and **Enable FPGA-to-HPS cold reset request** options are all enabled. There are several options and the Reset Manager is very sophisticated.  Therefore, please refer to the Cyclone V Device Handbook Volume 3: Hard Processor System Reference Manual: Section I, Chapter 3 for details on the Reset Manager.   
 
-Explanation of reset options (Do NOT implement these changes):
-•	Enable HPS-to-FPGA cold reset output - Enable interface for HPS-to-FPGA cold reset output
-•	Enable HPS warm reset handshake signals - Enable an additional pair of reset handshake signals allowing soft logic to notify the HPS when it is safe to initiate a warm reset in the FPGA fabric.
-•	Enable FPGA-to-HPS debug reset request - Enable interface for FPGA-to-HPS debug reset request
-•	Enable FPGA-to-HPS warm reset request - Enable interface for FPGA-to-HPS warm reset request
-•	Enable FPGA-to-HPS cold reset request - Enable interface for FPGA-to-HPS cold reset request
+Explanation of reset options (Do NOT implement these changes):  
+•	Enable HPS-to-FPGA cold reset output - Enable interface for HPS-to-FPGA cold reset output  
+•	Enable HPS warm reset handshake signals - Enable an additional pair of reset handshake signals allowing soft logic to notify the HPS when it is safe to initiate a warm reset in the FPGA fabric.  
+•	Enable FPGA-to-HPS debug reset request - Enable interface for FPGA-to-HPS debug reset request  
+•	Enable FPGA-to-HPS warm reset request - Enable interface for FPGA-to-HPS warm reset request  
+•	Enable FPGA-to-HPS cold reset request - Enable interface for FPGA-to-HPS cold reset request  
 
-Verify the DMA peripheral request is set to the default of No for each of the eight channels (as shown in Fig. 4.2.1.3). The designer can enable each direct memory access (DMA) controller peripheral request ID individually. Each request ID enables an interface for FPGA soft logic to request one of eight logical DMA channels to the FPGA. 
+Verify the **DMA peripheral request** is set to the **default **of **No **for each of the eight channels. The designer can enable each direct memory access (DMA) controller peripheral request ID individually. Each request ID enables an interface for FPGA soft logic to request one of eight logical DMA channels to the FPGA. 
 
-
-Ensure that the "Enable FPGA-to-HPS interrupts" is enabled (as shown in Fig. 4.2.1.3).  This enables interrupt signals from the FPGA to the MPU in the HPS. 
- 
-Figure 4.2.1.3
+Ensure that the **Enable FPGA-to-HPS interrupts** is **enabled **. This enables interrupt signals from the FPGA to the MPU in the HPS.  
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_7.jpg" width="500"/>    
 
 The HPS-to-FPGA interrupts should all be disabled as shown in Figure 4.2.1.4.  An interrupt signal can be provided to the FPGA for each one of the peripherals that are included in this section.
  
-Figure 4.2.1.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_8.jpg" width="500"/>  
+
 4.2.2	Configure HPS Peripheral Pin Multiplexing (MAC, NAND, QSPI, SDIO, USB)
 Under the Peripheral Pins tab, there are options to enable the HPS peripherals.  The peripherals in the HPS are available to as many as three sets of HPS I/O pins.  A Peripherals Mux Table is available at the bottom of this tab to make it a simpler and more intuitive task for the designer.  Also, please note that all HPS peripherals are available for pin out via the FPGAs pins.
 If you put your cursor over a particular peripheral’s mode icon: a list of the signal to pin for a particular I/O set per pin is displayed in a pop-up box, as shown in Figure 4.2.2.1.    
