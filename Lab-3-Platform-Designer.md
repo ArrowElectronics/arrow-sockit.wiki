@@ -1,38 +1,47 @@
-From the Tools menu, select " Platform Designer".  There may be a slight delay while the Platform Designer application launches.
+### Launch Platform Designer   
 
-Open the File named soc_system.Platform Designer
+From the Tools menu, select the **Platform Designer** icon  <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PlatDesIcon.jpg" width="50"/>.  
+
+There may be a slight delay while the Platform Designer application launches.
+
+Open the File named _soc_system.qsys_.   
 
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_1.jpg" width="1000"/>   
  
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_1a.jpg" width="1000"/>   
 
 There will be various components that are already included in the Platform Designer system, while others will need to be built.
-4.2	Build the Platform Designer System 
+
+### Build the Platform Designer System  
 The first component that you will verify and change is the HPS (Hard Processor System).    
-Verify the Hard Processor System 
+
+**Verify the Hard Processor System** 
+
 The Hard Processor System (HPS) consists of the dual ARM Cortex A9 with various peripherals enabled. The following is a block diagram of some of the entities available in the HPS.  
  
-Configure the HPS
-•	In the Platform Designer window, right-click on the hps_0 component and choose Edit...
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_2.jpg" width="500"/>   
 
- 
-Figure 4.2.1
+**Configure the HPS**  
+  - In the Platform Designer window, right-click on the hps_0 component and choose Edit...
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_3.jpg" width="500"/>   
 
-•	We will now configure the HPS with the correct pin multiplexing for the peripherals to accommodate the interfaces on the SoCKit. This process will also include configuring the clocks, the Multiport Memory Controller, the three high speed ports: HPS to the FPGA, FPGA to HPS and FPGA to Multiport Memory Controller and various other settings. For complete details please refer to the Cyclone V Device Handbook, Volume 3: Hard Processor System Technical Reference Manual
 
-Please note that there are multiple tabs for: FPGA Interfaces, Peripheral Pins, HPS Clocks and under the SDRAM tab there are sub-tabs that are used to configure the HPS, as shown in Figure 4.2.2. 
- 
-Figure 4.2.2
-4.2.1	Configure the FPGA Interfaces for the HPS
-Under the FPGA Interfaces tab, there are various options in the General, AXI Bridges, FPGA to HPS SDRAM, Resets, DMA Peripheral Request, and Interrupts sections.     
-In the General section, verify that the following options are all disabled (unchecked) as shown in Figure 4.2.1.1:
-•	Enable MPU standby and event signals
-•	Enable general purpose signals
-•	Enable Debug APB interface
-•	Enable FPGA Cross Trigger Interface
-•	Enable FPGA Trace Port Interface Unit
-•	Enable FPGA Trace Port Alternate FPGA Interface
-•	Enable boot from fpga signals
-•	Enable HGPLI Interface
+  - We will now configure the HPS with the correct pin multiplexing for the peripherals to accommodate the interfaces on the SoCKit. This process will also include configuring the clocks, the Multiport Memory Controller, the three high speed ports: HPS to the FPGA, FPGA to HPS and FPGA to Multiport Memory Controller and various other settings. For complete details please refer to the _Cyclone V Device Handbook, Volume 3: Hard Processor System Technical Reference Manual_.  
+
+Please note that there are multiple tabs for: **FPGA Interfaces**, **Peripheral Pins**, **HPS Clocks** and under the **SDRAM **tab there are sub-tabs that are used to configure the HPS, as shown here.
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_4.jpg" width="500"/>   
+
+### Configure the FPGA Interfaces for the HPS
+Under the **FPGA Interfaces** tab, there are various options in the **General, AXI Bridges, FPGA to HPS SDRAM, Resets, DMA Peripheral Request**, and **Interrupts **sections.     
+In the General section, verify that the following options are all disabled (unchecked) as shown.  
+•	Enable MPU standby and event signals  
+•	Enable general purpose signals  
+•	Enable Debug APB interface  
+•	Enable FPGA Cross Trigger Interface  
+•	Enable FPGA Trace Port Interface Unit  
+•	Enable FPGA Trace Port Alternate FPGA Interface  
+•	Enable boot from fpga signals  
+•	Enable HGPLI Interface  
 
 Verify that only the Enable System Trace Macrocell Hardware events option is enabled as shown in Figure 4.2.1.1.  Refer to the Explanation of options below. 
 Explanation of options:
