@@ -102,41 +102,42 @@ The HPS-to-FPGA interrupts should all be disabled as shown in Figure 4.2.1.4.  A
 Under the Peripheral Pins tab, there are options to enable the HPS peripherals.  The peripherals in the HPS are available to as many as three sets of HPS I/O pins.  A Peripherals Mux Table is available at the bottom of this tab to make it a simpler and more intuitive task for the designer.  Also, please note that all HPS peripherals are available for pin out via the FPGAs pins.
 If you put your cursor over a particular peripheral’s mode icon: a list of the signal to pin for a particular I/O set per pin is displayed in a pop-up box, as shown in Figure 4.2.2.1.    
  
-Figure 4.2.2.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_9.jpg" width="500"/>  
 
 To see a pin multiplexing error, change the EMAC0 pin multiplexing default of Unused to HPS I/O Set 0, as shown in Figure 4.2.2.2 and 4.2.2.3.
  
-Figure 4.2.2.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_10.jpg" width="500"/>  
  
-Figure 4.2.2.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_11.jpg" width="500"/>  
 There will be errors in the Messages Window: 
  
-Figure 4.2.2.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_12.jpg" width="500"/>  
 
 These errors occur since each peripheral available on the HPS go to at least one set of HPS I/O.  The multiplexing for each I/O Set is controlled by selecting the specific HPS peripheral's I/O Set.   When the EMAC pin multiplexing was selected, the pins for several of the other peripherals had already used these I/O pins, resulting in a conflict.  Please note that all pins that are not utilized by an HPS peripheral can be enabled as a General Purpose I/O Pin.
 Conflicts (column and row are in Red/Burgundy):
  
-Figure 4.2.2.5
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_13.jpg" width="500"/>  
 
 No Conflicts: (For the peripheral selected mux_select column is green):
  
-Figure 4.2.2.5
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_14.jpg" width="500"/>  
 
 Change the EMAC0 pin multiplexing back to Unused to remove the errors. 
 The selected pins need to match the Cyclone V SoC board to avoid any errors.  Verify that the Platform Designer settings match the following screenshots to enable the Ethernet MAC, QSPI Flash Controller, SDMMC, USB Controller,  SPI Controllers,  Uart Controllers, and I2C Controllers.    
  
-Figure 4.2.2.6
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_15.jpg" width="500"/>  
 
  
-Figure 4.2.2.7
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_16.jpg" width="500"/>  
 
  
-Figure 4.2.2.8
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_17.jpg" width="500"/>  
 
 There should be no errors and the conflict setting should look as follows:
  
   
-Figure 4.2.2.9
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_18.jpg" width="500"/>  
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_19.jpg" width="500"/>  
 4.2.3	Configure HPS Clocks
 Select the HPS Clocks tab.  Under the Input Clocks sub-tab, there are selections to set the External Clock pins provided to the HPS (EOSC1 & EOSC2) and the ability to enable clocks between the HPS-to-FPGA and FPGA-to-HPS.  New in version 14.0 is an Output Clock tab. 
 4.2.3.1	Configuring HPS Input Clocks
@@ -149,35 +150,36 @@ Explanation of user clock options for the Input Clocks tab:
 •	Enable FPGA-to-HPS peripheral PLL reference clock - Enables the interface for FPGA fabric to supply reference clock to HPS peripheral PLL
 •	Enable FPGA-to-HPS SDRAM PLL reference clock - Enables the interface for FPGA fabric to supply reference clock to HPS SDRAM PLL
 
- 
-Figure 4.2.3.1
+    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_19a.jpg" width="500"/>  
+
 
 The PLL reference clocks between the HPS and FPGA are NOT enabled for this lab. Therefore, your screenshot should be as shown below:
  
 
-Figure 4.2.3.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_20.jpg" width="500"/>  
 
 None of the HPS Peripherals were selected to be available in the FPGA; therefore, none of these clocks are Peripheral FPGA Clocks: 
  
-Figure 4.2.3.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_21.jpg" width="500"/>  
 For example, if SPIM1 were selected to be available in the FPGA under the Peripheral Pins tab,
 
  
-Figure 4.2.3.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_22.jpg" width="500"/>  
 
 
 
 then the result in the HPS Clocks tab would be:
  
-Figure 4.2.3.5
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_23.jpg" width="500"/>  
 
 If you made the change to SPIM1 pin multiplexing change it back to UNUSED now!
 
 4.2.3.2	Configuring HPS Output Clocks (Output Clocks is NEW in Version 14.0)
+
 4.2.3.2.1 HPS Output Clocks: Clock Sources 
 Please leave the settings to the default:
  
-Figure 4.2.3.6
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_24.jpg" width="500"/>  
 
 The bullets below are descriptive. Do NOT implement these changes.
 Explanation of user clock options for the Output tab:
@@ -205,17 +207,15 @@ Main clock - Selects the PLL output from the “Main Clock Group” main_base_cl
 Peripheral base clock – Selects the PLL output from the “Peripheral Clock Group” from the Peripheral PLL C4
 
  
-Figure 4.2.3.7
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_25.jpg" width="500"/>  
+
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_26.jpg" width="500"/>  
+
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_27.jpg" width="500"/>  
  
-Figure 4.2.3.8
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_28.jpg" width="500"/>  
 
  
-
-Figure 4.2.3.9
-
- 
-
-Figure 4.2.3.10
 
 4.2.3.2.2 HPS Output Clocks: Main PLL Output Clocks – Desired Frequencies
  The ESOC1 clock frequency and ESOC2 clock frequency External Clock Sources drive the HPS Clock manager PLLs (Main Clock Group, Peripheral Clock Group, SDRAM Clock Group & OSC1 Clock Group PLLs).  
@@ -223,8 +223,9 @@ Figure 4.2.3.10
 
 Please leave the settings :
  
-Figure 4.2.3.11
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_29.jpg" width="500"/>  
 
+ 
 The bullets below are descriptive. Do NOT implement these changes.
 •	MPU clock frequency – Sets the clock frequency for the processor
   must be unchecked to configure with own frequency	
@@ -250,13 +251,13 @@ Originates from cfg_h2f_user0_base_clk which is the Main PLL: C5 output
 
  
 
-Figure 4.2.3.12
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_30.jpg" width="500"/>  
 
 4.2.3.2.3 HPS Output Clocks: Peripheral Output Clocks – Desired Frequencies
  Please leave the settings:
  
 
-Figure 4.2.3.13
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_31.jpg" width="500"/>  
 
 •	SDMMC clock frequency – Originates from the Peripheral PLL: C3 output: periph_nand_sdmmc_base_clk
 •	NAND clock frequency – Originates from the Peripheral PLL: C3 output: periph_nand_sdmmc_base_clk
@@ -281,7 +282,7 @@ Can be divided by 1,2,4,6, or 16
 Divided by 24
 
  
-Figure 4.2.3.14
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_32.jpg" width="500"/>  
 
 
 
@@ -289,7 +290,7 @@ Figure 4.2.3.14
  Please leave the default settings:
  
 
-Figure 4.2.3.15
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_33.jpg" width="500"/>  
 
 •	Enable HPS-to-FPGA user 0 clock – h2f_user0_clock
 Originates from cfg_h2f_user0_base_clk which is the Main PLL: C5 output 
@@ -310,16 +311,16 @@ Change the memory clock frequency to 400.0 MHz (as shown in Figure 4.2.4.1).  Th
 Verify that the supply voltage is set to be 1.5V V DDR3.  The 1.35 V variation of this Micron device is used; but the Vdd/Vddq are connected to 1.5v in order to reduce the system power supply complexity for SoCKit. 
 The settings should now look like: 
  
-Figure 4.2.4.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_34.jpg" width="500"/>  
 
  
 
-Figure 4.2.4.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_35.jpg" width="500"/>  
 
 
 Select the Memory Parameters tab (as shown in Figure 4.2.4.4). The settings are needed to match the DDR3 device.   A table from the Micron datasheet shows the row address, bank address and column address.  The Micron memory used on this board has the parameters in the last column (256 Meg x 16). 
  
-Figure 4.2.4.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_36.jpg" width="500"/>  
 
 The datasheet also shows that the DM and DQS# pins are enabled. 
 
@@ -332,15 +333,15 @@ The datasheet also shows that the DM and DQS# pins are enabled.
 
 Verify the parameters that are selected as shown below:
  
-Figure 4.2.4.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_37.jpg" width="500"/>  
 
 The Memory Initialization Options are at the bottom of this page, where the values are again taken from the Micron datasheet.   
  
-Figure 4.2.4.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_38.jpg" width="500"/>  
 
 Under the Memory Timing tab, timing parameters need to be verified:  
  
-Figure 4.2.4.5
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_39.jpg" width="500"/>  
 
 The memory timings listed above match those in the datasheet. 
 
@@ -349,21 +350,21 @@ Under the Board Settings tab:
 Verify that in the Setup and Hold Derating section, the option is set to Use Intel PSG's default settings.
 Verify that in the Channel Signal Integrity section, the option is set to Use Intel PSG's default settings. 
  
-Figure 4.2.4.6
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_40.jpg" width="500"/>  
 
 Since the board design is complete, the board skews (which are linked to timing differences between traces) are known.  These settings should be set to:
  
-Figure 4.2.4.7
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_41.jpg" width="500"/>  
 
 At the top of the Arria V/Cyclone V Hard Processor System Parameters Window, close the window by selecting the X or by clicking the Finish button, as the settings for the Hard Processor System are now configured.  
  
-Figure 4.2.4.8
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_42.jpg" width="500"/>  
 
 
 
 In the export column associated with the HPS_0, there are five signals that need to be exported to the top level of the project.  This is the reason why there are five signals already associated as shown in Figure 4.2.4.9 below.    
  
-Figure 4.2.4.9
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_43.jpg" width="500"/>  
 Add and configure FPGA Peripherals
 The next step is to add and configure the FPGA peripherals in Platform Designer. 
 4.2.5	Configure LED PIO
@@ -373,13 +374,14 @@ To add this component
 •	Double click on the PIO (Parallel I/O) to add to your system.
 
  
-Figure 4.2.5.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_44.jpg" width="500"/>  
+   
 •	Set the Width to be 4, which is the number of LEDs on the board connected to the FPGA I/O pins.  
 •	Ensure that the direction is set to Output. 
 •	Select Finish (as shown in Figure 4.2.5.2)
 
  
-Figure 4.2.5.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_45.jpg" width="500"/>  
 
 Change the default name of the PIO component to be led_pio.  
 •	To change the name, select the component (click to highlight), right click, and select Rename. 
@@ -391,7 +393,7 @@ Since the LED connections will be driven by the FPGA I/O, the LED signals will n
 
 The component should now look like: 
  
-Figure 4.2.5.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_46.jpg" width="500"/>  
 4.2.6	Configure Button PIO
 The SoCKit has four push buttons that are connected to the FPGA.  The PIO peripheral will be configured as an Input and will be used to read in the push buttons connected to the FPGAs I/O. 
 To add the 4-input component:
@@ -399,7 +401,7 @@ To add the 4-input component:
 •	double click on the PIO (Parallel I/O) to add to your system:
 
  
-Figure 4.2.6.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_47.jpg" width="500"/>  
 
 •	Set the width to be 4. Ensure that the direction is set to Input. 
 •	Set the Edge capture register to Synchronously capture on the FALLING edge.  
@@ -408,7 +410,7 @@ Figure 4.2.6.1
 •	Select Finish 
 
  
-Figure 4.2.6.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_48.jpg" width="500"/>  
 Change the default name of the PIO component to be button_pio.  To change the name, select the component (click to highlight), right click, and select Rename.
 Since the Button PIO connections will be inputs to the FPGA I/O, the Button signals will need to be exported to the top level of the project.   
 •	To do so, double click within the export column associated with the external connection of this component.
@@ -416,6 +418,7 @@ Since the Button PIO connections will be inputs to the FPGA I/O, the Button sign
 
 The settings for the component should now look like:
 
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_49.jpg" width="500"/>  
  
 Figure 4.2.6.2
 Save the Platform Designer system, select: File -> Save.  After saving the file, there will be errors which will be resolved in the next step.
@@ -428,16 +431,19 @@ The System ID peripheral is a very important peripheral to include in your syste
 The SoCKit has four DIP switches on it that are connected to the FPGA I/O pins.  The dipsw_pio is an input PIO peripheral that is used to read in the DIP Switch settings in a fashion similar to the button_pio peripheral.
 Software developers need to have access to a debug serial port from the target to leverage printf debugging, input control commands, log status information, etc.  The jtag_uart peripheral connects to the debugger console and provides an interface to the developer’s console for that and other purposes.
 Interrupts are signals that need immediate attention.  Interrupts have higher priority than other processes.  The interrupt_capturer component is an Avalon Memory Mapped module (written in Verilog) to capture system interrupts and pass them on to the HPS Cortex-A9 MPU.  
+
 4.3	System Configuration 
 4.3.1	Connect HPS interfaces to FPGA Peripherals
 The Platform Designer components that were just created (led_pio and button_pio) have not been connected; therefore, there are errors.  These errors will be removed in the next steps.    
+
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_50.jpg" width="500"/>  
  
-Figure 4.3.1.1
 The following steps will connect the components to the system.  These include the Avalon Memory Mapped signals as well as the clock and reset signals.  There are two methods that can be utilized to connect your new system components:  visually by using the patch panel to connect the nodes or busses (dots), or by right clicking on the menu (as described below).  
 To connect the led_pio to the system via the menu method:  right click on the clk signal of the led_pio.  The available connections are connected as shown: 
  
 
-Figure 4.3.1.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_51.jpg" width="500"/>  
+
 •	Select clk_0.clk 
 
 The clock of the PIO is now connected to the 100 MHz clock from the FPGA’s dedicated clock input pin AF14. 
@@ -462,38 +468,44 @@ To assign IRQ, first the push button needs to be connected to the IRQs and then 
 •	Right click on the irq of the button_pio so that the button_pio irq can be selected, as seen in the following screenshot. 
 
  
-Figure 4.3.2.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_52.jpg" width="500"/>  
+
 •	Select the hps0.f2h_irq0 so that this interrupt is selected.
 •	Repeat this step again, but now select the intr_capturer_0.interrupt_receiver.   
 The interrupts should now look like this: 
 
  
 
-Figure 4.3.2.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_53.jpg" width="500"/>  
+
 
 Next, verify the interrupt level for the push button. 
 •	Scroll to the right to view the IRQ column in Platform Designer, where the level of the IRQ will be assigned. 	
 •	Click in the boxes and type in the number 1.    
 
  
-Figure 4.3.2.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_54.jpg" width="500"/>  
+
 Errors still remain at the bottom of the Platform Designer screen and these will be removed in the following steps. 
 4.3.3	Set Base Addresses 
 The system has a memory map.  A system’s memory map consists of addresses that are assigned to a component and these address ranges cannot overlap.  The addresses can be assigned automatically or manually.   For this workshop, the addresses are assigned manually since the software portion of this workshop will use these specific addresses.  
  
-Figure 4.3.3.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_55.jpg" width="500"/>  
+
 To assign base addresses:
 •	Select the Address Map tab in Platform Designer, as shown above in Figure 4.3.3.1.  This is a table that includes all of the memory -mapped slaves in the design and the address range that each connected memory-mapped master uses to address that slave.  The blank cells indicate that there is no connection between that master and slave.   To change the address range, double-click on the current range in the cell.
 •	Change the led_pio.s1 to 0x0001_0040 for both fpga_only_master and mm_bridge_0
 •	Change the button_pio.s1 to 0x0001_00c0 for both fpga_only_master and mm_bridge_0
 
 Now, the "Address Map" tab is seen as: 	 
-Figure 4.3.3.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_56.jpg" width="500"/>  
+
 Now all of the errors in your Platform Designer system should be eliminated!
  Once these values are entered, go back to the System Contents tab and go the led_pio and select the row associated with the base addresses, as shown below.
 In the Base address column, select the lock icon by the Base Address, so that the Base Address is locked, as seen below.  Locking an address prevents a base address from being changed.
  
-Figure 4.3.3.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_57.jpg" width="500"/>  
+
 
 Repeat the same step for button_pio so that its address range is also locked. 
 4.3.4	Set AXI Bridge to Secure 
@@ -506,16 +518,20 @@ In Platform Designer, select and right mouse click on the Connections column and
 
 Check “Show Security Column”.
  
-Figure 4.3.4.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_58.jpg" width="500"/>  
+
 The “Security” column will now be visible in Platform Designer:
  
-Figure 4.3.4.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_59.jpg" width="500"/>  
+
 Select the master under “hps_only_master” and click on “Non-secure” and change to “Secure”:
 
  
-Figure 4.3.4.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_60.jpg" width="500"/>  
+
  
-Figure 4.3.4.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_61.jpg" width="500"/>  
+
 •	Save the Platform Designer system, with File -> Save. 
 4.3.5	Block Diagram of the Golden Hardware Reference Design
 The Golden Hardware Reference Design (GHRD) is an important part of the Golden Software Reference Design (GSRD) and consists of the following components:
@@ -530,7 +546,8 @@ The Golden Hardware Reference Design (GHRD) is an important part of the Golden S
 •	System ID
 
  
-Figure 4.3.5.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_62.jpg" width="500"/>  
+
 4.3.5.1	MPU Address Map
 This section presents the address maps as seen from the MPU (Cortex-A9) side.
 HPS-to-FPGA Address Map
@@ -579,7 +596,8 @@ First half of the Platform Designer Window:
 
  
 
-Figure 4.4.1
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_63.jpg" width="500"/>  
+
 
 
 
@@ -587,7 +605,8 @@ Second half of the Platform Designer window:
 
  
 
-Figure 4.4.2
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_64.jpg" width="500"/>  
+
 
 •	From the menu bar, select Generate and then select Generate HDL… from the drop down menu.
 •	From the Generation window that pops up, accept the defaults and click the Generate button.
@@ -595,12 +614,14 @@ Figure 4.4.2
 
   
 
-Figure 4.4.3
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_65.jpg" width="500"/>  
+
 The Generate process will take several minutes.  You will receive the following warnings, but they can be disregarded.  Click Close.
 
  
 
-Figure 4.4.4
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_66.jpg" width="500"/>  
+
 
 Exit Platform Designer by clicking File then Exit and then Save when it asks if you would like to save the system. 
  
@@ -613,7 +634,8 @@ In Quartus Prime, you can find these files by selecting File -> Open, then go to
 
  
 
-Figure 4.4.5
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab3_67.jpg" width="500"/>  
+
 
 CONGRATULATIONS!!  
 
