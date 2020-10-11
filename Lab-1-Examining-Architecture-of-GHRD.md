@@ -7,7 +7,7 @@ In this module you will review the architecture of the design that will be creat
 There are many components on the SoCKit that can be used, including the LCD, flash, Audio DACs, and IR receiver.   
 The system that we will finish creating in Platform Designer is built by using a standard library of re-useable IP blocks. The orange section of this diagram is the HPS section, while the green section is the FPGA section. The HPS section was configured in the HPS component in Platform Designer. There are three bridges between the HPS and FPGA sections. You will focus on the LWHPS2FPGA bridge connected peripherals for this lab, specifically the LED PIO. The LED PIO is mapped through the bridge into the HPS addressable map.  
 
-   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1_SysArch.jpg" width="750"/>   
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1.png" width="750"/>   
 
 ### Examine the System Tool Flow  
 
