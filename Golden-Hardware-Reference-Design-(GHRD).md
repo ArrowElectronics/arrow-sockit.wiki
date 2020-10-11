@@ -100,8 +100,5 @@ The build will produce the following items:
 ***
 <br>  
  
-**[Jump to - Adding AD40xx SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)**  
-**[Jump to - Build Bootloader/ Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**    
-
-**[Return to DataStorm DAQ GSRD Documentation](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**  
- **[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**
+**[Return to Yocto Example Using the SoCKit GSRD Table of Contents](https://github.com/ArrowElectronics/arrow-sockit/wiki/yocto-example-using-the-sockit-gsrd)**
+**[Return to Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki)**  
