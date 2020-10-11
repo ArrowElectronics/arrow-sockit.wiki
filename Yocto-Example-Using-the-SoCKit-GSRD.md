@@ -2,11 +2,11 @@
 
 The GSRD (Golden System Reference Design) provides a set of essential hardware and software system components that can be used as a known-good starting point for various custom user designs.
 
-The GSRD for the _Datastorm DAQ_ Board consists of the following
+The GSRD for the _SoCKit_ consists of the following
 
 # Table of Contents
 
-1. [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)
+1. [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))
 2. [Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader) 
 3. [Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel)
 4. [Linux Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Devicetree)
