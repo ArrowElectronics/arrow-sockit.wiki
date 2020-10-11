@@ -49,11 +49,12 @@ Files needed:
 - The 3 files listed above are in <path to project location on your machine>/hdl/projects/arrow_ghrd/tei0022/partial_source
 
 ## Quartus Prime tools 
-In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software.
+In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
 
-[Quartus Prime Standard](https://www.youtube.com/watch?v=Ah6XQUHTumo) or Lite Edition version 20.1 are required.\
-[Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite)
+This is the link to a video [Introduction to Using the Intel® Quartus® Prime Software](https://www.youtube.com/watch?v=Ah6XQUHTumo) (this uses the Standard Edition but it applies to the Lite as well).   
 
+
+This is the link to [Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite).
 Verify that the **Lite Edition** and **20.1** are selected, then follow instructions to download and install.  
   
 <br>  
