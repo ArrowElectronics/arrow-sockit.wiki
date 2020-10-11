@@ -51,12 +51,10 @@ Files needed:
 ## Quartus Prime tools 
 In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software.
 
-[Quartus Prime Standard](https://www.youtube.com/watch?v=Ah6XQUHTumo) or Lite Edition version 18.1 are required.\
-[Download Quartus Prime 18.1 Lite Edition](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html)
+[Quartus Prime Standard](https://www.youtube.com/watch?v=Ah6XQUHTumo) or Lite Edition version 20.1 are required.\
+[Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/download ql18p1.png" width="600" />  
-
-Click on the **Lite Edition** icon and follow instructions.  
+Verify that the **Lite Edition** and **20.1** are selected, then follow instructions to download and install.  
   
 <br>  
   
