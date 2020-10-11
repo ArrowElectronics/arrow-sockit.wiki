@@ -79,11 +79,10 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 Follow these steps to create and build the GHRD
 1. [Acquiring top-level files](https://github.com/ArrowElectronics/arrow-sockit/wiki/Acquiring-top-level-files)  
-2. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
-3. [Creating Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)
-4. [Adding display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)
-5. [Adding other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)
-6. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
+2. [Creating project framework](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-Project-Framework)
+3. [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)
+4. [Adding other Peripherals](https://github.com/ArrowElectronics/arrow-sockit/wiki/Adding-other-Peripherals)
+5. [Creating top-level design](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design)
   
 Use Quartus&reg; Prime Lite version 20.1. for the build. A full build should take between 25 to 60 minutes. 
 
