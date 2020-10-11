@@ -39,11 +39,19 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 </details>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1b.png" width="500"/>   
 
 ## MPU Address Maps
 
 This section presents the address maps as seen from the MPU (A9) side.
+
+### HPS-to-FPGA Address Map
+
+The memory map of soft IP peripherals, as viewed by the microprocessor unit (MPU), starts at HPS-to-FPGA address offset 0xC000_0000.  The following table lists the offset of each peripheral in the FPGA portion of the SoC.
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| onchip_memory2_0| 0x0_0000 | 64K | On-chip RAM as scratch pad |
 
 ### Lightweight HPS-to-FPGA Address Map
 
@@ -52,11 +60,10 @@ The memory map of system peripherals in the FPGA portion of the SoC as viewed by
 | __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
 | --- | --- | --- | --- |
 | sys_id | 0x1_0000 | 8 | Unique system ID |
-| button_pio | 0x1_0020 | 16 | DIP switch input |
-| dipsw_pio | 0x1_0030 | 16 | Push button input |
-| led_pio | 0x1_0040 | 16 | LED output display |
-| axi_dmac_0 | 0x9_0000 | 2K| HDMI DMA Controller |
-| axi_hdmi_tx_0 | 0xA_0000 | 64K | HDMI Transmit IP |
+| led_pio | 0x1_0040 | 8 | LED output display |
+| dipsw_pio | 0x1_0080 | 8 | Push button input |
+| button_pio | 0x1_00c0 | 8 | DIP switch input |
+| jtag_uart | 0x2_0000 | 8| JTAG UART console |
 
 ### Interrupt Routing
 
@@ -64,12 +71,9 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 | __Periheral__ | __Interrupt Number__ | __Attribute__ |
 | --- | --- | --- |
-| jtag_uart | f2h_irq0/1[0] | JTAG UART |
-| button_pio | f2h_irq0/1[1] | 1 push button (either level) |
-| dipsw_pio | f2h_irq0/1[2] | 8 DIP switch inputs (falling edge) |
-| axi_dmac_0 | f2h_irq0/1[4] | Video DMA Controller |
-
-
+| dipsw_pio | f2h_irq0 | 4 DIP switch inputs (falling edge) |
+| button_pio | f2h_irq0 | 4 push button inputs (either level) |
+| jtag_uart | f2h_irq0 | JTAG UART |
 
 ## Table of Contents
 
