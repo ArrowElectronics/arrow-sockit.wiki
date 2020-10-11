@@ -1,6 +1,6 @@
 # Create the project framework
 
-- Open [Quartus&reg; 18.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
+- Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
 - Use the **New Project Wizard** to create a new project. 
 - Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **system_top**, and click **Next**.
 
@@ -25,15 +25,6 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection.png" width="600" />  
 <br><br>  
   
-- Add the Analog Devices&reg; libraries to [Quartus Prime](https://www.youtube.com/watch?v=Ah6XQUHTumo)
-   - In Quartus, click the __Assignments__ drop-down menu and select __Settings__
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/assignment_settings.png" width="300" />
-
-   - Select the ___IP Catalog Search Locations___ in the left margin under the ___IP Settings___
-   - In both panes, add the `\<path to the cloned repository folder\>/library` as shown below.
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/IP_search_path.png" width="700" />  
-<br><br>  
-
    - Click __OK__.
 <br>  
 <br>  
