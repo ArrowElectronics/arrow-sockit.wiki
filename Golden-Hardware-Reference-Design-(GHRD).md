@@ -85,7 +85,7 @@ Follow these steps to create and build the GHRD
 5. [Adding other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)
 6. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
   
-Use Quartus&reg; Prime Lite version 18.1. for the build. A full build should take between 25 to 60 minutes. 
+Use Quartus&reg; Prime Lite version 20.1. for the build. A full build should take between 25 to 60 minutes. 
 
 The build will produce the following items:  
 
