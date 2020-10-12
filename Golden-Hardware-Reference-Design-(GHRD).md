@@ -39,7 +39,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 </details>
 
-   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1b.png" width="500"/>   
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1b.png" width="350"/>   
 
 ## MPU Address Maps
 
