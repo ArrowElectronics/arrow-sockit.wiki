@@ -7,5 +7,5 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 
 # Table of Contents
 1. [Designing with Custom SoC FPGAs](#designing-with-custom-soc-fpgas) 
-2. [Building Linux for Custom SoC FPGA Systems Using the Yocto Project](#building-linux-for-custom_soc_fpga_systems-using-the-yocto-project)
+2. [Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki/Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)
 
