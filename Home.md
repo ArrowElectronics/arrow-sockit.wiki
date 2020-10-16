@@ -9,3 +9,5 @@ add picture of SoC FPGA and / or SoCKit and /or Yocto
 1. [Designing with Custom SoC FPGAs](#designing-with-custom-soc-fpgas) 
 2. [Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki/Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)
 
+10. [Yocto Example Using the SoCKit GSRD](yocto-example-using-the-sockit-gsrd)
+
