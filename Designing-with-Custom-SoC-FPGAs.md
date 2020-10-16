@@ -6,13 +6,9 @@ The GSRD for the _SoCKit_ consists of the following
 
 # Table of Contents
 
-1. [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))
-2. [Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader) 
-3. [Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel)
-4. [Linux Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Devicetree)
-5. [Root File System](root-filesystem)
-6. [Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image)
-7. [Modify the FPGA LEDs from the Linux prompt](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-the-fpga-leds-from-the-linux-prompt)  
+1. Class Powerpoint
+2. [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))
+  
   
 <br>  
   
