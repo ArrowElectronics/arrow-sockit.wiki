@@ -1,6 +1,6 @@
 ## Golden Hardware Reference Design
   
-The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the SoCKit provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
+The Golden Hardware Reference Design (GHRD) for the SoCKit provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
 https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the _[ARM Cortex-A9](https://developer.arm.com/ip-products/processors/cortex-a/cortex-a9)_ processors. This design is intended as a starting point for new designs.  
 
 ## Overview
@@ -12,8 +12,10 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - Four user I/O for LED outputs
    - JTAG Master
    - JTAG UART
-   - System ID
+   - System ID  
+
   
+<< Note: The links in this "Resources" section point to pages in the Data_storm wiki. Most are Intel PSG 18.1 pdf files. Is this what we want?? >>
 <details>
   <summary><b>Resources</b></summary> 
   <ul> 
@@ -39,7 +41,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 </details>
 
-   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1b.png" width="350"/>   
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1b.png" width="500"/>   
 
 ## MPU Address Maps
 
@@ -47,7 +49,8 @@ This section presents the address maps as seen from the MPU (A9) side.
 
 ### HPS-to-FPGA Address Map
 
-The memory map of soft IP peripherals, as viewed by the microprocessor unit (MPU), starts at HPS-to-FPGA address offset 0xC000_0000.  The following table lists the offset of each peripheral in the FPGA portion of the SoC.
+The memory map of soft IP peripherals, as viewed by the microprocessor unit (MPU), starts at HPS-to-FPGA address offset 0xC000_0000.  
+The offset of each peripheral in the FPGA portion of the SoC is as follows:
 
 | __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
 | --- | --- | --- | --- |
@@ -55,7 +58,7 @@ The memory map of soft IP peripherals, as viewed by the microprocessor unit (MPU
 
 ### Lightweight HPS-to-FPGA Address Map
 
-The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is listed in the following table.
+The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
 
 | __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
 | --- | --- | --- | --- |
