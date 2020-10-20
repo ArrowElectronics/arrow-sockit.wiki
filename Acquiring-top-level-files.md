@@ -23,20 +23,9 @@ Files needed:
   - Once complete launch **git bash**  
         <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/GitBashIcon.png" width="100" />
 <br><br>
-        <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/GitBash.png" width="400" />
-<br><br>
-
--  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
-
-
-- Open the NIOS II Command Shell.
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_II_command_shell_select.png" width="600" />
-<br><br><br>  
-    
 The shell will look like this:  
-<br> 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_Command_Shell.png" width="600" /> 
- 
+        <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/GitBash.png" width="600" />
+<br><br>
 
 ### 2 - Clone the HDL repository  
 - create and navigate to a selected directory where the project will be stored  
@@ -45,16 +34,13 @@ The shell will look like this:
   
 - exec the clone command  
 
-  ___Note:___ Cloning the HDL project on a Windows PC requires a `git` command. If the NIOS II Command Shell does not recognize the `git` command, add `C:\Program Files\Git\cmd` to the PATH environment variable.
- 
  
         $ git clone https://github.com/ArrowElectronics/hdl.git 
-
   
 - then do the following to update the files in the working tree...  
 
         $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.3
+        $ git checkout R20.1_SOCKIT  
 
 - The 3 files listed above are in <path to project location on your machine>/hdl/projects/arrow_ghrd/tei0022/partial_source
 
