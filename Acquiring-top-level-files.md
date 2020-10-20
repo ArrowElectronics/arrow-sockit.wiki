@@ -13,18 +13,28 @@ Files needed:
 |system_constr.sdc | Timing Constraints |
 |ad40xx_system_assign.tcl| Supplemental Pin Assignment for AD40XX Reference Design|
   
-## Acquiring Source Files    
--  [launch a shell](#1---launch-a-shell)  
+## Acquiring Source Files  
+  
+### 1 - Launch a Shell that can execute **git** commands
+
+- The starting source files are located in a "repository" on GitHub. You need to have an environment that can execute **git** commands.
+  If you have this already you can skip this step, otherwise you can install Git for Window. 
+  - Go to this site to download and install [Git for Windows](https://gitforwindows.org/)  
+  - Once complete launch **git bash**  
+        <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/GitBashIcon.png" width="100" />
+<br><br>
+        <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/GitBash.png" width="400" />
+<br><br>
+
 -  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
 
-  
-### 1 - Launch a Shell  
 
 - Open the NIOS II Command Shell.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_II_command_shell_select.png" width="600" />
 <br><br><br>  
     
-<p>The shell will look like this:</p>     
+The shell will look like this:  
+<br> 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_Command_Shell.png" width="600" /> 
  
 
