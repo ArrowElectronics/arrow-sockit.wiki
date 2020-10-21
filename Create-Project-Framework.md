@@ -33,4 +33,4 @@
 
 **[Next - Create Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)**  
 **[Back to Acquiring top level files](https://github.com/ArrowElectronics/arrow-sockit/wiki/Acquiring-top-level-files)**  
-**[Back to GHRD top](https://https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
+**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD)**  
