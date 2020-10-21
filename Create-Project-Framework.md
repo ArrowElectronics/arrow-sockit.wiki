@@ -2,7 +2,7 @@
 
 - Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
 - Use the **New Project Wizard** to create a new project. 
-- Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **system_top**, and click **Next**.
+- Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **sockit_gsrd**, and the top-level design entity to **system_top** and click **Next**.
 
 ***Note:*** Path shown in the diagram below is a sample location.
 
@@ -20,9 +20,9 @@
 - click **Next** to add files.  
   
 
-- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SE](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf) Mainstream** devices to arrive at the **5CSEMA5F31C8** and select it. Then click **Next**, then **Finish**.
+- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SX](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSXFC6D6F31C6** and select it. Then click **Next**, then **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection.png" width="600" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/SelectDevice.png" width="700" />  
 <br><br>  
   
    - Click __OK__.
