@@ -14,7 +14,7 @@
 
   ___Note:___ _Only the `.v` file may be visible.  In the File Name category, select __All Files__ to see all files._  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_files.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/AddFiles.png" width="700" />  
 <br>    
 
 - click **Next** to add files.  
@@ -22,13 +22,9 @@
 
 - On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SX](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSXFC6D6F31C6** and select it. Then click **Next**, then **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/SelectDevice.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SelectDevice.png" width="700" />  
 <br><br>  
   
-   - Click __OK__.
-<br>  
-<br>  
-
 
 ***
 
