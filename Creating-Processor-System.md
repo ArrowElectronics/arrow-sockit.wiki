@@ -22,15 +22,27 @@ Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and 
 
 This action opens the **HPS** configuration window.
 
-- In the **FPGA Interfaces** tab, 
-   - un-check all boxes.  
-   - Leave the **AXI Bridges** set to their defaults.
-   - In the **FPGA-to-HPS SDRAM Interface** section:
-     - Change **f2h_sdram0** type to be **Avalon-MM Bidirectional** and keep it 64-bit. 
-     - Use the `+` to add 2 more interfaces: **f2h_sdram1** and **f2h_sdram2** as type **AXI-3** 64-bit.
-- In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
+### FPGA Interfaces tab:  
+   - **General**  
+     Un-check all boxes, except check the box **Enable System Trace Macrocell hardware events**  
+   - **AXI Bridges**  
+     Leave set to their defaults  
+   - **FPGA-to-HPS SDRAM Interface** section:  
+     Change **f2h_sdram0** type to be **Avalon-MM Bidirectional** and **256-bit**  
+   - **Resets**  
+     Uncheck **Enable HPS-to-FPGA cold reset output**  
+     Uncheck **Enable HPS warm reset handshake signals**  
+     Check **Enable FPGA-to-HPS debug reset request**  
+     Check **Enable FPGA-to-HPS warm reset request**  
+     Check **Enable FPGA-to-HPS cold reset request**  
+   - **DMA Peripheral Request**  
+     Leave set to defaults  
+   - **Interrupts**  
+     Check the box to **Enable FPGA-to-HPS interrupts**
+     Leave the rest unchecked
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS1.png" width="800" />  
+
 <br><br>  
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
