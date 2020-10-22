@@ -83,7 +83,6 @@ This action opens the **HPS** configuration window.
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS_InputClocks.png" width="500" />  
 <br><br>  
 
-
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
    - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `123.333333 MHz` 
    - In the **Peripheral PLL Output Clocks** section, change the **QSPI clock frequency** to `370.0 MHz` 
@@ -140,6 +139,6 @@ In the **System Contents** tab do the following:
 <br>  
 
 
-**[Next - Create Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)**  
+**[Next - Adding other Peripherals](https://github.com/ArrowElectronics/arrow-sockit/wiki/Adding-other-Peripherals)**  
 **[Back to Create Project Framework](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-Project-Framework)**  
 **[Back to GHRD top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
