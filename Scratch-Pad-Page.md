@@ -3,7 +3,7 @@
    - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `123.333333 MHz` 
    - In the **Peripheral PLL Output Clocks** section, change the **QSPI clock frequency** to `370.0 MHz` 
 
-<img src="https://HPS_OutputClocks.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS_OutputClocks.png" width="500" />  
 <br><br>  
 
 ### SDRAM tab
@@ -24,12 +24,12 @@
    | **Memory CAS latency setting** | 5 | 
    | **ODT Rtt nominal value** | RZQ/6 |   
 
-<img src="https://HPS_SDRAM_MemParam.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS_SDRAM_MemParam.png" width="500" />  
 <br><br>  
 
 - Select the **Memory Timing** sub-tab and set the values as shown in the figure below:
 
-<img src="https://HPS_SDRAM_MemTiming.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS_SDRAM_MemTiming.png" width="500" />  
 <br><br>  
 
 - Select the **Board Settings** sub-tab. 
@@ -45,7 +45,7 @@ In the **System Contents** tab do the following:
 - Double-click in the **h2f_reset** row **Export** column and call it **hps_0_h2f_reset**,
 - Make the following connections as show in the diagram below:
 
-<img src="https://PD_HPS_Connections.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PD_HPS_Connections.png" width="700" />  
   
 <br>  
 <br>  
