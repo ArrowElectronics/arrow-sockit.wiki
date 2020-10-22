@@ -15,11 +15,10 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
 
-- Rename it **sys_id**.
-- Connect its **clk** port to **h2f_user1_clock** spine.
-- Connect its **reset** port to the **sys_clk/clk_reset** spine.
-- Connect its **control_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
-
+- Rename it **sysid_qsys**.  
+- Connect its **clk** port to **clk_0/clk** spine.  
+- Connect its **reset** port to the **clk_0/clk_reset** spine.  
+- Leave the **control_slave** bus disconnected for now, this will be connected later.  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
 
 ## Add jtag_uart IP
