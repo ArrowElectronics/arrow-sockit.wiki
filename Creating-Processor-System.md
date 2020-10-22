@@ -22,7 +22,7 @@ Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and 
 
 This action opens the **HPS** configuration window.
 
-### FPGA Interfaces tab:  
+### _FPGA Interfaces_ tab:  
    - **General**  
      Un-check all boxes, except check the box **Enable System Trace Macrocell hardware events**  
    - **AXI Bridges**  
@@ -45,7 +45,7 @@ This action opens the **HPS** configuration window.
 
 <br><br>  
 
-- Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
+### _Peripheral Pins_** tab and set the peripheral pins as follows:  
      | | | |
      |---|---|---|  
      | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
