@@ -45,34 +45,40 @@ This action opens the **HPS** configuration window.
 
 <br><br>  
 
-### _Peripheral Pins_** tab and set the peripheral pins as follows:  
-     | | | |
-     |---|---|---|  
-     | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
-     | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1SS**|  
-     | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |  
-     | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |  
-     | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |  
-     | I2C Controller | _I2C0 pin_ to **HPS I/O Set 1** | _I2C1 pin_ to **HPS I/O Set 0** |  
+### _Peripheral Pins_ tab 
+   Set the peripheral pins as follows, leave all others at their default (unused):   
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins.png" width="700" />  
+   ||||  
+   |---|---|---|  
+   | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
+   | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1 SS**|  
+   | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |  
+   | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |  
+   | SPI Controller | _SPIM0 pin_ to **HPS I/O set 0** | _SPIM0 mode_ to **Single Slave Select** |  
+   | SPI Controller | _SPIM1 pin_ to **HPS I/O set 0** | _SPIM1 mode_ to **Single Slave Select** |  
+   | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |  
+   | I2C Controller | _I2C1 pin_ to **HPS I/O Set 0** | _I2C1 mode_ to **I2C** |  
+
+<img src="https://github.com/.../peripheral_pins.png" width="700" />  
 <br><br>   
 
-- Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
+### _Peripheral Pins Mux Table_  
 - Scroll the table to the right until the GPIO column is visible and click the following pins:
   - GPIO00  
   - GPIO09  
   - GPIO35  
-  - GPIO40-44  
   - GPIO48  
-  - GPIO53-59  
+  - GPIO53-56  
   - GPIO61  
-  - GPIO65
+  - GPIO62  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_mx_table.png" width="800" />  
+
+<img src="https://github.com/ArrowElectronics/... PeripheralMuxTable.png " width="800" />  
 <br><br>  
+
+### _HPS Clocks_ tab  
  
-- Select the **HPS Clocks** tab and keep all settings in the **Input Clocks** sub-tab at defaults.
+- Keep all settings in the **Input Clocks** sub-tab at defaults.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/input_clocks.png" width="500" />  
 <br><br>  
