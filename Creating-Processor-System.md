@@ -80,7 +80,7 @@ This action opens the **HPS** configuration window.
  
 - Keep all settings in the **Input Clocks** sub-tab at defaults.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/input_clocks.png" width="500" />  
+<img src="https://HPS_InputClocks.png" width="500" />  
 <br><br>  
 
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
