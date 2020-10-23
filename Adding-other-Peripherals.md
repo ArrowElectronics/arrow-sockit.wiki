@@ -117,27 +117,17 @@ Make the following assignments
   
 | Port | Base Address | Interrupt (if applicable) |
 |------|--------------|-----------|
-| axi_dmac_0 | 0x0009_0000 | IRQ #4 |   
-| axi_hdmi_tx_0 | 0x000a_0000 | N/A |
+| mm_bridge_0 | 0x0000_0000 | IRQ #4 |   
+| onchip_memory2_0| 0x0000_0000 | N/A |
 | sys_id | 0x0001_0000 | N/A |
-| jtag_uart | 0x0001_0010 | IRQ #0 |
-| dipsw_pio | 0x0001_0030 | IRQ #2 |
+| jtag_uart | 0x0002_0000 | IRQ #2 |
+| dipsw_pio | 0x0001_0080 | IRQ #0 |
 | led_pio | 0x0001_0040 | N/A |
-| button_pio | 0x0001_0020 | IRQ #1|    
+| button_pio | 0x0001_00c0 | IRQ #1|    
   
 <br>  
 
   
-
-<!--  
-   - Assign axi_dmac_0 to Base address 0x0009_0000 and IRQ #4
-   - Assign axi_hdmi_tx_0 to Base address 0x000a_0000
-   - Assign sys_id to Base address 0x0001_0000
-   - Assign jtag_uart to Base address 0x0001_0010 and IRQ #0
-   - Assign dipsw_pio to Base address 0x0001_0030 and IRQ #2
-   - Assign led_pio to Base address 0x0001_0040
-   - Assign button_pio to Base address 0x0001_0020 and IRQ #1  
--->  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address.png" width="850" /> 
 
