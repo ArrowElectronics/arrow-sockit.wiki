@@ -1,7 +1,7 @@
 Other peripherals which the user may find useful are added and the finishing touches are done to the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) build.
 
-[Add System ID Peripheral](#add-the-System-id-peripheral-ip)\
-[Add JTAG UART](#add-jtag_uart-ip)\
+[Add System ID Peripheral](#add-the-System-id-peripheral)\
+[Add JTAG UART](#add-jtag_uart)\
 [Add DIP Switch IP](#add-dip-switch-ip)\
 [Add LED IP](#add-led-ip)\
 [Add Push Button IP](#add-push-button-ip)\
@@ -11,7 +11,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add Interrupt Capture Module](#add-interrupt-capture-module)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
-## Add the System ID Peripheral IP
+## Add the System ID Peripheral
 - Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**. 
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to `0xacd51302`
@@ -23,15 +23,13 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Connect its **clk** port to **clk_0/clk** spine.  
 - Connect its **reset** port to the **clk_0/clk_reset** spine.  
 - Leave the **control_slave** bus disconnected for now, this will be connected later.  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
 
-## Add jtag_uart IP
+
+## Add jtag_uart
 - Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**  
 - Click **Finish**  
 - Rename it **jtag_uart**  
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections.png" width="700" /> 
 
 ## Add DIP Switch IP
 - Find the **PIO IP** in the IP Catalog. 
@@ -46,8 +44,6 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Rename it **dipsw_pio**. 
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_connections.png" width="700" /> 
-
 
 ## Add LED IP
 -Find the **PIO IP** in the IP Catalog. 
@@ -59,9 +55,6 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 - Rename it **led_pio**. 
 - Double-Click in the Export column of **external_connections** and press the **enter** key
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_connections.png" width="700" /> 
-
 
 ## Add Push Button IP
 -Find the **PIO IP** in the IP Catalog. 
@@ -75,9 +68,6 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 - Rename it **button_pio**. 
 - Double-Click in the Export column of **external_connections** and press the **enter** key
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections.png" width="700" /> 
-
 
 ## Add JTAG to Avalon Master Bridges
 - Type "jtag" in the IP Catalog search bar to filter the component library.
@@ -108,7 +98,6 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Click **Finish**
 
 
-[Add Interrupt Capture Module](#add-interrupt-capture-module)\
 ## Add Interrupt Capture Module
 - Type "interrupt capture" in the IP Catalog search bar to filter the component library
 - In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
