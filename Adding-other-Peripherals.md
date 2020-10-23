@@ -5,6 +5,10 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add DIP Switch IP](#add-dip-switch-ip)\
 [Add LED IP](#add-led-ip)\
 [Add Push Button IP](#add-push-button-ip)\
+[Add JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
+[Add Onchip Memory](#add-onchip-memory)\
+[Add Avaon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
+[Add Interrupt Capture Module](#add-interrupt-capture-module)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 ## Add the System ID Peripheral IP
@@ -23,32 +27,23 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 ## Add jtag_uart IP
 - Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
-- Double-click it to add it to the **System Contents**. 
-- Click **Finish**.
-- Rename it **jtag_uart**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **avalon_jtag_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
+- Double-click it to add it to the **System Contents**  
+- Click **Finish**  
+- Rename it **jtag_uart**  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections.png" width="700" /> 
-
 
 ## Add DIP Switch IP
 - Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to `2` and the Direction to `Input`
+- Set the Width to `4` and the Direction to `Input`
 - Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
-- Check the **Generate IRQ** box and set the **IRQ Type:** to **LEVEL**
+- Check the **Generate IRQ** box and set the **IRQ Type:** to **EDGE**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch.png" width="600" /> 
 
 - Rename it **dipsw_pio**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_connections.png" width="700" /> 
@@ -57,15 +52,12 @@ Other peripherals which the user may find useful are added and the finishing tou
 ## Add LED IP
 -Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to `2` and the Direction to **Output**
+- Set the Width to `4` and the Direction to **Output**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led.png" width="600" /> 
 
 - Rename it **led_pio**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_connections.png" width="700" /> 
@@ -74,21 +66,57 @@ Other peripherals which the user may find useful are added and the finishing tou
 ## Add Push Button IP
 -Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to **1** and the Direction to **Input**
-- Check the **Synchronously capture** boxe in the **Edge capture register** section and set the Edge Type to **FALLING**
+- Set the Width to **4** and the Direction to **Input**
+- Check the **Synchronously capture** box in the **Edge capture register** section and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
 
 - Rename it **button_pio**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections.png" width="700" /> 
+
+
+## Add JTAG to Avalon Master Bridges
+- Type "jtag" in the IP Catalog search bar to filter the component library.
+- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **JTAG to Avalon Master Bridge**  
+- Double-click it to add it to the **System Contents**. 
+- Click **Finish**
+- Repeat this two more time to create a total of three JTAG to Avalon Master Bridges
+- Rename them as follows: **hps_only_master**, **fpga_only_master**, and **f2sdram_only_master**
+
+
+## Add Onchip Memory
+- Type "onchip" in the IP Catalog search bar to filter the component library.
+- In the _IP Catalog_ under _Basic Functions > On Chip Memory_ find the **On Chip Memory (RAM or ROM) Intel FPGA IP**  
+- Double-click it to add it to the **System Contents**  
+- Set the _S1 Data width_ to **64** and the _Total memory size_ to **65536** _bytes_  
+- Leave the rest of the setting at their default  
+- Rename it **onchip_memory2_0** (which should be the default)  
+- Click **Finish**  
+
+
+## Add Avaon MM Pipeline Bridge
+- Type "pipeline" in the IP Catalog search bar to filter the component library
+- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **Avaon-MM Pipeline Bridge** 
+- Double-click it to add it to the **System Contents**
+- Check the box for _Use automatically-determined address width_
+- Leave the rest of the setting at their default
+- Rename it **mm_bridge_0** (which should be the default)
+- Click **Finish**
+
+
+[Add Interrupt Capture Module](#add-interrupt-capture-module)\
+## Add Interrupt Capture Module
+- Type "interrupt capture" in the IP Catalog search bar to filter the component library
+- In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
+- Double-click it to add it to the **System Contents**
+- Check the box for _Use automatically-determined address width_
+- Leave the rest of the setting at their default
+- Rename it **mm_bridge_0** (which should be the default)
+- Click **Finish**
 
 
 ## Assign Base Addresses and Interrupt Numbers
