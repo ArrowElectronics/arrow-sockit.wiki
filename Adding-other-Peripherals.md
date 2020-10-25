@@ -45,10 +45,10 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the Width to `4` and the Direction to `Input`
 - Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
 - Check the **Generate IRQ** box and set the **IRQ Type:** to **EDGE**
-- Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch.png" width="600" /> 
 
+- Click **Finish**.
 - Rename it **dipsw_pio**. 
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
@@ -57,11 +57,11 @@ All of the peripherals will be added before any connections are made. Because th
 -Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to `4` and the Direction to **Output**
-- Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led.png" width="600" /> 
 
-- Rename it **led_pio**. 
+- Click **Finish**
+- Rename it **led_pio**
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
 ## Add Push Button IP
@@ -70,11 +70,11 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the Width to **4** and the Direction to **Input**
 - In the **Edge capture register** section check the **Synchronously capture** box and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
-- Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
 
-- Rename it **button_pio**. 
+- Click **Finish**  
+- Rename it **button_pio**  
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
 ## Add JTAG to Avalon Master Bridges
@@ -136,9 +136,15 @@ All of the peripherals will be added before any connections are made. Because th
 - Leave the default name **in_system_sources_probes_0**  
 
 ## Make System Connections 
-- Connect its **clk** port to **clk_0/clk** spine.  
-- Connect its **reset** port to the **clk_0/clk_reset** spine.  
-- Leave the **control_slave** bus disconnected for now, this will be connected later.  
+- At this point all the peripherals have been added to the system. The next step is to connect the clock, reset, master, and slave busses 
+- Use the diagram below to make these system connections
+- There are two methods for establishing a connection:
+  1. By clicking the small circle that intersects the horizontal and vertical bus lines.
+  2. Right-clicking the component, select _Connections_, and then select the bus(es) desired.
+- As an example, for the **sysid_qsys** peripheral:
+   - Connect the **clk** port to **clk_0/clk** spine
+   - Connect the **reset** port to the **clk_0/clk_reset** spine.  
+   - Connect the **control_slave** bus to both the fpga_only_master.master and mm_bridge_0.m0 buses.  
 
 
 ## Assign Base Addresses and Interrupt Numbers
