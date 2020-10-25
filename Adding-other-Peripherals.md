@@ -147,7 +147,11 @@ All of the peripherals will be added before any connections are made. Because th
    - Connect the **clk** port to **clk_0/clk** spine
    - Connect the **reset** port to the **clk_0/clk_reset** spine.  
    - Connect the **control_slave** bus to both the fpga_only_master.master and mm_bridge_0.m0 buses.  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SysIdConnections.png" width="850" /> 
+
 - There are many connections, and for an orderly process of going about this it is recommended that the user go by the vertical spines, starting with the left-most spine (clk_0.clk) and go down. Note that there are several master buses that have no connections: hps_0.hsf_reset, hps_0.hsf_axi_master, and hps_0.f2h_irq1.
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SystemConnections.png" width="850" /> 
 
 ## Assign Base Addresses and Interrupt Numbers
 
@@ -173,9 +177,7 @@ Make the following assignments
   
 <br>  
 
-  
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address.png" width="850" /> 
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/AddressesIrq.png" width="850" /> 
 
 ## Conclude settings in Platform Designer
 
