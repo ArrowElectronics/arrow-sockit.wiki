@@ -128,6 +128,7 @@ In the **System Contents** tab do the following:
 - Double-click in the **hps_io** row **Export** column and call it **hps_0_hps_io**,
 - Double-click in the **h2f_reset** row **Export** column and call it **hps_0_h2f_reset** (the default value)
 - Make the following connections as show in the diagram below:
+Note: to make a connection simply click on the circle at the intersection of the horizontal and vertical lines. 
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PD_HPS_Connections.png" width="700" />  
   
