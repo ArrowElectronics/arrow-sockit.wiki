@@ -23,6 +23,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-click it to add it to the **System Contents**
 - Check the box for _Use automatically-determined address width_
 - Leave the rest of the setting at their default
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/MM_Bridge.png" width="400" /> 
 - Click **Finish**
 - Leave the default name **mm_bridge_0**  
 
@@ -33,9 +34,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the Width to **4** and the Direction to **Input**
 - In the **Edge capture register** section check the **Synchronously capture** box and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
-
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/ButtonPIO.png" width="400" /> 
 - Click **Finish**  
 - Rename it **button_pio**  
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
@@ -48,9 +47,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the Width to `4` and the Direction to `Input`
 - Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
 - Check the **Generate IRQ** box and set the **IRQ Type:** to **EDGE**
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch.png" width="600" /> 
-
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/DipSwPIO.png" width="400" /> 
 - Click **Finish**.
 - Rename it **dipsw_pio**. 
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
@@ -60,9 +57,7 @@ All of the peripherals will be added before any connections are made. Because th
 -Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to `4` and the Direction to **Output**
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led.png" width="600" /> 
-
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/LED_PIO.png" width="400" /> 
 - Click **Finish**
 - Rename it **led_pio**
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
@@ -75,6 +70,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the _S1 Data width_ to **64** and the _Total memory size_ to **65536** _bytes_  
 - Leave the rest of the setting at their default  
 - Click **Finish**  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/OnChipMem.png" width="400" /> 
 - Leave the default name **onchip_memory2_0**  
 
 
@@ -83,9 +79,7 @@ All of the peripherals will be added before any connections are made. Because th
 - In the _IP Catalog_ under _Interface Protocols > Serial_ find the **JTAG UART Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**  
 - Leave the default settings
-
-<JtagUart.png>
-
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/JtagUart.png" width="400" /> 
 - Click **Finish**  
 - Rename it **jtag_uart**  
 
@@ -97,6 +91,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Change the _IRQ_PORT_COUNT_ to 3
 - Leave the rest of the setting at their default
 - Click **Finish**
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InterruptCapture.png" width="400" /> 
 - Rename it **ILC**
 
 
@@ -105,9 +100,8 @@ All of the peripherals will be added before any connections are made. Because th
 - In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verfication > Debug and Performance_ find the **System ID Peripheral Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**. 
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
-
 - Click **Finish**.
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SysID.png" width="400" /> 
 - Highlight the System ID peripheral and either hit F2 or right-click and select _Rename_. Rename the peripheral to **sysid_qsys**.  
 
 
@@ -117,6 +111,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**
 - Repeat this two more time to create a total of three JTAG to Avalon Master Bridges
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/JtagAvaMasterBrg.png" width="400" /> 
 - Rename them as follows: **fpga_only_master**, **f2sdram_only_master**, and **hps_only_master**
 
 
@@ -125,6 +120,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-click it to add it to the **System Contents**
 - Leave the settings at their default
 - Click **Finish**
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InterruptCapture.png" width="400" /> 
 - Leave the default name **intr_capturer_0**  
 
 
@@ -138,6 +134,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Check the box for _Use Source Clock_
 - Leave the rest of the setting at their default
 - Click **Finish**
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InSysSourceProbes.png" width="400" /> 
 - Leave the default name **in_system_sources_probes_0**  
 
 ## Make System Connections 
