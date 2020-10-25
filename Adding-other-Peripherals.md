@@ -1,42 +1,45 @@
 Peripherals in the GHRD are added in this section and the finishing touches are done to the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) build.
 
 The peripherals that will be added:  
-[System ID](#add-the-System-id-peripheral)\
-[JTAG UART](#add-jtag_uart)\
+[Avalon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
+[Push Button IP](#add-push-button-ip)\
 [DIP Switch IP](#add-dip-switch-ip)\
 [LED IP](#add-led-ip)\
-[Push Button IP](#add-push-button-ip)\
-[JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
 [Onchip Memory](#add-onchip-memory)\
-[Avalon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
-[Interrupt Capture Module](#add-interrupt-capture-module)\
+[JTAG UART](#add-jtag_uart)\
 [Interrupt Latency Counter](#add-interrupt-latency-counter)\
+[System ID](#add-the-System-id-peripheral)\
+[JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
+[Interrupt Capture Module](#add-interrupt-capture-module)\
 [In-System Sources and Probes](#add-in-system-sources-and-probes)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 All of the peripherals will be added before any connections are made. Because they are not connected, errors in red will appear in the _Messages_ window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned at the end of this section.
 
-## Add the System ID Peripheral
-- Type "system id" in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) search bar to filter the component library.
-- In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verfication > Debug and Performance_ find the **System ID Peripheral Intel FPGA IP**  
+
+## Add Avalon MM Pipeline Bridge
+- Type "pipeline" in the IP Catalog search bar to filter the component library
+- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **Avaon-MM Pipeline Bridge** 
+- Double-click it to add it to the **System Contents**
+- Check the box for _Use automatically-determined address width_
+- Leave the rest of the setting at their default
+- Click **Finish**
+- Leave the default name **mm_bridge_0**  
+
+
+## Add Push Button IP
+-Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
+- Set the Width to **4** and the Direction to **Input**
+- In the **Edge capture register** section check the **Synchronously capture** box and set the Edge Type to **FALLING**
+- Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 
-- Click **Finish**.
-- Highlight the System ID peripheral and either hit F2 or right-click and select _Rename_. Rename the peripheral to **sysid_qsys**.  
-
-
-## Add JTAG UART
-- Type "jtag_uart" in the IP Catalog search bar to filter the component library.
-- In the _IP Catalog_ under _Interface Protocols > Serial_ find the **JTAG UART Intel FPGA IP**  
-- Double-click it to add it to the **System Contents**  
-- Leave the default settings
-
-<JtagUart.png>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
 
 - Click **Finish**  
-- Rename it **jtag_uart**  
+- Rename it **button_pio**  
+- Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
+
 
 ## Add DIP Switch IP
 - Type "pio" in the IP Catalog search bar to filter the component library.
@@ -64,27 +67,6 @@ All of the peripherals will be added before any connections are made. Because th
 - Rename it **led_pio**
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
-## Add Push Button IP
--Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
-- Double-click it to add it to the **System Contents**. 
-- Set the Width to **4** and the Direction to **Input**
-- In the **Edge capture register** section check the **Synchronously capture** box and set the Edge Type to **FALLING**
-- Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
-
-- Click **Finish**  
-- Rename it **button_pio**  
-- Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
-
-## Add JTAG to Avalon Master Bridges
-- Type "jtag" in the IP Catalog search bar to filter the component library.
-- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **JTAG to Avalon Master Bridge**  
-- Double-click it to add it to the **System Contents**. 
-- Click **Finish**
-- Repeat this two more time to create a total of three JTAG to Avalon Master Bridges
-- Rename them as follows: **hps_only_master**, **fpga_only_master**, and **f2sdram_only_master**
-
 
 ## Add Onchip Memory
 - Type "onchip" in the IP Catalog search bar to filter the component library.
@@ -96,22 +78,17 @@ All of the peripherals will be added before any connections are made. Because th
 - Leave the default name **onchip_memory2_0**  
 
 
-## Add Avalon MM Pipeline Bridge
-- Type "pipeline" in the IP Catalog search bar to filter the component library
-- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **Avaon-MM Pipeline Bridge** 
-- Double-click it to add it to the **System Contents**
-- Check the box for _Use automatically-determined address width_
-- Leave the rest of the setting at their default
-- Click **Finish**
-- Leave the default name **mm_bridge_0**  
+## Add JTAG UART
+- Type "jtag_uart" in the IP Catalog search bar to filter the component library.
+- In the _IP Catalog_ under _Interface Protocols > Serial_ find the **JTAG UART Intel FPGA IP**  
+- Double-click it to add it to the **System Contents**  
+- Leave the default settings
 
+<JtagUart.png>
 
-## Add Interrupt Capture Module
-- In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
-- Double-click it to add it to the **System Contents**
-- Leave the settings at their default
-- Click **Finish**
-- Leave the default name **intr_capturer_0**  
+- Click **Finish**  
+- Rename it **jtag_uart**  
+
 
 ## Add Interrupt Latency Counter
 - Type "interrupt" in the IP Catalog search bar to filter the component library
@@ -121,6 +98,34 @@ All of the peripherals will be added before any connections are made. Because th
 - Leave the rest of the setting at their default
 - Click **Finish**
 - Rename it **ILC**
+
+
+## Add the System ID Peripheral
+- Type "system id" in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) search bar to filter the component library.
+- In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verfication > Debug and Performance_ find the **System ID Peripheral Intel FPGA IP**  
+- Double-click it to add it to the **System Contents**. 
+- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
+
+- Click **Finish**.
+- Highlight the System ID peripheral and either hit F2 or right-click and select _Rename_. Rename the peripheral to **sysid_qsys**.  
+
+
+## Add JTAG to Avalon Master Bridges
+- Type "jtag" in the IP Catalog search bar to filter the component library.
+- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **JTAG to Avalon Master Bridge**  
+- Double-click it to add it to the **System Contents**. 
+- Click **Finish**
+- Repeat this two more time to create a total of three JTAG to Avalon Master Bridges
+- Rename them as follows: **hps_only_master**, **fpga_only_master**, and **f2sdram_only_master**
+
+
+## Add Interrupt Capture Module
+- In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
+- Double-click it to add it to the **System Contents**
+- Leave the settings at their default
+- Click **Finish**
+- Leave the default name **intr_capturer_0**  
 
 
 ## Add In-System Sources and Probes
