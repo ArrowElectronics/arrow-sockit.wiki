@@ -132,20 +132,23 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 ## Assign Base Addresses and Interrupt Numbers
 
-Normally, IP base addresses are assigned by performing this step. From the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) menu bar, select `System -> Assign Base Addresses`.
+Normally, IP base addresses are assigned by performing this step: 
+   From the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) menu bar, select `System -> Assign Base Addresses`.  
 **BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column and modify it, then click the open **lock** icon to the left of it.  
   
 Make the following assignments  
   
 | Port | Base Address | Interrupt (if applicable) |
 |------|--------------|-----------|
-| mm_bridge_0 | 0x0000_0000 | IRQ #4 |   
+| mm_bridge_0 | 0x0000_0000 | N/A |   
 | onchip_memory2_0| 0x0000_0000 | N/A |
 | sys_id | 0x0001_0000 | N/A |
 | jtag_uart | 0x0002_0000 | IRQ #2 |
 | dipsw_pio | 0x0001_0080 | IRQ #0 |
 | led_pio | 0x0001_0040 | N/A |
-| button_pio | 0x0001_00c0 | IRQ #1|    
+| button_pio | 0x0001_00c0 | IRQ #1 |    
+| intr_capturer_0 | 0x0001_0040 | N/A |
+| in_system_sources_probes_0 | 0x0001_00c0 | N/A |    
   
 <br>  
 
