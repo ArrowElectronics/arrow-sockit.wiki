@@ -138,7 +138,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Leave the default name **in_system_sources_probes_0**  
 
 ## Make System Connections 
-- At this point all the peripherals have been added to the system. The next step is to connect the clock, reset, master, and slave busses 
+- At this point all the peripherals have been added to the system. The next step is to connect the clock, reset, master, and slave buses 
 - Use the diagram below to make these system connections
 - There are two methods for establishing a connection:
   1. By clicking the small circle that intersects the horizontal and vertical bus lines.
@@ -147,7 +147,7 @@ All of the peripherals will be added before any connections are made. Because th
    - Connect the **clk** port to **clk_0/clk** spine
    - Connect the **reset** port to the **clk_0/clk_reset** spine.  
    - Connect the **control_slave** bus to both the fpga_only_master.master and mm_bridge_0.m0 buses.  
-
+- There are many connections, and for an orderly process of going about this it is recommended that the user go by the vertical spines, starting with the left-most spine (clk_0.clk) and go down. Note that there are several master buses that have no connections: hps_0.hsf_reset, hps_0.hsf_axi_master, and hps_0.f2h_irq1.
 
 ## Assign Base Addresses and Interrupt Numbers
 
@@ -162,14 +162,14 @@ Make the following assignments
 | Port | Base Address | Interrupt (if applicable) |
 |------|--------------|-----------|
 | mm_bridge_0 | 0x0000_0000 | N/A |   
-| onchip_memory2_0| 0x0000_0000 | N/A |
-| sys_id | 0x0001_0000 | N/A |
-| jtag_uart | 0x0002_0000 | IRQ #2 |
+| button_pio | 0x0001_00c0 | IRQ #1 |    
 | dipsw_pio | 0x0001_0080 | IRQ #0 |
 | led_pio | 0x0001_0040 | N/A |
-| button_pio | 0x0001_00c0 | IRQ #1 |    
-| intr_capturer_0 | 0x0001_0040 | N/A |
-| in_system_sources_probes_0 | 0x0001_00c0 | N/A |    
+| onchip_memory2_0| 0x0000_0000 | N/A |
+| jtag_uart | 0x0002_0000 | IRQ #2 |
+| ILC | 0x0004_0000 | N/A |
+| sysid_qsys | 0x0001_0000 | N/A |
+| intr_capturer_0 | 0x0003_0000 | N/A |    
   
 <br>  
 
