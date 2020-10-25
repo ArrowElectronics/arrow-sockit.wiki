@@ -1,7 +1,6 @@
 ## Create the Processor System using _Platform Designer_
 
 - Open _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ from [_Quartus Prime_](https://www.intel.com/content/www/us/en/programmable/documentation/yoq1529444104707.html) via one of the two methods below:   
-  
 
    - `Tools -> Platform Designer` menu, or 
    - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" valign="middle"/> 
@@ -11,16 +10,11 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd.png" width="800" /> 
 
-### Add peripheral modules from the IP Catalog
-
-#### Add the HPS IP (Hard Processor System IP)
+### Add the HPS IP (Hard Processor System IP)
 
 Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps.png" width="800" />  
-<br><br>  
-
-This action opens the **HPS** configuration window.
+This action opens the **HPS** configuration window. Make the following changes:
 
 ### _FPGA Interfaces_ tab:  
    - **General**  
@@ -30,8 +24,7 @@ This action opens the **HPS** configuration window.
    - **FPGA-to-HPS SDRAM Interface** section:  
      Change **f2h_sdram0** type to be **Avalon-MM Bidirectional** and **256-bit**  
    - **Resets**  
-     Uncheck **Enable HPS-to-FPGA cold reset output**  
-     Uncheck **Enable HPS warm reset handshake signals**  
+     Leave the first two boxes unchecked
      Check **Enable FPGA-to-HPS debug reset request**  
      Check **Enable FPGA-to-HPS warm reset request**  
      Check **Enable FPGA-to-HPS cold reset request**  
@@ -49,7 +42,6 @@ This action opens the **HPS** configuration window.
    Set the peripheral pins as follows, leave all others at their default (unused):   
 
    ||||  
-   |---|---|---|  
    | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
    | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1 SS**|  
    | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |  
@@ -73,7 +65,7 @@ This action opens the **HPS** configuration window.
   - GPIO62  
 
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PeripheralMuxTable.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PeripheralMuxTable.png" width="1000" />  
 <br><br>  
 
 ### _HPS Clocks_ tab  
@@ -100,12 +92,13 @@ This action opens the **HPS** configuration window.
 
 - Select the **Memory Parameters** sub-tab and set the following: 
    |||  
-   |--|--|  
+   |_Parameters_|--|  
    | **Memory device speed grade** | 800.0 MHz |
    | **Total interface width** | 32 (which will automatically update the Number of DQS groups to 4)| 
    | **Row address width** | 15 | 
    | **Column address width** | 10 |   
-   | **Memory CAS latency setting** | 5 | 
+   |_Memory Initialization Options_|--|  
+   | **Memory CAS latency setting** | 7 | 
    | **ODT Rtt nominal value** | RZQ/6 |   
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS_SDRAM_MemParam.png" width="500" />  
@@ -124,9 +117,13 @@ This action opens the **HPS** configuration window.
 
 - Click **Finish**.
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps.png" width="800" />  
+<br><br>  
+
+
 In the **System Contents** tab do the following:
 - Double-click in the **hps_io** row **Export** column and call it **hps_0_hps_io**,
-- Double-click in the **h2f_reset** row **Export** column and call it **hps_0_h2f_reset**,
+- Double-click in the **h2f_reset** row **Export** column and call it **hps_0_h2f_reset** (the default value)
 - Make the following connections as show in the diagram below:
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PD_HPS_Connections.png" width="700" />  
