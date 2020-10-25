@@ -1,17 +1,17 @@
 Peripherals in the GHRD are added in this section and the finishing touches are done to the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) build.
 
 The peripherals that will be added:  
-[Add System ID Peripheral](#add-the-System-id-peripheral)\
-[Add JTAG UART](#add-jtag_uart)\
-[Add DIP Switch IP](#add-dip-switch-ip)\
-[Add LED IP](#add-led-ip)\
-[Add Push Button IP](#add-push-button-ip)\
-[Add JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
-[Add Onchip Memory](#add-onchip-memory)\
-[Add Avalon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
-[Add Interrupt Capture Module](#add-interrupt-capture-module)\
-[Add Interrupt Latency Counter](#add-interrupt-latency-counter)\
-[Add In-System Sources and Probes](#add-in-system-sources-and-probes)\
+[System ID Peripheral](#add-the-System-id-peripheral)\
+[JTAG UART](#add-jtag_uart)\
+[DIP Switch IP](#add-dip-switch-ip)\
+[LED IP](#add-led-ip)\
+[Push Button IP](#add-push-button-ip)\
+[JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
+[Onchip Memory](#add-onchip-memory)\
+[Avalon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
+[Interrupt Capture Module](#add-interrupt-capture-module)\
+[Interrupt Latency Counter](#add-interrupt-latency-counter)\
+[In-System Sources and Probes](#add-in-system-sources-and-probes)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 All of the peripherals will be added before any connections are made. Because they are not connected errors in red will appear in the message window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned.
