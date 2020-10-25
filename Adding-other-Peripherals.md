@@ -117,7 +117,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**
 - Repeat this two more time to create a total of three JTAG to Avalon Master Bridges
-- Rename them as follows: **hps_only_master**, **fpga_only_master**, and **f2sdram_only_master**
+- Rename them as follows: **fpga_only_master**, **f2sdram_only_master**, and **hps_only_master**
 
 
 ## Add Interrupt Capture Module
