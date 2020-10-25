@@ -127,6 +127,10 @@ This action opens the **HPS** configuration window. Make the following changes:
 In the **System Contents** tab do the following:
 - Double-click in the **hps_io** row **Export** column and call it **hps_0_hps_io**,
 - Double-click in the **h2f_reset** row **Export** column and call it **hps_0_h2f_reset** (the default value)
+- Double-click in the **f2h_cold_reset_req** row **Export** column and call it **hps_0_f2h_cold_reset_req** (the default value)
+- Double-click in the **f2h_debug_reset_req** row **Export** column and call it **hps_0_f2h_debug_reset_req** (the default value)
+- Double-click in the **f2h_warm_reset_req** row **Export** column and call it **hps_0_f2h_warm_reset_req** (the default value)
+- Double-click in the **f2h_stm_hw_events** row **Export** column and call it **hps_0_f2h_stm_hw_events** (the default value)
 - Make the following connections as show in the diagram below:  
 Note: to make a connection simply click on the circle at the intersection of the horizontal and vertical lines. 
 
