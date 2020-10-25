@@ -21,11 +21,10 @@ All of the peripherals will be added before any connections are made. Because th
 - In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verfication > Debug and Performance_ find the **System ID Peripheral Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**. 
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
-- Click **Finish**.
-
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
 
-- Rename it **sysid_qsys**.  
+- Click **Finish**.
+- Highlight the System ID peripheral and either hit F2 or right-click and select _Rename_. Rename the peripheral to **sysid_qsys**.  
 
 
 ## Add JTAG UART
@@ -33,11 +32,15 @@ All of the peripherals will be added before any connections are made. Because th
 - In the _IP Catalog_ under _Interface Protocols > Serial_ find the **JTAG UART Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**  
 - Leave the default settings
+
+<JtagUart.png>
+
 - Click **Finish**  
 - Rename it **jtag_uart**  
 
 ## Add DIP Switch IP
-- Find the **PIO IP** in the IP Catalog. 
+- Type "pio" in the IP Catalog search bar to filter the component library.
+- In the _IP Catalog_ under _Processors and Peripherals > Peripherals_ find the **PIO (Parallel I/O) Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to `4` and the Direction to `Input`
 - Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
@@ -47,11 +50,11 @@ All of the peripherals will be added before any connections are made. Because th
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch.png" width="600" /> 
 
 - Rename it **dipsw_pio**. 
-- Double-Click in the Export column of **external_connections** and press the **enter** key
+- Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
 
 ## Add LED IP
--Find the **PIO IP** in the IP Catalog. 
+-Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to `4` and the Direction to **Output**
 - Click **Finish**.
@@ -59,20 +62,20 @@ All of the peripherals will be added before any connections are made. Because th
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led.png" width="600" /> 
 
 - Rename it **led_pio**. 
-- Double-Click in the Export column of **external_connections** and press the **enter** key
+- Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
 ## Add Push Button IP
--Find the **PIO IP** in the IP Catalog. 
+-Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to **4** and the Direction to **Input**
-- Check the **Synchronously capture** box in the **Edge capture register** section and set the Edge Type to **FALLING**
+- In the **Edge capture register** section check the **Synchronously capture** box and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
 
 - Rename it **button_pio**. 
-- Double-Click in the Export column of **external_connections** and press the **enter** key
+- Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
 ## Add JTAG to Avalon Master Bridges
 - Type "jtag" in the IP Catalog search bar to filter the component library.
@@ -90,26 +93,25 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the _S1 Data width_ to **64** and the _Total memory size_ to **65536** _bytes_  
 - Leave the rest of the setting at their default  
 - Click **Finish**  
-- Rename it **onchip_memory2_0** (which should be the default)  
+- Leave the default name **onchip_memory2_0**  
 
 
-## Add Avaon MM Pipeline Bridge
+## Add Avalon MM Pipeline Bridge
 - Type "pipeline" in the IP Catalog search bar to filter the component library
 - In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **Avaon-MM Pipeline Bridge** 
 - Double-click it to add it to the **System Contents**
 - Check the box for _Use automatically-determined address width_
 - Leave the rest of the setting at their default
 - Click **Finish**
-- Rename it **mm_bridge_0** (which should be the default)
+- Leave the default name **mm_bridge_0**  
 
 
 ## Add Interrupt Capture Module
-- Type "interrupt capture" in the IP Catalog search bar to filter the component library
 - In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
 - Double-click it to add it to the **System Contents**
 - Leave the settings at their default
 - Click **Finish**
-- Rename it **intr_capturer_0** (which should be the default)
+- Leave the default name **intr_capturer_0**  
 
 ## Add Interrupt Latency Counter
 - Type "interrupt" in the IP Catalog search bar to filter the component library
@@ -131,7 +133,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Check the box for _Use Source Clock_
 - Leave the rest of the setting at their default
 - Click **Finish**
-- Rename it **in_system_sources_probes_0**
+- Leave the default name **in_system_sources_probes_0**  
 
 ## Make System Connections 
 - Connect its **clk** port to **clk_0/clk** spine.  
