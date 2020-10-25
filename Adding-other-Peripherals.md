@@ -1,6 +1,6 @@
 Peripherals in the GHRD are added in this section and the finishing touches are done to the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) build.
 
-The peripherals that will be added:
+The peripherals that will be added:  
 [Add System ID Peripheral](#add-the-System-id-peripheral)\
 [Add JTAG UART](#add-jtag_uart)\
 [Add DIP Switch IP](#add-dip-switch-ip)\
