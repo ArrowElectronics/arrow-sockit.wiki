@@ -1,3 +1,4 @@
+
 ## Create the Processor System using _Platform Designer_
 
 - Open _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ from [_Quartus Prime_](https://www.intel.com/content/www/us/en/programmable/documentation/yoq1529444104707.html) via one of the two methods below:   
@@ -36,21 +37,23 @@ This action opens the **HPS** configuration window. Make the following changes:
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/HPS1.png" width="800" />  
 
-<br><br>  
+<br>  
 
 ### _Peripheral Pins_ tab 
    Set the peripheral pins as follows, leave all others at their default (unused):   
 
-   ||||  
-   | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
-   | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1 SS**|  
-   | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |  
-   | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |  
-   | SPI Controller | _SPIM0 pin_ to **HPS I/O set 0** | _SPIM0 mode_ to **Single Slave Select** |  
-   | SPI Controller | _SPIM1 pin_ to **HPS I/O set 0** | _SPIM1 mode_ to **Single Slave Select** |  
-   | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |  
-   | I2C Controller | _I2C1 pin_ to **HPS I/O Set 0** | _I2C1 mode_ to **I2C** |  
+   | | | |
+   |------|--------------|-----------|
+   | Ethernet Media Access Controller | _EMAC1 pin_ to **HPS I/O Set 0** | _EMAC1 mode_ to **RGMII** |
+   | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1 SS** |
+   | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |
+   | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |
+   | SPI Controller | _SPIM0 pin_ to **HPS I/O set 0** | _SPIM0 mode_ to **Single Slave Select** |
+   | SPI Controller | _SPIM1 pin_ to **HPS I/O set 0** | _SPIM1 mode_ to **Single Slave Select** |
+   | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |
+   | I2C Controller | _I2C1 pin_ to **HPS I/O Set 0** | _I2C1 mode_ to **I2C** |
 
+<br>  
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/PeripheralPins.png" width="700" />  
 <br><br>   
 
