@@ -14,7 +14,7 @@ The peripherals that will be added:
 [In-System Sources and Probes](#add-in-system-sources-and-probes)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
-All of the peripherals will be added before any connections are made. Because they are not connected errors in red will appear in the message window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned.
+All of the peripherals will be added before any connections are made. Because they are not connected, errors in red will appear in the _Messages_ window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned at the end of this section.
 
 ## Add the System ID Peripheral
 - Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
@@ -176,5 +176,5 @@ If there are no messages in red color (or error messages), do the following:
 <br>  
 
 **[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design)**  
-**[Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)**  
+**[Back to Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)**  
 **[Back to GHRD top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
