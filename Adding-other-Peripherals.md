@@ -7,16 +7,18 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add Push Button IP](#add-push-button-ip)\
 [Add JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
 [Add Onchip Memory](#add-onchip-memory)\
-[Add Avaon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
+[Add Avalon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
 [Add Interrupt Capture Module](#add-interrupt-capture-module)\
 [Add Interrupt Latency Counter](#add-interrupt-latency-counter)\
 [Add In-System Sources and Probes](#add-in-system-sources-and-probes)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
+All of the peripherals will be added before any connections are made. Because they are not connected errors in red will appear in the message window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned.
+
 ## Add the System ID Peripheral
 - Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0xacd51302`
+- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
