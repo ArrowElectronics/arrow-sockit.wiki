@@ -9,6 +9,8 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add Onchip Memory](#add-onchip-memory)\
 [Add Avaon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
 [Add Interrupt Capture Module](#add-interrupt-capture-module)\
+[Add Interrupt Latency Counter](#add-interrupt-latency-counter)\
+[Add In-System Sources and Probes](#add-in-system-sources-and-probes)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 ## Add the System ID Peripheral
@@ -84,8 +86,8 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Double-click it to add it to the **System Contents**  
 - Set the _S1 Data width_ to **64** and the _Total memory size_ to **65536** _bytes_  
 - Leave the rest of the setting at their default  
-- Rename it **onchip_memory2_0** (which should be the default)  
 - Click **Finish**  
+- Rename it **onchip_memory2_0** (which should be the default)  
 
 
 ## Add Avaon MM Pipeline Bridge
@@ -94,18 +96,37 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Double-click it to add it to the **System Contents**
 - Check the box for _Use automatically-determined address width_
 - Leave the rest of the setting at their default
-- Rename it **mm_bridge_0** (which should be the default)
 - Click **Finish**
+- Rename it **mm_bridge_0** (which should be the default)
 
 
 ## Add Interrupt Capture Module
 - Type "interrupt capture" in the IP Catalog search bar to filter the component library
 - In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
 - Double-click it to add it to the **System Contents**
-- Check the box for _Use automatically-determined address width_
-- Leave the rest of the setting at their default
-- Rename it **mm_bridge_0** (which should be the default)
+- Leave the settings at their default
 - Click **Finish**
+- Rename it **intr_capturer_0** (which should be the default)
+
+## Add Interrupt Latency Counter
+- Type "interrupt" in the IP Catalog search bar to filter the component library
+- In the _IP Catalog_ under _Processors and Peripherals > Inter-Process Communication_ find the **Interrupt Latency Counter Intel FPGA IP** 
+- Double-click it to add it to the **System Contents**
+- Change the _IRQ_PORT_COUNT_ to 3
+- Leave the rest of the setting at their default
+- Click **Finish**
+- Rename it **ILC**
+
+
+## Add In-System Sources and Probes
+- Type "interrupt" in the IP Catalog search bar to filter the component library
+- In the _IP Catalog_ under _Processors and Peripherals > Inter-Process Communication_ find the **Interrupt Latency Counter Intel FPGA IP** 
+- Double-click it to add it to the **System Contents**
+- Change the _IRQ_PORT_COUNT_ to 3
+- Leave the rest of the setting at their default
+- Click **Finish**
+- Rename it **ILC**
+
 
 
 ## Assign Base Addresses and Interrupt Numbers
