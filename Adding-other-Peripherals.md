@@ -17,7 +17,8 @@ The peripherals that will be added:
 All of the peripherals will be added before any connections are made. Because they are not connected, errors in red will appear in the _Messages_ window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned at the end of this section.
 
 ## Add the System ID Peripheral
-- Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
+- Type "system id" in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) search bar to filter the component library.
+- In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verfication > Debug and Performance_ find the **System ID Peripheral Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**. 
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
 - Click **Finish**.
@@ -25,14 +26,13 @@ All of the peripherals will be added before any connections are made. Because th
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
 
 - Rename it **sysid_qsys**.  
-- Connect its **clk** port to **clk_0/clk** spine.  
-- Connect its **reset** port to the **clk_0/clk_reset** spine.  
-- Leave the **control_slave** bus disconnected for now, this will be connected later.  
 
 
-## Add jtag_uart
-- Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
+## Add JTAG UART
+- Type "jtag_uart" in the IP Catalog search bar to filter the component library.
+- In the _IP Catalog_ under _Interface Protocols > Serial_ find the **JTAG UART Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**  
+- Leave the default settings
 - Click **Finish**  
 - Rename it **jtag_uart**  
 
@@ -133,11 +133,19 @@ All of the peripherals will be added before any connections are made. Because th
 - Click **Finish**
 - Rename it **in_system_sources_probes_0**
 
+## Make System Connections 
+- Connect its **clk** port to **clk_0/clk** spine.  
+- Connect its **reset** port to the **clk_0/clk_reset** spine.  
+- Leave the **control_slave** bus disconnected for now, this will be connected later.  
+
+
 ## Assign Base Addresses and Interrupt Numbers
 
 Normally, IP base addresses are assigned by performing this step: 
    From the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) menu bar, select `System -> Assign Base Addresses`.  
 **BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column and modify it, then click the open **lock** icon to the left of it.  
+
+
   
 Make the following assignments  
   
