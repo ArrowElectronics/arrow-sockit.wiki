@@ -119,15 +119,16 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 
 ## Add In-System Sources and Probes
-- Type "interrupt" in the IP Catalog search bar to filter the component library
-- In the _IP Catalog_ under _Processors and Peripherals > Inter-Process Communication_ find the **Interrupt Latency Counter Intel FPGA IP** 
+- Type "probes" in the IP Catalog search bar to filter the component library
+- In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verification > Debug and Performance > Intel FPGA In-System Sources & Probes_ find the **Intel FPGA In-System Sources & Probes** 
 - Double-click it to add it to the **System Contents**
-- Change the _IRQ_PORT_COUNT_ to 3
+- Change the _The 'Instance ID' of this instance (optional)_ to **RST**
+- Change the _Probe Port Width[0..512]_ to **0**
+- Change the _Source Port Width[0..512]_ to **3**
+- Check the box for _Use Source Clock_
 - Leave the rest of the setting at their default
 - Click **Finish**
-- Rename it **ILC**
-
-
+- Rename it **in_system_sources_probes_0**
 
 ## Assign Base Addresses and Interrupt Numbers
 
