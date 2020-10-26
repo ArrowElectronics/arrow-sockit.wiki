@@ -160,7 +160,7 @@ Note that there are several master buses that have no connections: hps_0.hsf_res
 
 Normally, IP base addresses are assigned by performing this step: 
    From the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) menu bar, select `System -> Assign Base Addresses`.  
-**BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column and modify it, then click the open **lock** icon to the left of it.  
+**BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column and modify it, then click the **open lock** icon to the left of it to **lock** the address.  
 
 
   
@@ -190,7 +190,7 @@ If there are no messages in red color (or error messages), do the following:
 - Click **Close** in the **Save System** window
 - Click **Close** when the **Generate** window finishes
 - Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish**
-
+If there are error messages in red then you very likely made a mistake or missed something. Read the message to understand the location and nature of the problem to help figure how to fix.  
 
 <br>  
 
