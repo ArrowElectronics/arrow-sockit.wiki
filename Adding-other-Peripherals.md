@@ -189,7 +189,7 @@ If there are no messages in red color (or error messages), do the following:
 - Click **Generate** in the **Generation window** that pops up
 - Click **Close** in the **Save System** window
 - Click **Close** when the **Generate** window finishes
-- Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish**
+- Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish**  
 If there are error messages in red then you very likely made a mistake or missed something. Read the message to understand the location and nature of the problem to help figure how to fix.  
 
 <br>  
