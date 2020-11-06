@@ -6,15 +6,16 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/yp-how-it-works-new-diagram.png" width="500" />
 
 # Table of Contents
-1. [Introduction to Yocto](#introduction-to-yocto)  
-2. [Initial Setup](#initial-setup)
-3. [Create a Custom Board Layer](#create-a-custom-board-layer)
-4. [Final Setup](#final-setup)
-5. [Build Yocto](#build-yocto)
-6. [Navigating the Build](navigating-the-build)
-7. [Debugging the Build](debugging-the-build)
-8. [Useful Commands](useful-commands)
-9. [Additional Learning](additional-learning)
+1. [Workshop Presentation]
+2. [Introduction to Yocto](#introduction-to-yocto)  
+3. [Initial Setup](#initial-setup)
+4. [Create a Custom Board Layer](#create-a-custom-board-layer)
+5. [Final Setup](#final-setup)
+6. [Build Yocto](#build-yocto)
+7. [Navigating the Build](navigating-the-build)
+8. [Debugging the Build](debugging-the-build)
+9. [Useful Commands](useful-commands)
+10. [Additional Learning](additional-learning)
 
 
 ## Introduction to Yocto
