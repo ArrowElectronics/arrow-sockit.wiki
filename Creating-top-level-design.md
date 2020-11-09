@@ -1,6 +1,7 @@
 ## Top-Level design
 
 - In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the additional required files to the project.
+
    - `Click Project -> Add/Remove Files` in Project... 
    - Navigate to the project folder and add the following files. 
 
