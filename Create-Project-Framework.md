@@ -2,7 +2,7 @@
 
 - Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
 - Use the **New Project Wizard** to create a new project. 
-- Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **sockit_gsrd**, and the top-level design entity to **sockit_ghrd_top** and click **Next**.
+- Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **sockit_ghrd**, and the top-level design entity to **sockit_ghrd_top** and click **Next**.
 
 ***Note:*** Path shown in the diagram below is a sample location.
 
