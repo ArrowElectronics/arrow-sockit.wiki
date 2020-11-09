@@ -1,6 +1,6 @@
 ## Top-Level design
 
-- In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **system_bd.qsys** to the project.
+- In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **sockit_ghrd.qsys** to the project.
    - `Click Project -> Add/Remove Files` in Project... 
    - Navigate to the project folder and select the **system_bd.qsys** file and click **Open**,
    - Click **OK** in the **Settings - system_top** window.
