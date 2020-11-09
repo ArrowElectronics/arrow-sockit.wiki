@@ -196,7 +196,7 @@ Make the following assignments
 
 ## Specify Interconnect Requirements
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Interconnect Requirements.png" width="400" /> 
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InterconnectRequirements.png" width="400" /> 
 
 ## Conclude settings in Platform Designer
 
