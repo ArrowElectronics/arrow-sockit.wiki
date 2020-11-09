@@ -8,8 +8,8 @@ Files needed:
 
 | File | Description |
 | --- | --- |
-|top/ghrd_top.v | top-level Verilog file |
-|top/sockit_ghrd_assign.tcl| Pin Assignment |
+|sockit_ghrd_top.v | top-level Verilog file |
+|sockit_ghrd_assign.tcl| Pin Assignment |
 |sockit_ghrd_timing.sdc | Timing Constraints |
 |ip sub-folder| custom IP |
   
