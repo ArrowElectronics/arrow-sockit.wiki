@@ -32,15 +32,17 @@ The shell will look like this:
   
         $ cd <path>/intel_trn 
   
-- exec the clone command  
+- exec the clone command and naviage to the hdl sub-folder
  
-        $ git clone https://github.com/ArrowElectronics/hdl.git 
+        $ git clone https://github.com/ArrowElectronics/hdl.git
+
+        $ cd hdl 
   
 - then do the following to update the files in the working tree...  
  
         $ git checkout R20.1_SOCKIT  
 
-- The files listed above are located in the intel_trn/hdl/projects/arrow_ghrd/partial_source sub-folder
+- The project files are located in the projects/arrow_ghrd/partial_source sub-folder
 
 ## Quartus Prime tools 
 In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
