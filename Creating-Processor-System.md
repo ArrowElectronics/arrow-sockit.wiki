@@ -6,10 +6,10 @@
    - `Tools -> Platform Designer` menu, or 
    - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" valign="middle"/> 
 in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **unsaved.qsys**. 
-- Do a `File -> Save As …` to give it the name **system_bd.qsys**.
+- Do a `File -> Save As …` to give it the name **sockit_ghrd.qsys**.
 - When _Saving_ is done, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sockit_ghrd.png" width="800" /> 
 
 ### Add the HPS IP (Hard Processor System IP)
 
