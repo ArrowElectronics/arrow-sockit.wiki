@@ -8,10 +8,10 @@ Files needed:
 
 | File | Description |
 | --- | --- |
-|system_top.v | top-level Verilog file |
-|tei0022_system_assign.tcl| Pin Assignment |
-|system_constr.sdc | Timing Constraints |
-|ad40xx_system_assign.tcl| Supplemental Pin Assignment for AD40XX Reference Design|
+|ghrd_top.v | top-level Verilog file |
+|soc_system.qsf| Pin Assignment |
+|soc_system_timing.sdc | Timing Constraints |
+|ip sub-folder| custom IP |
   
 ## Acquiring Source Files  
   
