@@ -194,6 +194,10 @@ Make the following assignments
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/AddressesIrq.png" width="850" /> 
 
+## Specify Interconnect Requirements
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Interconnect Requirements.png" width="400" /> 
+
 ## Conclude settings in Platform Designer
 
 If there are no messages in red color (or error messages), do the following:
