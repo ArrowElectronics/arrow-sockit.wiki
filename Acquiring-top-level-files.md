@@ -8,9 +8,9 @@ Files needed:
 
 | File | Description |
 | --- | --- |
-|ghrd_top.v | top-level Verilog file |
-|soc_system.qsf| Pin Assignment |
-|soc_system_timing.sdc | Timing Constraints |
+|top/ghrd_top.v | top-level Verilog file |
+|top/sockit_ghrd_assign.tcl| Pin Assignment |
+|sockit_ghrd_timing.sdc | Timing Constraints |
 |ip sub-folder| custom IP |
   
 ## Acquiring Source Files  
@@ -28,21 +28,21 @@ The shell will look like this:
 <br><br>
 
 ### 2 - Clone the HDL repository  
-- create and navigate to a selected directory where the project will be stored  
+- create and navigate to a selected directory where the project will be stored. we will use a directory named intel_trn for this workshop 
   
-        $ cd <path to project location on your machine> 
+        $ cd <path>/intel_trn 
   
 - exec the clone command  
-
  
         $ git clone https://github.com/ArrowElectronics/hdl.git 
   
 - then do the following to update the files in the working tree...  
-
-        $ cd hdl  
+ 
         $ git checkout R20.1_SOCKIT  
 
-- The 3 files listed above are in <path to project location on your machine>/hdl/projects/arrow_ghrd/tei0022/partial_source
+- The files listed above are in <path>/hdl/projects/arrow_ghrd/partial_source
+
+        $ cd <path>/intel_trn/hdl/projects/arrow_ghrd/partial_source
 
 ## Quartus Prime tools 
 In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
