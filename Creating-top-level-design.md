@@ -8,7 +8,6 @@
 | File | Description |
 | --- | --- |
 |sockit_ghrd/synthesis/sockit_ghrd.qip | Platform Designer IP reference file |
-|/top/config_soc.v| verilog configuration file |
 |ip/edge_detect/altera_edge_detector | edge detect verilog source file |
 
 - Click **OK** in the **Settings - system_top** window.
