@@ -15,8 +15,11 @@
 
 - Perform the **Analysis & Synthesis** <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" valign="middle" /> step to be able to add pin assignments,
 - Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
-   - At the tcl prompt, type    
+   - At the tcl prompt, type  
+  
     `$ source sockit_ghrd_assign.tcl`
+
+- This will assign all pins for the project. There are a few hundred so this will take a few minutes to complete.
 
 - Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />.
   
