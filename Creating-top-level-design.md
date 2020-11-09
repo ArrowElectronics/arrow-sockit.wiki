@@ -11,7 +11,7 @@
 |/top/config_soc.v| verilog configuration file |
 |ip/edge_detect/altera_edge_detector | edge detect verilog source file |
 
-   - Click **OK** in the **Settings - system_top** window.
+- Click **OK** in the **Settings - system_top** window.
 
 - Perform the **Analysis & Synthesis** <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" valign="middle" /> step to be able to add pin assignments,
 - Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
