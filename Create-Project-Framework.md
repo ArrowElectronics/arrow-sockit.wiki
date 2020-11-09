@@ -6,7 +6,7 @@
 
 ***Note:*** Path shown in the diagram below is a sample location.
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/NewProjWizard.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/NewProjWizard.png" width="800" />  
   
 - On the next screen select **Empty project** and click **Next**.  
 
