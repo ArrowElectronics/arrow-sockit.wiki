@@ -40,9 +40,7 @@ The shell will look like this:
  
         $ git checkout R20.1_SOCKIT  
 
-- The files listed above are in <path>/hdl/projects/arrow_ghrd/partial_source
-
-        $ cd <path>/intel_trn/hdl/projects/arrow_ghrd/partial_source
+- The files listed above are in <path>/intel_trn/hdl/projects/arrow_ghrd/partial_source
 
 ## Quartus Prime tools 
 In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
