@@ -1,15 +1,15 @@
 # Table of Contents
 
-1. [Overview](overview)
-2. [Reference Material](reference-material)
-3. [Prerequisites](prerequisites)
-4. [Controlling LEDs](controlling-leds)
-5. [Reading Push Button State](reading-push-button-state)
-6. [Sending Characters Using JTAG UART](sending-characters-using-jtag-uart)
-7. [Exercising Onchip RAM](exercising-onchip-ram)
-8. [Enabling FPGA to HPS and FPGA to SDRAM bridges](enabling-fpga-to-hps-and-fpga-to-sdram-bridges)
-9. [Controlling HPS LEDs](controlling-hps-leds)
-10. [Exercising HPS SDRAM](exercising-hps-sdram)
+1. [Overview](#overview)
+2. [Reference Material](#reference-material)
+3. [Prerequisites](#prerequisites)
+4. [Controlling LEDs](#controlling-leds)
+5. [Reading Push Button State](#reading-push-button-state)
+6. [Sending Characters Using JTAG UART](#sending-characters-using-jtag-uart)
+7. [Exercising Onchip RAM](#exercising-onchip-ram)
+8. [Enabling FPGA to HPS and FPGA to SDRAM bridges](#enabling-fpga-to-hps-and-fpga-to-sdram-bridges)
+9. [Controlling HPS LEDs](#controlling-hps-leds)
+10. [Exercising HPS SDRAM](#exercising-hps-sdram)
 
 ## Overview
 
