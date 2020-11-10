@@ -183,4 +183,4 @@ The <nop>GHRD includes a JTAG master that is connected to the FPGA2SDRAM bridge.
 In order to run the memory test for 4 locations, type the following command in the System Console:
 <pre>mem_rand_test_f2s 4</pre>
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_f2s_rand.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_f2s_rand.jpg" width="900" />
