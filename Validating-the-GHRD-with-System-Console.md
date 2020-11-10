@@ -30,8 +30,8 @@ Note that the examples on this page assume the Arrow !SoCKit GHRD is used.
 For more information about GHRD see [[GSRDGhrd][GHRD Overview]].
 
 For more information about System Console, refer to
-   * [[http://www.altera.com/literature/hb/qts/qts_qii53028.pdf?GSA_pos=5&WT.oss_r=1&WT.oss=system%20console][Analyzing and Debugging Designs with the System Console]].
-   * [[http://www.altera.com/literature/wp/wp-01170-system-console.pdf?GSA_pos=1&WT.oss_r=1&WT.oss=system%20console%20white%20paper][System Console Whitepaper]]
+   * [Analyzing and Debugging Designs with the System Console](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_system_console.pdf).
+   * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)
 ## Prerequisites
 
 1. Unzip the GHRD archive [[https://s3.amazonaws.com/rocketboards/releases/2016.10/sockit-ghrd/ghrd/sockit_ghrd_16.0.tar.gz][sockit_ghrd_16.0.tar.gz]] to the home folder and use the instructions from [[GSRDCompileHardwareDesign160ArrowSoCKitEdition][Compiling the Hardware Design]] to compile the FPGA design.
