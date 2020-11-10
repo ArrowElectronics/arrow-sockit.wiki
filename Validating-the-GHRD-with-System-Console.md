@@ -1,6 +1,17 @@
-%TOC%
+# Table of Contents
 
----++ Overview
+1. [Overview](overview)
+2. [Reference Material](reference-material)
+3. [Prerequisites](prerequisites)
+4. [Controlling LEDs](controlling-leds)
+5. [Reading Push Button State](reading-push-button-state)
+6. [Sending Characters Using JTAG UART](sending-characters-using-jtag-uart)
+7. [Exercising Onchip RAM](exercising-onchip-ram)
+8. [Enabling FPGA to HPS and FPGA to SDRAM bridges](enabling-fpga-to-hps-and-fpga-to-sdram-bridges)
+9. [Controlling HPS LEDs](controlling-hps-leds)
+10. [Exercising HPS SDRAM](exercising-hps-sdram)
+
+## Overview
 
 System Console is an FPGA system debugging tool that is part of the Quartus II package.
 
@@ -14,14 +25,14 @@ Note that all the interaction happens between FPGA and System Console running on
 
 Note that the examples on this page assume the Arrow !SoCKit GHRD is used.
 
----++ Reference Material
+## Reference Material
 
 For more information about GHRD see [[GSRDGhrd][GHRD Overview]].
 
 For more information about System Console, refer to
    * [[http://www.altera.com/literature/hb/qts/qts_qii53028.pdf?GSA_pos=5&WT.oss_r=1&WT.oss=system%20console][Analyzing and Debugging Designs with the System Console]].
    * [[http://www.altera.com/literature/wp/wp-01170-system-console.pdf?GSA_pos=1&WT.oss_r=1&WT.oss=system%20console%20white%20paper][System Console Whitepaper]]
----++ Prerequisites
+## Prerequisites
 
 1. Unzip the GHRD archive [[https://s3.amazonaws.com/rocketboards/releases/2016.10/sockit-ghrd/ghrd/sockit_ghrd_16.0.tar.gz][sockit_ghrd_16.0.tar.gz]] to the home folder and use the instructions from [[GSRDCompileHardwareDesign160ArrowSoCKitEdition][Compiling the Hardware Design]] to compile the FPGA design.
 
@@ -50,7 +61,7 @@ For more information about System Console, refer to
 
 <img alt="system-console-script.png" src="%ATTACHURL%/system-console-script.png" title="system-console-script.png" />
 
----++ Controlling LEDs
+## Controlling LEDs
 
 The Development Kit has 4 LEDs that are connected to the FPGA. They are D14..D17 marked as LED 3..0. The LEDs are turned OFF by default.
 
@@ -74,7 +85,7 @@ The Development Kit has 4 LEDs that are connected to the FPGA. They are D14..D17
 
 <img alt="sc_led.jpg" src="%ATTACHURL%/sc_led.jpg" title="sc_led.jpg" />
 
----++ Reading Push Button State
+## Reading Push Button State
 
 The Development Kit has two push buttons that are connected to the FPGA. The are marked as KEY0 and KEY1.
 
@@ -96,7 +107,7 @@ System Console will read the push button interrupt status every five seconds and
 5. Type the following command to turn off interrupt monitoring:
 <pre>irq_monitor_off</pre>
 
----++ Sending Characters Using JTAG UART
+## Sending Characters Using JTAG UART
 
 The <nop>GHRD contains a JTAG UART sof IP core, that can be used to transfer data between FPGA and the host PC. On the host PC, the data is handled by the nios2-terminal application.
 
@@ -116,7 +127,7 @@ juart_data_write 0x49</pre>
 3. The NIOS Console will display the two characters that were sent, spelling the word "HI":
 
 <img alt="nios-terminal-message.png" src="%ATTACHURL%/nios-terminal-message.png" title="nios-terminal-message.png" />
----++ Exercising Onchip RAM
+## Exercising Onchip RAM
 
 The <nop>GHRD contains an FPGA Onchip memory soft IP core. The System Console TCL script includes a simple memory test routine that writes some values to random memory locations and reads them back to verify they are correct.
 
@@ -125,7 +136,7 @@ In order to run the memory test for 4 locations, type the following command in t
 
 <img alt="system-console-memory.png" src="%ATTACHURL%/system-console-memory.png" title="system-console-memory.png" />
 
----++ Enabling FPGA to HPS and FPGA to SDRAM bridges
+## Enabling FPGA to HPS and FPGA to SDRAM bridges
 
 The following two examples require that the FPGA to HPS and FPGA to SDRAM bridges are enabled.
 
@@ -138,7 +149,7 @@ The following two examples require that the FPGA to HPS and FPGA to SDRAM bridge
 
 <img alt="bridge_enable.jpg" src="%ATTACHURL%/bridge_enable.jpg" title="bridge_enable.jpg" />
 
----++ Controlling HPS LEDs
+## Controlling HPS LEDs
 
 The GHRD includes a secure JTAG master that is connected to the FPGA2HPS bridge. This allows system console access to any part of the HPS memory map.
 
@@ -164,7 +175,7 @@ The Development Kit has 4 LEDs that are connected to the HPS. They are D10..D13 
 
 <img alt="sc_hps_led.jpg" src="%ATTACHURL%/sc_hps_led.jpg" title="sc_hps_led.jpg" />
 
----++ Exercising HPS SDRAM
+## Exercising HPS SDRAM
 
 The <nop>GHRD includes a JTAG master that is connected to the FPGA2SDRAM bridge. This allows System Console direct access to the SDRAM connected to the HPS memory controller. The System Console TCL script includes a simple memory test routine that writes some values to random memory locations and reads them back to verify they are correct.
 
