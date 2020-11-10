@@ -51,15 +51,15 @@ For more information about System Console, refer to
 
 5. In Qsys, go to *Tools -&gt; System Console*
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/system-console-started.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
 
 6. Run the *pwd* command in system console to make sure the current folder is *~/sockit_ghrd/*. If it is not, then execute *cd* command to change the current folder accordingly.
 
-<img alt="system-console-pwd.png" src="%ATTACHURL%/system-console-pwd.png" title="system-console-pwd.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-pwd.png" width="900" />
 
 7. Run the GHRD script by typing *source ghrd_sc_script.tcl*
 
-<img alt="system-console-script.png" src="%ATTACHURL%/system-console-script.png" title="system-console-script.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-script.png" width="900" />
 
 ## Controlling LEDs
 
@@ -83,7 +83,7 @@ The Development Kit has 4 LEDs that are connected to the FPGA. They are D14..D17
 6. Turn all LED on by typing the following command
 <pre>led_on 0xF</pre>
 
-<img alt="sc_led.jpg" src="%ATTACHURL%/sc_led.jpg" title="sc_led.jpg" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_led.jpg" width="900" />
 
 ## Reading Push Button State
 
@@ -102,7 +102,7 @@ System Console will read the push button interrupt status every five seconds and
 
 4. Press button KEY1 on the development board. The irq monitor will indicate that the button is pressed until a *button_data_read_clear* will be run to clear the status.
 
-<img alt="system-console-button.png" src="%ATTACHURL%/system-console-button.png" title="system-console-button.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-button.png" width="900" />
 
 5. Type the following command to turn off interrupt monitoring:
 <pre>irq_monitor_off</pre>
@@ -116,7 +116,7 @@ The <nop>GHRD contains a JTAG UART sof IP core, that can be used to transfer dat
 $ nios2-terminal
 </pre>
 
-<img alt="nios-terminal-started.png" src="%ATTACHURL%/nios-terminal-started.png" title="nios-terminal-started.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/nios-terminal-started.png" width="900" />
 
 2. In System Console, type the following commands to send characters to the host PC:
 <pre>juart_data_write 0x48
@@ -126,7 +126,8 @@ juart_data_write 0x49</pre>
 
 3. The NIOS Console will display the two characters that were sent, spelling the word "HI":
 
-<img alt="nios-terminal-message.png" src="%ATTACHURL%/nios-terminal-message.png" title="nios-terminal-message.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/nios-terminal-message.png" width="900" />
+
 ## Exercising Onchip RAM
 
 The <nop>GHRD contains an FPGA Onchip memory soft IP core. The System Console TCL script includes a simple memory test routine that writes some values to random memory locations and reads them back to verify they are correct.
@@ -134,7 +135,7 @@ The <nop>GHRD contains an FPGA Onchip memory soft IP core. The System Console TC
 In order to run the memory test for 4 locations, type the following command in the System Console:
 <pre>mem_rand_test 4</pre>
 
-<img alt="system-console-memory.png" src="%ATTACHURL%/system-console-memory.png" title="system-console-memory.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-memory.png" width="900" />
 
 ## Enabling FPGA to HPS and FPGA to SDRAM bridges
 
@@ -147,7 +148,7 @@ The following two examples require that the FPGA to HPS and FPGA to SDRAM bridge
 3. Use the following command to enable the bridges
 <pre>run bridge_enable_handoff</pre>
 
-<img alt="bridge_enable.jpg" src="%ATTACHURL%/bridge_enable.jpg" title="bridge_enable.jpg" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/bridge_enable.jpg" width="900" />
 
 ## Controlling HPS LEDs
 
@@ -173,7 +174,7 @@ The Development Kit has 4 LEDs that are connected to the HPS. They are D10..D13 
 6. Turn all LED on by typing the following command
 <pre>hps_led_on 0xf</pre>
 
-<img alt="sc_hps_led.jpg" src="%ATTACHURL%/sc_hps_led.jpg" title="sc_hps_led.jpg" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_hps_led.jpg" width="900" />
 
 ## Exercising HPS SDRAM
 
@@ -182,4 +183,4 @@ The <nop>GHRD includes a JTAG master that is connected to the FPGA2SDRAM bridge.
 In order to run the memory test for 4 locations, type the following command in the System Console:
 <pre>mem_rand_test_f2s 4</pre>
 
-<img alt="sc_f2s_rand.jpg" src="%ATTACHURL%/sc_f2s_rand.jpg" title="sc_f2s_rand.jpg" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_f2s_rand.png" width="900" />
