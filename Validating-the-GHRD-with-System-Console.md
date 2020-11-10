@@ -27,8 +27,6 @@ Note that the examples on this page assume the Arrow !SoCKit GHRD is used.
 
 ## Reference Material
 
-For more information about GHRD see [[GSRDGhrd][GHRD Overview]].
-
 For more information about System Console, refer to
    * [Analyzing and Debugging Designs with the System Console](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_system_console.pdf).
    * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)
