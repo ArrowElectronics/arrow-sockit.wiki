@@ -122,7 +122,7 @@ $ nios2-terminal
 <pre>juart_data_write 0x48
 juart_data_write 0x49</pre>
 
-<img alt="system-console-uart.png" src="%ATTACHURL%/system-console-uart.png" title="system-console-uart.png" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-uart.png" width="900" />
 
 3. The NIOS Console will display the two characters that were sent, spelling the word "HI":
 
