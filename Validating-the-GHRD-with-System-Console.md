@@ -51,7 +51,7 @@ For more information about System Console, refer to
 
 5. In Qsys, go to *Tools -&gt; System Console*
 
-<img alt="system-console-started.png" src="%ATTACHURL%/system-console-started.png" title="system-console-started.png" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/system-console-started.png" width="900" />
 
 6. Run the *pwd* command in system console to make sure the current folder is *~/sockit_ghrd/*. If it is not, then execute *cd* command to change the current folder accordingly.
 
