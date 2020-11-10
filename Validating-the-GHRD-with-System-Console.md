@@ -146,7 +146,7 @@ The following two examples require that the FPGA to HPS and FPGA to SDRAM bridge
 2. Press the warm reset and press any key to halt the uboot autoboot
 
 3. Use the following command to enable the bridges
-<pre>run bridge_enable_handoff</pre>
+<pre>bridge enable</pre>
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/bridge_enable.jpg" width="900" />
 
