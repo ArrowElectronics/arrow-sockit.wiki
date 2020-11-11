@@ -7,9 +7,6 @@
 5. [Reading Push Button State](#reading-push-button-state)
 6. [Sending Characters Using JTAG UART](#sending-characters-using-jtag-uart)
 7. [Exercising Onchip RAM](#exercising-onchip-ram)
-8. [Enabling FPGA to HPS and FPGA to SDRAM bridges](#enabling-fpga-to-hps-and-fpga-to-sdram-bridges)
-9. [Controlling HPS LEDs](#controlling-hps-leds)
-10. [Exercising HPS SDRAM](#exercising-hps-sdram)
 
 ## Overview
 
@@ -134,51 +131,3 @@ In order to run the memory test for 4 locations, type the following command in t
 <pre>mem_rand_test 4</pre>
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-memory.png" width="900" />
-
-## Enabling FPGA to HPS and FPGA to SDRAM bridges
-
-The following two examples require that the FPGA to HPS and FPGA to SDRAM bridges are enabled.
-
-1. Follow the prerequisites for Booting the !SoCKit  : [[ArrowSoCKITEvaluationBoard160LinuxGettingStarted][Booting Linux Using Prebuilt SD Card Image]]
-
-2. Press the warm reset and press any key to halt the uboot autoboot
-
-3. Use the following command to enable the bridges
-<pre>bridge enable</pre>
-
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/bridge_enable.jpg" width="900" />
-
-## Controlling HPS LEDs
-
-The GHRD includes a secure JTAG master that is connected to the FPGA2HPS bridge. This allows system console access to any part of the HPS memory map.
-
-The Development Kit has 4 LEDs that are connected to the HPS. They are D10..D13 marked as H_LED 3..0. The LEDs are turned OFF by default.
-
-1. Use the following command to turn all LEDs off:
-<pre>hps_led_off</pre>
-
-2. Turn on LED D10 by typing the following command:
-<pre>hps_led_on 0x8</pre>
-
-3. Turn on LED D11 by typing the following command:
-<pre>hps_led_on 0x4</pre>
-
-4. Turn on LED D12 by typing the following command:
-<pre>hps_led_on 0x2</pre>
-
-5. Turn on LED D13 by typing the following command:
-<pre>hps_led_on 0x1</pre>
-
-6. Turn all LED on by typing the following command
-<pre>hps_led_on 0xf</pre>
-
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_hps_led.jpg" width="900" />
-
-## Exercising HPS SDRAM
-
-The <nop>GHRD includes a JTAG master that is connected to the FPGA2SDRAM bridge. This allows System Console direct access to the SDRAM connected to the HPS memory controller. The System Console TCL script includes a simple memory test routine that writes some values to random memory locations and reads them back to verify they are correct.
-
-In order to run the memory test for 4 locations, type the following command in the System Console:
-<pre>mem_rand_test_f2s 4</pre>
-
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/sc_f2s_rand.jpg" width="900" />
