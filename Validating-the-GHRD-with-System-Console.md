@@ -98,7 +98,7 @@ System Console will read the push button interrupt status every five seconds and
 
 ## Sending Characters Using JTAG UART
 
-The <nop>GHRD contains a JTAG UART sof IP core, that can be used to transfer data between FPGA and the host PC. On the host PC, the data is handled by the nios2-terminal application.
+The <nop>GHRD contains a JTAG UART soft IP core, that can be used to transfer data between FPGA and the host PC. On the host PC, the data is handled by the nios2-terminal application.
 
 1. Start the Nios II Command shell. Start --> Intel FPGA 20.1.0.711 Lite Edition --> Nios II Command Shell
 
