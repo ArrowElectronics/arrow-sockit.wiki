@@ -108,13 +108,13 @@ The <nop>GHRD contains a JTAG UART sof IP core, that can be used to transfer dat
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/nios-terminal-started.png" width="900" />
 
-2. In System Console, type the following commands to send characters to the host PC:
+3. In System Console, type the following commands to send characters to the host PC:
 <pre>juart_data_write 0x48
 juart_data_write 0x49</pre>
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-uart.png" width="900" />
 
-3. The NIOS Console will display the two characters that were sent, spelling the word "HI":
+4. The NIOS Console will display the two characters that were sent, spelling the word "HI":
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/nios-terminal-message.png" width="900" />
 
