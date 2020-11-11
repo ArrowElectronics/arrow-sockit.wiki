@@ -43,9 +43,10 @@ For more information about System Console, refer to
 
 1. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
 
-2. In Quartus II, open the System Console window by going to *Tools --> System Debugging Tools --> System Console
+2. In Quartus II, open the System Console window by going to Tools --> System Debugging Tools --> System Console
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
+
 
 3. Run the GHRD script by typing *source ghrd_sc_script.tcl*
 
