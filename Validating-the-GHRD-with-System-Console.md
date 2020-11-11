@@ -21,8 +21,6 @@ This page demonstrates how to use the System Console to control the development 
 
 Note that all the interaction happens between FPGA and System Console running on host PC. There is no software running on HPS.
 
-Note that the examples on this page assume the Arrow !SoCKit GHRD is used.
-
 ## Reference Material
 
 For more information about System Console, refer to
@@ -106,7 +104,7 @@ The <nop>GHRD contains a JTAG UART sof IP core, that can be used to transfer dat
 
 2. Start the **nios2-terminal** application from a NIOS II command shell:
 
-$ nios2-terminal.exe
+<pre>$ nios2-terminal.exe</pre>
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/nios-terminal-started.png" width="900" />
 
