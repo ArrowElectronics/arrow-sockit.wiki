@@ -31,20 +31,23 @@ For more information about System Console, refer to
 
 ## Program the FPGA
 
-1. Program the FPGA using Quartus II Programmer.
+1. Open Quartus&reg; 20.1
 
+2. Open the Programmer. Tools --> Programmer
+
+3. Program the FPGA. Processing --> Start
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/ProgramFPGA.PNG" width="900" />
 
 ## Start System Console
 
-2. Open Quartus&reg; 20.1
+1. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
 
-3. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
-
-4. In Quartus II, open the System Console window by going to *Tools --> System Debugging Tools --> System Console
+2. In Quartus II, open the System Console window by going to *Tools --> System Debugging Tools --> System Console
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
 
-5. Run the GHRD script by typing *source ghrd_sc_script.tcl*
+3. Run the GHRD script by typing *source ghrd_sc_script.tcl*
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-script.png" width="900" />
 
