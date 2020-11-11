@@ -29,30 +29,19 @@ For more information about System Console, refer to
    * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)
 ## Prerequisites
 
-1. Unzip the GHRD archive [[https://s3.amazonaws.com/rocketboards/releases/2016.10/sockit-ghrd/ghrd/sockit_ghrd_16.0.tar.gz][sockit_ghrd_16.0.tar.gz]] to the home folder and use the instructions from [[GSRDCompileHardwareDesign160ArrowSoCKitEdition][Compiling the Hardware Design]] to compile the FPGA design.
-
-2. Program the FPGA using Quartus II Programmer as described in [[GSRD160QuartusProgrammerArrowSoCKitEdition][FPGA Programming with Quartus II Programmer]].
+1. Program the FPGA using Quartus II Programmer as described in [[GSRD160QuartusProgrammerArrowSoCKitEdition][FPGA Programming with Quartus II Programmer]].
 
 <span style="color: #000000; font-size: 1.385em; line-height: 1em;">Start System Console</span>
 
-1. Start Quartus II
-<pre>~/altera/16.0/quartus/bin/quartus</pre>
+1. Open Quartus&reg; 20.1
 
-2. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/soc_system.qpf*
+2. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
 
-3. In Quartus II, start the Qsys window by going to *Tools -&gt; Qsys*
-
-4. When Qsys opens, it will ask for a .qsys file. Browse to*~/sockit_ghrd/soc_system.qsys* and click *Open*
-
-5. In Qsys, go to *Tools -&gt; System Console*
+3. In Quartus II, open the System Console window by going to *Tools --> System Debugging Tools --> System Console
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
 
-6. Run the *pwd* command in system console to make sure the current folder is *~/sockit_ghrd/*. If it is not, then execute *cd* command to change the current folder accordingly.
-
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-pwd.png" width="900" />
-
-7. Run the GHRD script by typing *source ghrd_sc_script.tcl*
+4. Run the GHRD script by typing *source ghrd_sc_script.tcl*
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-script.png" width="900" />
 
