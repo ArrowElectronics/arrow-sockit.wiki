@@ -37,7 +37,7 @@ For more information about System Console, refer to
 
 3. Program the FPGA. Processing --> Start
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/ProgramFPGA.PNG" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/ProgramFPGA.png" width="900" />
 
 ## Start System Console
 
