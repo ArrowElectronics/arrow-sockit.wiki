@@ -2,11 +2,12 @@
 
 1. [Overview](#overview)
 2. [Reference Material](#reference-material)
-3. [Prerequisites](#prerequisites)
-4. [Controlling LEDs](#controlling-leds)
-5. [Reading Push Button State](#reading-push-button-state)
-6. [Sending Characters Using JTAG UART](#sending-characters-using-jtag-uart)
-7. [Exercising Onchip RAM](#exercising-onchip-ram)
+3. [Program the FPGA](#program-the-fpga)
+4. [Start System Console](#start-system-console)
+5. [Controlling LEDs](#controlling-leds)
+6. [Reading Push Button State](#reading-push-button-state)
+7. [Sending Characters Using JTAG UART](#sending-characters-using-jtag-uart)
+8. [Exercising Onchip RAM](#exercising-onchip-ram)
 
 ## Overview
 
@@ -27,21 +28,23 @@ Note that the examples on this page assume the Arrow !SoCKit GHRD is used.
 For more information about System Console, refer to
    * [Analyzing and Debugging Designs with the System Console](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_system_console.pdf).
    * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)
-## Prerequisites
 
-1. Program the FPGA using Quartus II Programmer as described in [[GSRD160QuartusProgrammerArrowSoCKitEdition][FPGA Programming with Quartus II Programmer]].
+## Program the FPGA
 
-<span style="color: #000000; font-size: 1.385em; line-height: 1em;">Start System Console</span>
+1. Program the FPGA using Quartus II Programmer.
 
-1. Open Quartus&reg; 20.1
 
-2. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
+## Start System Console
 
-3. In Quartus II, open the System Console window by going to *Tools --> System Debugging Tools --> System Console
+2. Open Quartus&reg; 20.1
+
+3. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
+
+4. In Quartus II, open the System Console window by going to *Tools --> System Debugging Tools --> System Console
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
 
-4. Run the GHRD script by typing *source ghrd_sc_script.tcl*
+5. Run the GHRD script by typing *source ghrd_sc_script.tcl*
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-script.png" width="900" />
 
