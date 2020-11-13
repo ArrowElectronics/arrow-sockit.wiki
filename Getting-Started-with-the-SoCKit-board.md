@@ -1,10 +1,10 @@
 ## Overview
 
-The Intel PSG SoC combines a Hard Processing System (HPS) and an FPGA on a single device.  The HPS has dual core ARM Cortex-A9 MPUs and a host of peripherals such as DDR3 controllers, Ethernet MACs, SPI controllers and many more.  
+The **Intel PSG SoC** combines a **Hard Processing System (HPS)** and an FPGA on a single device.  The HPS has dual core **ARM Cortex-A9** **Microprocessor Unit** (**MPU**) and a host of peripherals such as DDR3 controllers, Ethernet MACs, SPI controllers, and many more.  
 
-The FPGA portion of the device is tightly coupled through high performance bridges to the **HPS**.  The designer can add peripherals they create or third-party IP to the FPGA and map it into the HPS.  Thus, you have a flexible and very powerful solution.
+The FPGA portion of the device is tightly coupled through high performance bridges to the HPS.  The designer can add peripherals they create or third-party IP to the FPGA and map it into the HPS.  Thus, you have a flexible and very powerful solution.
 
-The HPS is configured using **Platform Designer**, Intel PSG's SoC/FPGA IP integration tool. Configuration includes selecting DDR memory, determining clock frequencies and selecting which HPS peripherals your design will use. 
+The HPS is configured using **Platform Designer**, Intel PSG's SoC/FPGA IP integration tool. Configuration includes selecting DDR memory, determining clock frequencies, and selecting which HPS peripherals your design will use. 
 
 Platform Designer is also used to define the HPS peripheral pin outs; **Quartus** is used to define the FPGA peripheral pin outs. These two Intel PSG FPGA development tools generate the files needed for the transfer of design information from the hardware to the software domain.  
 
@@ -19,10 +19,12 @@ The diagram below shows three main areas of transfer from the hardware to softwa
   2. The .svd file that describes the FPGA peripherals and is used by the DS-5 register function
   3. The sopcinfo file that describes all of the HPS devices selected in Platform Designer and also those custom peripherals added in the FPGA. These are used to build a device tree. The device tree is used by the Linux kernel to determine which device drivers to load at boot time.
 
+<br>  
+
 ## Getting Started  
 
 ### Quartus Prime tools 
-In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
+The user must download and install the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This workshop was done with Quartus Lite Edition version 20.1.  
 
 This link is to a video called [Introduction to Using the Intel® Quartus® Prime Software](https://www.youtube.com/watch?v=Ah6XQUHTumo) (uses the Standard Edition but it applies to the Lite as well).   
 
@@ -30,17 +32,14 @@ This link is to a video called [Introduction to Using the Intel® Quartus® Prim
 This is the link to [Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite).
 Verify that the **Lite Edition** and **20.1** are selected, then follow instructions to download and install.  
   
-<br>  
-
 
 ### Acquire the SocKit  
 If you don't already have a SocKit it can be purchased from Arrow here: [Arrow's SocKit](https://www.arrow.com/en/products/sockit/arrow-development-tools)  
 
-<br>  
-
             
 ### Get the Cyclone V SoCKit ready for the Labs  
 Connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
+
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Sockit.jpg" width="700"/>   
 
   - Connect the micro or mini (Rev E) USB cable to the USB host connector on your laptop and to the USB Blaster II connector on the SoCKit.
@@ -66,8 +65,8 @@ Verify that the JTAG chain is correctly configured. The JTAG chain switch is loc
 ### Verify the USB Blaster II Device Driver is Installed  
 
   - Turn your SoCKit on by pressing the red power button next to the power connector. 
-  - Open a NIOS II 19.1 Command Shell  
-Select the Windows Start button then go to: Intel PSG 19.1.0.211 Lite Edition -> NIOS II EDS 19.1.0.211 -> NIOS II 19.1 Command Shell  
+  - Open a NIOS II 20.1 Command Shell  
+Select the Windows Start button then go to: Intel PSG 20.1.0.711 Lite Edition -> NIOS II Command Shell  
   - Type jtagconfig at the prompt and press enter.  
   - If the jtagconfig command fails (“No JTAG hardware available”message), then the driver is not installed.  
   - Follow the steps in this document to install the driver [USB BlasterInstall](https://github.com/ArrowElectronics/arrow-sockit/blob/master/USB_BlasterInstall.jpg). Go to section **3.1. Installing the Intel FPGA Download Cable Driver on Windows**.  
