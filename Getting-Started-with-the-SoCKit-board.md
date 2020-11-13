@@ -71,3 +71,10 @@ Select the Windows Start button then go to: Intel PSG 20.1.0.711 Lite Edition ->
   - If the jtagconfig command fails (“No JTAG hardware available”message), then the driver is not installed.  
   - Follow the steps in this document to install the driver [USB BlasterInstall](https://github.com/ArrowElectronics/arrow-sockit/blob/master/USB_BlasterInstall.jpg). Go to section **3.1. Installing the Intel FPGA Download Cable Driver on Windows**.  
 
+***
+
+
+<br>  
+
+**[Next: _Golden Hardware Reference Design (GHRD)_](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
+**[Back to: _Custom SoC FPGA Workshop_](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop)**
