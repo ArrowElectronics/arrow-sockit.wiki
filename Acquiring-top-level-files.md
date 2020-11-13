@@ -44,16 +44,7 @@ The shell will look like this:
 
 - The project files are located in the projects/arrow_ghrd/partial_source sub-folder
 
-## Quartus Prime tools 
-In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
 
-This link is to a video called [Introduction to Using the Intel® Quartus® Prime Software](https://www.youtube.com/watch?v=Ah6XQUHTumo) (uses the Standard Edition but it applies to the Lite as well).   
-
-
-This is the link to [Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite).
-Verify that the **Lite Edition** and **20.1** are selected, then follow instructions to download and install.  
-  
-<br>  
   
 
 ***
