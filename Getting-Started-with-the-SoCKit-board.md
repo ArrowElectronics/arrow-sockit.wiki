@@ -20,19 +20,26 @@ The diagram below shows three main areas of transfer from the hardware to softwa
   3. The sopcinfo file that describes all of the HPS devices selected in Platform Designer and also those custom peripherals added in the FPGA. These are used to build a device tree. The device tree is used by the Linux kernel to determine which device drivers to load at boot time.
 
 ## Getting Started  
-- Acquire the SocKit:  
+
+### Quartus Prime tools 
+In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This lab was done with Lite Edition version 20.1.  
+
+This link is to a video called [Introduction to Using the Intel® Quartus® Prime Software](https://www.youtube.com/watch?v=Ah6XQUHTumo) (uses the Standard Edition but it applies to the Lite as well).   
+
+
+This is the link to [Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite).
+Verify that the **Lite Edition** and **20.1** are selected, then follow instructions to download and install.  
+  
+<br>  
+
+
+### Acquire the SocKit  
 If you don't already have a SocKit it can be purchased from Arrow here: [Arrow's SocKit](https://www.arrow.com/en/products/sockit/arrow-development-tools)  
-- This lab uses Quartus Lite version 19.1.   
-If it is not already installed on your computer go to this link to download: [Quartus Lite 19.1](https://fpgasoftware.intel.com/19.1/?edition=lite&platform=windows). Note that there is no cost for this version.   
-- Install SoCKit Lab Files:   
-  - Create the folder C:\Intel PSG_trn on your PC
-  - Download the lab files by following this link and selecting the Download button: [SoCKIT_Materials_19.1.zip](https://github.com/ArrowElectronics/arrow-sockit/blob/master/SoCKIT_Materials_16.0.zip)
-  - Save to C:\Intel PSG_trn on your PC
-  - Extract the SoCKIT_Materials_19.1.zip file to the default folder shown below.
-  - The C:\Intel PSG_trn directory should now look like this:  
-   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SockitInstallDir16.0.png" width="500"/>   
-             
-## Get the Cyclone V SoCKit ready for the Labs  
+
+<br>  
+
+            
+### Get the Cyclone V SoCKit ready for the Labs  
 Connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Sockit.jpg" width="700"/>   
 
@@ -56,7 +63,7 @@ Verify that the JTAG chain is correctly configured. The JTAG chain switch is loc
   - HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).  
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SW4.jpg" width="500"/>   
 
-## Verify the USB Blaster II Device Driver is Installed  
+### Verify the USB Blaster II Device Driver is Installed  
 
   - Turn your SoCKit on by pressing the red power button next to the power connector. 
   - Open a NIOS II 19.1 Command Shell  
