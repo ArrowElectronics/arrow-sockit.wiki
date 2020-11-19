@@ -36,6 +36,9 @@ Verify that the **Lite Edition** and **20.1** are selected, then follow instruct
 ### Acquire the SocKit  
 If you don't already have a SocKit it can be purchased from Arrow here: [Arrow's SocKit](https://www.arrow.com/en/products/sockit/arrow-development-tools)  
 
+### Install WSL 1  
+Windows Subsystem for Linux (WSL) is required to run various Quartus tools. Intel has put together instructions for doing this. Refer to the following link:  
+[How to install the Windows* Subsystem for Linux* (WSL) on Windows* OS?](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/tools/2019/how-do-i-install-the-windows--subsystem-for-linux---wsl--on-wind.html?wapkw=wsl)  
             
 ### Get the Cyclone V SoCKit ready for the Labs  
 Connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
