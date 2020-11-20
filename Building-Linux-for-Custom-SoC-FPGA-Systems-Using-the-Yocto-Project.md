@@ -8,7 +8,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 # Table of Contents
 1. [Workshop Presentation]
 2. [Introduction to Yocto](#introduction-to-yocto) 
-3. [Prerequisites](#prerequisites 
+3. [Prerequisites](#prerequisites)
 4. [Getting started](#getting-started)
 5. [Create a Custom Board Layer](#create-a-custom-board-layer)
 6. [Final Setup](#final-setup)
