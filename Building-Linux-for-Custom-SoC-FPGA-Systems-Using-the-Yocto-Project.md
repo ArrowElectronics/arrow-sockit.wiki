@@ -26,6 +26,14 @@ The project provides a standard to delivering hardware support and software stac
 
 Historically the project grew from, and works with the OpenEmbedded Project which is where the build system and some of the meta-data are derived.
 
+### Recommended References and Reading
+
+The [yocto Project organization](https://www.yoctoproject.org/) provides a rich set of resources for developers. Areas that we recommend include
+
+* [Getting Started: The Yocto Project Overview](https://www.yoctoproject.org/software-overview/)
+* [Yocto Project Documentation](https://docs.yoctoproject.org/2.7.4/) for the Warrior release.
+* [Community Resources](https://www.yoctoproject.org/learn/) which include Technical articles, presentations and books.
+
 # Initial Setup
 
 git clones etc - take from shell script
