@@ -48,7 +48,9 @@ The user must install [the following packages](https://www.yoctoproject.org/docs
           xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
           xterm
 
-git clones etc - take from shell script
+# Getting Started
+
+## Install Poky
 
 # Final Setup
 
