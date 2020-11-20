@@ -42,9 +42,9 @@ A linux host is required to build with yocto. The [following linux distributions
 The user must install [the following packages](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ubuntu-packages) on the Ubuntu 16.04 LTS host.
 
         $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
-     build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
-     xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
-     xterm
+          build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
+          xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
+          xterm
 
 git clones etc - take from shell script
 
