@@ -35,7 +35,9 @@ The [yocto Project organization](https://www.yoctoproject.org/) provides a rich 
 * [Yocto Project Documentation](https://docs.yoctoproject.org/2.7.4/) for the Warrior release.
 * [Community Resources](https://www.yoctoproject.org/learn/) which include Technical articles, presentations and books.
 
-# Initial Setup
+# Prerequisites
+
+A linux host is required to build with yocto. The [following linux distributions](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#detailed-supported-distros) are supported by yocto. This project has used and verified [Ubuntu 16.04 (LTS)](https://releases.ubuntu.com/16.04/).
 
 git clones etc - take from shell script
 
