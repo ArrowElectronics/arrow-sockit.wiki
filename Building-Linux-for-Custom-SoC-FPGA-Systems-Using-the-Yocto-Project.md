@@ -99,6 +99,8 @@ Once this particular image is built, you can start QEMU, which is a [Quick EMUla
 
         $ runqemu qemux86
 
+This will launch the emulated Linux operating system in a new shell. Use 'root' as the login.
+
 # Customizing Your Build for Specific Hardware
 
 So far, all you have done is quickly built an image suitable for emulation only. This section shows you how to customize your build for specific hardware by adding a hardware layer into the Yocto Project development environment.
@@ -111,7 +113,6 @@ Note: By convention, layer names start with the string "meta-".
 
 Use Git to make a local copy of the layer on your machine. You can put the copy in the top level of the copy of the Poky repository created earlier:
 
-     $ cd my_yocto_project/poky
      $ git clone https://github.com/kraj/meta-altera.git
 
 The hardware layer now exists with other layers inside the Poky reference repository on your build host as meta-altera and contains all the metadata needed to support hardware from Altera, which is owned by Intel.
