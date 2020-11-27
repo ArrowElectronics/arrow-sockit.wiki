@@ -151,6 +151,13 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
      $ bitbake-layers add-layer ../meta-altera
      $ cd ..
 
+## Correct an Error in cyclone5.conf
+
+1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
+2. Navigate to the line 16. Change socfpga_cyclone5_deo_nano_soc.dtb to socfpga_cyclone5_sockit.dtb
+3. Save the file
+
+
 ## Rebuild
 
 Repeat the build. This will incrementally build portions of code specific to the cyclone5 MACHINE and the Linux version selected.
