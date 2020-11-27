@@ -50,7 +50,13 @@ The user must install [the following packages](https://www.yoctoproject.org/docs
 
 # Getting Started
 
-## Install Poky
+This section is derived from the [Yocto Project Quick Build Manual](https://www.yoctoproject.org/docs/2.7.4/brief-yoctoprojectqs/brief-yoctoprojectqs.html)
+
+## Clone Poky
+
+        $ git clone git://git.yoctoproject.org/poky
+
+## Build the Image
 
 # Final Setup
 
