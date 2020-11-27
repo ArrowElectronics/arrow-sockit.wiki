@@ -111,7 +111,7 @@ Note: By convention, layer names start with the string "meta-".
 
 ## Clone the Layer 
 
-Use Git to make a local copy of the layer on your machine. You can put the copy in the top level of the copy of the Poky repository created earlier:
+Use Git to make a local copy of the layer on your machine. You can put the copy in the top level of the Poky repository created earlier:
 
      $ git clone https://github.com/kraj/meta-altera.git
 
