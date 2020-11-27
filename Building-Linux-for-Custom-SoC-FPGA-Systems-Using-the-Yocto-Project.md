@@ -88,7 +88,15 @@ A notification will advise the user that the [local.conf](https://www.yoctoproje
 
         $ bitbake core-image-minimal
 
+The build will sometimes fail due to network stability or temporary unavailability of certain sites. If this occurs, repeat the build command and the build will continue.
+
 This will take up to a few hours to build. Later additions to the build environment will be incremental and will not take as long.
+
+## Simulate Your Image Using QEMU
+
+Once this particular image is built, you can start QEMU, which is a Quick EMUlator that ships with the Yocto Project.
+
+       $ runqemu qemux86
 
 # Final Setup
 
