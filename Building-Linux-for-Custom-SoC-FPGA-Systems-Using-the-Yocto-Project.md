@@ -143,6 +143,16 @@ Continuing with the build/local.conf file.
 
 Before you can use a layer during a build, you must add it to your bblayers.conf file, which is found in the Build Directory's conf directory.
 
+1. Open the build/bblayers.conf file in the default editor, gedit
+2. Insert before the final line of the file the following.   ${TOPDIR}/../meta-altera \
+3. Save the file
+
+## Rebuild
+
+Repeat the build. This will incrementally build portions of code specific to the cyclone5 MACHINE and the Linux version selected.
+
+        $ bitbake core-image-minimal
+
 # Final Setup
 
 	c. add the meta-myboard layer to build/conf/bblayers.conf
