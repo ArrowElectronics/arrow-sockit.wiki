@@ -28,6 +28,14 @@ The project provides a standard to delivering hardware support and software stac
 
 Historically the project grew from, and works with the OpenEmbedded Project which is where the build system and some of the meta-data are derived.
 
+### Workshop goals
+
+Yocto is a broad subject that requires extensive knowledge. This workshop aims to introduce the reader to this build system and the tools that are available from the Yocto Foundation that will assist in self-learning and developing expertise. This workshop will incrementally walk the reader through increasingly complex build systems. While Yocto by definition supports multiple processor architectures, this workshop will focus on SoC FPGAs from Intel.
+
+The workshop will target an Arrow SoCKit Development Board for convenience. These are readily available at arow.com. The reader will initially build an x86 based yocto distribution that can be emulated on an x86 host. A custom Intel (formerly Altera) layer will be added to support Intel and third party (Including Arrow) SoC FPGA custom hardware development kits. A simple Linux system will be built that boots on the Arrow SoCKit Development kit. This will be implemented by adding the Altera BSP layer to the Yocto build system.
+
+Finally, the reader will learn how to create a custom layer to support booting Linux on their own custom Intel SoC FPGA hardware platforms.
+
 ### Recommended References and Reading
 
 The [yocto Project organization](https://www.yoctoproject.org/) provides a rich set of resources for developers. Areas that we recommend include
