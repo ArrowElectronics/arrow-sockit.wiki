@@ -41,6 +41,7 @@ Finally, the reader will learn how to create a custom layer to support booting L
 The [yocto Project organization](https://www.yoctoproject.org/) provides a rich set of resources for developers. Areas that we recommend include
 
 * [Getting Started: The Yocto Project Overview](https://www.yoctoproject.org/software-overview/)
+* [Yocto Project Overview and Concepts Manual](https://www.yoctoproject.org/docs/2.7.4/overview-manual/overview-manual.html)
 * [Yocto Project Documentation](https://docs.yoctoproject.org/2.7.4/) for the Warrior release.
 * [Community Resources](https://www.yoctoproject.org/learn/) which include Technical articles, presentations and books.
 
