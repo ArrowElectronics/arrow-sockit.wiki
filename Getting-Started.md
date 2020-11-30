@@ -1,15 +1,13 @@
-# Getting Started
-
 This section is derived from the [Yocto Project Quick Build Manual](https://www.yoctoproject.org/docs/2.7.4/brief-yoctoprojectqs/brief-yoctoprojectqs.html)
 
-The Yocto Project combines, maintains and validates three (3) key development elements.
+The Yocto Project combines, maintains, and validates three (3) key development elements.
 
 A set of integrated tools to make working with embedded Linux successful, including tools for automated building and testing, processes for board support and license compliance, and component information for custom Linux-based embedded operating systems
 A reference embedded distribution (called Poky)
 The OpenEmbedded build system, co-maintained with the OpenEmbedded Project
 There are many different open source components and tools within the Yocto Project umbrella.
 
-Poky, the reference embedded OS is actually a working BUILD EXAMPLE which will build a small embedded OS with the included build system (BitBake, the build engine and OpenEmbedded-Core, the core build system metadata).
+Poky, the reference embedded OS is actually a working BUILD EXAMPLE which will build a small embedded OS with the included build system (BitBake, the build engine, and OpenEmbedded-Core, the core build system metadata).
 
 The build system is downloaded with Poky build instruction "files" called recipes and layers (defined below). You can alter, copy, or use the Poky build specifics in any way you might need to in order to create your custom embedded Linux.
 
