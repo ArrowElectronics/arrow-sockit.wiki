@@ -96,7 +96,7 @@ Eject the mounted drive before removing the SD card media.
 * Plug in the SD card.
 * Press the Warm Reset button to begin the boot.
 
-This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the username.
+This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
 ## Boot the Linux image on the SoCKit board.	
 
