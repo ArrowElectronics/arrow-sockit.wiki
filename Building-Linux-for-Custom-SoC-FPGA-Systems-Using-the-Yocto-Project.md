@@ -170,8 +170,13 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
         UBOOT_CONFIG ??= "sockit"
 
 3. Line 28 by default builds a Linux devicetree for the Intel Cyclone V Development kit. Modify this line to select the SoCKit.
-        $ UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
-4. Navigate to the line 16. There is a name mismatch for the deo nano board. Change socfpga_cyclone5_deo_nano_soc.dtb to socfpga_cyclone5_deo_sockit.dtb
+
+        UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
+
+4. Navigate to the line 16. There is a name mismatch for the deo nano board. Modify this to the following so the Yocto build does not error out.
+
+        socfpga_cyclone5_deo_sockit.dtb
+
 5. Save the file
 
 
