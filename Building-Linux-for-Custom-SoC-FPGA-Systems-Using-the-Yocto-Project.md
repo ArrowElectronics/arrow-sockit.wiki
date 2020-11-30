@@ -143,12 +143,12 @@ Continuing with the build/local.conf file.
 
 ## Change the Configuration to set the number of Processor Threads
 
-If your build machine has at least 8GB of DRAM then it is advisable to specify the number of threads = 8, otherwise use 4. This specifies how many build processes can be managed in parallel and can shorted build times.
+If your build machine has at least 8GB of DRAM then it is advisable to specify the number of threads = 8, otherwise use 4. This specifies how many build processes can be managed in parallel and can shorten build times.
 
 Continuing with the build/local.conf file.
 
 1. Insert the following line to define the number of build threads. BB_NUMBER_THREADS = "8"
-4. Save the file
+2. Save the file
 
 ## Add Your Layer to the Layer Configuration File
 
@@ -160,11 +160,17 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
      $ bitbake-layers add-layer ../meta-altera
      $ cd ..
 
-## Correct an Error in cyclone5.conf
+## Modify the configuration to target the Arrow SoCKit Development kit. Correct an Error in cyclone5.conf
+
+The cyclone5 configuration file supports builds for a number of different Cyclone V SoC development kits including the Arrow SoCKit. The build defaults to the Intel Cyclone V Development kit. Modify this file to target the SoCKit.
 
 1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
-2. Navigate to the line 16. Change socfpga_cyclone5_deo_nano_soc.dtb to socfpga_cyclone5_sockit.dtb
-3. Save the file
+2. Line 7 by default builds uboot for the Intel Cyclone V SoC Development kit. Modify this line to select the sockit
+        $ UBOOT_CONFIG ??= "sockit"
+3. Line 28 by default builds a Linux devicetree for the Intel Cyclone V Development kit. Modify this line to select the SoCKit.
+        $ UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
+4. Navigate to the line 16. There is a name mismatch for the deo nano board. Change socfpga_cyclone5_deo_nano_soc.dtb to socfpga_cyclone5_deo_sockit.dtb
+5. Save the file
 
 
 ## Rebuild
