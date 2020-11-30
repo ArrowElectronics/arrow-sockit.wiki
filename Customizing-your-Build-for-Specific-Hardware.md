@@ -93,14 +93,17 @@ Eject the mounted drive before removing the SD card media.
 * Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+
+## Boot the Linux image on the SoCKit board.
+
 * Plug in the SD card.
 * Press the Warm Reset button to begin the boot.
 
 This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
-## Boot the Linux image on the SoCKit board.	
+Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access of peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section the reader will learn what constitutes a custom board BSP and how to create the individual items required.
 
-__[Next ](https://github.com/ArrowElectronics/arrow-sockit/wiki/)__
+__[Next Create a Custom Board Layer](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-a-Custom-Board-Layer)__
 
 __[Return to - Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
 
