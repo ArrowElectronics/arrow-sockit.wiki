@@ -58,7 +58,7 @@ The user must install [the following packages](https://www.yoctoproject.org/docs
           xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
           xterm
 
-
+__[Next- Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
 
 # Customizing Your Build for Specific Hardware
 
