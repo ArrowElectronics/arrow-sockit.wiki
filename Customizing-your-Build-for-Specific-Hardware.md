@@ -100,3 +100,8 @@ This order of operation is useful if the reader wishes to see the complete boot 
 
 ## Boot the Linux image on the SoCKit board.	
 
+
+__[Next- Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
+
+__[Return to Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki/Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)__
+
