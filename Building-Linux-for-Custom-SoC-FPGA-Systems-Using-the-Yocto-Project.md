@@ -200,6 +200,18 @@ Use the dd utility to write the yocto image to the SD card.
 
 Eject the mounted drive before removing the SD card media.
 
+## Connect to the target terminal
+
+* A wired Micro USB serial port connection between the host PC and the embedded target is required
+* Plug in the SoCKit DC power supply. Press the power button.
+* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+* Plug in the SD card.
+* Press the Warm Reset button to begin the boot.
+
+This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the username.
+
 ## Boot the Linux image on the SoCKit board.	
 
  
