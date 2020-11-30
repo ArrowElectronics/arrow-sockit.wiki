@@ -186,13 +186,9 @@ Repeat the build. This will incrementally build portions of code specific to the
 
         $ bitbake core-image-minimal
 
-## Boot the Linux image on the SoCKit board.
+## Copy the Linux image to a micro SD card.
 
-Navigate to the images directory
-
-        $ cd build/tmp/deploy/images/cyclone5
-
-wic file
+Yocto builds a complete SD card image, including formatting for binary, FAT, and Linux partitions. 
 
 Insert a micro SD card (at least 4GB) into a USB adaptor. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdX/ where 'X' represents the actual letter (a,b,c,d etc).
 
@@ -200,7 +196,11 @@ Insert a micro SD card (at least 4GB) into a USB adaptor. Determine the device a
 
 Use the dd utility to write the yocto image to the SD card. 
 
-        $ sudo dd if=core-image-minimal-cyclone5<build_number>.rootfs.wic of=/dev/sdX bs=1M seek=0 && sync	
+        $ sudo dd if=build/tmp/deploy/images/cyclone5/core-image-minimal-cyclone5<build_number>.rootfs.wic of=/dev/sdX bs=1M seek=0 && sync
+
+Eject the mounted drive before removing the SD card media.
+
+## Boot the Linux image on the SoCKit board.	
 
  
 
