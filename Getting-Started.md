@@ -47,3 +47,7 @@ Once this particular image is built, you can start QEMU, which is a [Quick EMUla
         $ runqemu qemux86
 
 This will launch the emulated Linux operating system in a new shell. Use 'root' as the login.
+
+__[Next- Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
+
+__[Return to Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki/Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)__
