@@ -51,7 +51,7 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
 The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the SoCKit.
 
 1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
-2. Line 7 by default builds uboot for the Intel Cyclone V SoC Development kit. Modify this line to select the sockit
+2. Line 7 by default builds uboot for the Intel Cyclone V SoC Development kit. Modify this line to select the sockit defconfig for the uboot build.
 
         UBOOT_CONFIG ??= "sockit"
 
