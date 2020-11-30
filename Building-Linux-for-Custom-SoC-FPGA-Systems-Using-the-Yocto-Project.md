@@ -9,7 +9,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 1. [Workshop Presentation]
 2. [Introduction to Yocto](#introduction-to-yocto) 
 3. [Prerequisites](#prerequisites)
-4. [Getting started](#(https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-started)
+4. [Getting started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-started)
 5. [Customizing Your Build for Specific Hardware](#customizing-your-build-for-specific-hardware)
 5. [Create a Custom Board Layer](#create-a-custom-board-layer)
 6. [Final Setup](#final-setup)
