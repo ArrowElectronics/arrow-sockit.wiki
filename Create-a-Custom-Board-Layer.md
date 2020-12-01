@@ -9,8 +9,25 @@ The workshop will provide the source files for the custom BSP and explain their 
 ARM-based SoC processor systems require the following in order to boot to the Linux prompt
 
 1. Bootloader
+2. FPGA Configuration Image file
 2. Linux Devicetree
 3. Linux Kernel with loadable drivers
 4. Linux Roof File System (rootfs)
 
 The custom Yocto Layer will provide recipes to customize all four of these requirements.
+
+## Bootloader
+
+ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available from Intel on github.
+
+The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop). 
+
+Quartus creates a handoff folder during compilation. This folder includes the HPS customization information that uboot requires in order to build a  bootloader for the custom board. These include
+
+* HPS Peripheral selections and pin muxing
+* HPS clock settings
+* SDRAM selections
+
+For Cyclone V SoC and Arria V SoC, the handoff information created by Quartus compilation comes in several formats: C source code, XML and binary files. Bsp-editor takes this information and turns it into source code which is used to build U-Boot. 
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
