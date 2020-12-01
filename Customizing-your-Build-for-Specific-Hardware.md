@@ -90,6 +90,8 @@ Eject the mounted drive before removing the SD card media.
 
 ## Connect to the target terminal
 
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/QSG_PC_201911.png" width="500" />
+
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
 * Plug in the SoCKit DC power supply. Press the power button.
 * Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
