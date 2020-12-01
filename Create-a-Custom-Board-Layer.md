@@ -14,11 +14,11 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 3. Linux Kernel with loadable drivers
 4. Linux Roof File System (rootfs)
 
-The custom Yocto Layer will provide recipes to customize all four of these requirements.
+The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
 ## Bootloader
 
-ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available from Intel on github.
+ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
 
 The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop). 
 
