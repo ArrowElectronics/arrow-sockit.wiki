@@ -36,6 +36,8 @@ Quartus creates a handoff folder during compilation. This folder includes the HP
 
 For Cyclone V SoC and Arria V SoC, the handoff information created by Quartus compilation comes in several formats: C source code, XML and binary files. Bsp-editor takes this information and turns it into source code which is used to build U-Boot. 
 
+The diagram below shows the typical uboot build flow for Cyclone V SoC FPGAs. The following steps will describe how to use the bsp-editor and qts_filter to create the two Source Code flow blocks. The rest of the uboot build will be done by yocto using recipes created for this purpose.
+
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
 
 ### BSP-Editor
