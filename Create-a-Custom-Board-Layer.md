@@ -8,8 +8,8 @@ The workshop will provide the source files for the custom BSP and explain their 
 
 ARM-based SoC processor systems require the following in order to boot to the Linux prompt
 
-1. Bootloader
-2. FPGA Configuration Image file
+1. FPGA Configuration Image file
+2. Bootloader
 2. Linux Devicetree
 3. Linux Kernel with loadable drivers
 4. Linux Roof File System (rootfs)
@@ -28,7 +28,7 @@ The SoC FPGA HPS section is customized based on Platform Designer selections. Th
 
 ## Generate custom uboot source code
 
-The section described below is [derived from the Rocketboard Building Bootloader page](https://rocketboards.org/foswiki/Documentation/BuildingBootloader#Cyclone_V_SoC_45_Boot_from_SD_Card)
+The section described below is [derived from the Rocketboards Building Bootloader page](https://rocketboards.org/foswiki/Documentation/BuildingBootloader#Cyclone_V_SoC_45_Boot_from_SD_Card)
 
 Quartus creates a handoff folder during compilation. This folder includes the HPS customization information that uboot requires in order to build a  bootloader for the custom board. These include
 
