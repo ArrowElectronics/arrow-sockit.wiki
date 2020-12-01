@@ -16,11 +16,17 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
+## Get the Custom Layer source files
+
+git clone etc etc
+
 ## Bootloader
 
 ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
 
 The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop). 
+
+The section described below is [derived from the Rocketboard Building Bootloader page](https://rocketboards.org/foswiki/Documentation/BuildingBootloader#Cyclone_V_SoC_45_Boot_from_SD_Card)
 
 Quartus creates a handoff folder during compilation. This folder includes the HPS customization information that uboot requires in order to build a  bootloader for the custom board. These include
 
@@ -31,3 +37,10 @@ Quartus creates a handoff folder during compilation. This folder includes the HP
 For Cyclone V SoC and Arria V SoC, the handoff information created by Quartus compilation comes in several formats: C source code, XML and binary files. Bsp-editor takes this information and turns it into source code which is used to build U-Boot. 
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
+
+### BSP-Editor
+
+### qts filter
+
+### move the files to the custom layer bsp
+
