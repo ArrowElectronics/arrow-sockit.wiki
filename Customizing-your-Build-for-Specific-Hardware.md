@@ -14,15 +14,15 @@ The hardware layer now exists with other layers inside the Poky reference reposi
 
 ## Change the Configuration to Build for a Specific Machine
 
-The MACHINE variable in the build/local.conf file specifies the machine for the build. The default MACHINE variable was set to qemu. For this example, set the MACHINE variable to "cyclone5". 
+The MACHINE variable in the build/conf/local.conf file specifies the machine for the build. The default MACHINE variable was set to qemu. For this example, set the MACHINE variable to "cyclone5". 
 
-1. Open the build/local.conf file in the default editor, gedit
+1. Open the build/conf/local.conf file in the default editor, gedit
 2. Navigate to the line MACHINE ?= "qemux86". Add a # to the beginning of the line to comment it out.
 3. Insert the following on the next line. MACHINE ?= "cyclone5"
 
 ## Change the Configuration to Build for a Specific Linux Kernel
 
-Continuing with the build/local.conf file.
+Continuing with the build/conf/local.conf file.
 
 1. Insert the following line to define the Linux Kernel provider. PREFERRED_PROVIDER_virtual/kernel ?= "linux-altera-ltsi
 2. Insert the following line to define the Linux Kernel version. PREFERRED_VERSION_linux-altera-ltsi ?= "4.14.130%"
@@ -31,7 +31,7 @@ Continuing with the build/local.conf file.
 
 If your build machine has at least 8GB of DRAM then it is advisable to specify the number of threads = 8, otherwise use 4. This specifies how many build processes can be managed in parallel and can shorten build times.
 
-Continuing with the build/local.conf file.
+Continuing with the build/conf/local.conf file.
 
 1. Insert the following line to define the number of build threads. BB_NUMBER_THREADS = "8"
 2. Save the file
