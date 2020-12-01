@@ -16,15 +16,17 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
-## Get the Custom Layer source files
+# Get the Custom Layer source files
 
 git clone etc etc
 
-## Bootloader
+# Bootloader
 
 ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
 
-The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop). 
+The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop).
+
+## Generate custom uboot source code
 
 The section described below is [derived from the Rocketboard Building Bootloader page](https://rocketboards.org/foswiki/Documentation/BuildingBootloader#Cyclone_V_SoC_45_Boot_from_SD_Card)
 
@@ -40,9 +42,9 @@ The diagram below shows the typical uboot build flow for Cyclone V SoC FPGAs. Th
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
 
-### BSP-Editor
+### Generate source code with the bsp-editor
 
-### qts filter
+### Generate source code with the qts-filter
 
-### move the files to the custom layer bsp
+### Move the files to the custom layer bsp
 
