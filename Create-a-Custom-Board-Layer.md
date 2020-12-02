@@ -16,10 +16,6 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
-# Get the Custom Layer source files
-
-git clone etc etc
-
 # Bootloader
 
 ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
@@ -38,13 +34,37 @@ Quartus creates a handoff folder during compilation. This folder includes the HP
 
 For Cyclone V SoC and Arria V SoC, the handoff information created by Quartus compilation comes in several formats: C source code, XML and binary files. Bsp-editor takes this information and turns it into source code which is used to build U-Boot. 
 
-The diagram below shows the typical uboot build flow for Cyclone V SoC FPGAs. The following steps will describe how to use the bsp-editor and qts_filter to create the two Source Code flow blocks. The rest of the uboot build will be done by yocto using recipes created for this purpose.
+The diagram below shows the typical u-boot build flow for Cyclone V SoC FPGAs. The following steps will describe how to use the bsp-editor and qts_filter to create the two Source Code flow blocks. The rest of the u-boot build will be done by yocto using recipes created for this purpose.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
+
+#### Create a working directory
+
+Create a folder named my_custom_ghrd. Copy the [GHRD project hps_isw_handoff folder that was previously created](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design) to this folder.
+
+### Open an SoC EDS Embedded shell
+
+Open an Embedded shell on the Windows or Linux machine the SoC EDS tools were installed on. /embedded_command_shell.sh 
+
+In Windows navigate to the <SoC EDS Install Directory>/intelFPGA/20.1/embedded and double click on the embedded_command_shell.bat file.
+
+In Linux source the shell script
+
+        $ ~/intelFPGA/20.1/embedded/embedded_command_shell.sh
+
+Change the directory to the working directory
+
+        $ cd <path>/my_custom_ghrd
 
 ### Generate source code with the bsp-editor
 
 ### Generate source code with the qts-filter
+
+### Get the Custom Layer source files
+
+While still in the poky directory. Clone the meta-my-custom-soc-board layer.
+
+        $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
 ### Move the files to the custom layer bsp
 
