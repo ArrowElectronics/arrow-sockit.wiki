@@ -44,7 +44,7 @@ Create a folder named my_custom_ghrd. Copy the [GHRD project hps_isw_handoff fol
 
 ### Open an SoC EDS Embedded shell
 
-Open an Embedded shell on the Windows or Linux machine the SoC EDS tools were installed on. /embedded_command_shell.sh 
+Open an Embedded shell on the Windows or Linux machine the SoC EDS tools were installed on. 
 
 In Windows navigate to the <SoC EDS Install Directory>/intelFPGA/20.1/embedded and double click on the embedded_command_shell.bat file.
 
