@@ -38,7 +38,7 @@ The diagram below shows the typical u-boot build flow for Cyclone V SoC FPGAs. T
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
 
-#### Create a working directory
+### Create a working directory
 
 Create a folder named my_custom_ghrd. Copy the [GHRD project hps_isw_handoff folder that was previously created](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design) to this folder.
 
