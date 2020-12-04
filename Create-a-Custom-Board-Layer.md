@@ -58,6 +58,11 @@ Change the directory to the working directory
 
 ### Generate source code with the bsp-editor
 
+        $ mkdir -p software/bootloader
+
+        $ bsp-create-settings --type spl --bsp-dir software/bootloader --preloader-settings-dir "hps_isw_handoff/soc_system_hps_0" --settings software/bootloader/settings.bsp
+
+
 ### Generate source code with the qts-filter
 
 ### Get the Custom Layer source files
