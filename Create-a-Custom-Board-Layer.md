@@ -80,7 +80,9 @@ Run the qts_filter to take the sources from the handoff folder and the ones gene
 
 ### Get the Custom Layer source files
 
-While still in the poky directory. Clone the meta-my-custom-soc-board layer.
+Clone the meta-my-custom-soc-board layer.
+
+        $ cd <path>/my_custom_project/poky
 
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
