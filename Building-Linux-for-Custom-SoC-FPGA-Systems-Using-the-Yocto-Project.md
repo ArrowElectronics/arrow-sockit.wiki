@@ -47,12 +47,6 @@ The [yocto Project organization](https://www.yoctoproject.org/) provides a rich 
 
 # Prerequisites
 
-## SoC Embedded Development Suite
-
-SoC EDS is required to create the custom bootloader portion of the workshop.
-
-[Download the Standard 20.1 version of this tool](https://fpgasoftware.intel.com/soceds/20.1/?edition=standard&platform=windows&download_manager=direct) and follow the installation instructions. You can use either the Windows or Linux version.
-
 ## Linux host
 
 A linux host is required to build with yocto. We recommend a core i5 or i7 machine with at least 50 Gbytes of free disk space. 100 Gbytes of free disk space is preferred.
@@ -65,6 +59,12 @@ The user must install [the following packages](https://www.yoctoproject.org/docs
           build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
           xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
           xterm
+
+## SoC Embedded Development Suite
+
+SoC EDS is required to create the custom bootloader portion of the workshop.
+
+[Download the Standard 20.1 version of this tool](https://fpgasoftware.intel.com/soceds/20.1/?edition=standard&platform=windows&download_manager=direct) to the Linux host and follow the installation instructions. Select the Linux version of the Download.
 
 __[Next- Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
  
