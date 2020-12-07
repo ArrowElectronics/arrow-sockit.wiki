@@ -4,6 +4,15 @@ This section will describe the constituent parts required in order to boot a Cus
 
 The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the Yocto Reference and Developers manuals.
 
+
+# Get the Custom Layer source files
+
+Clone the meta-my-custom-soc-board layer.
+
+        $ cd <path>/my_yocto_project/poky
+
+        $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
+
 # Requirements for Booting a custom SoC FPGA board
 
 ARM-based SoC processor systems require the following in order to boot to the Linux prompt
@@ -15,14 +24,6 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 4. Linux Roof File System (rootfs)
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
-
-# Get the Custom Layer source files
-
-Clone the meta-my-custom-soc-board layer.
-
-        $ cd <path>/my_yocto_project/poky
-
-        $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
 # Generate custom uboot source code
 
