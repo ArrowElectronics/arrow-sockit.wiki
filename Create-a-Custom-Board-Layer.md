@@ -17,7 +17,9 @@ Clone the meta-my-custom-soc-board layer.
 
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
-# Requirements for Booting a custom SoC FPGA board
+# Generate custom u-boot source code
+
+## Requirements for Booting a custom SoC FPGA board
 
 ARM-based SoC processor systems require the following in order to boot to the Linux prompt
 
@@ -29,9 +31,7 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
-# Generate custom u-boot source code
-
-ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
+ARM processors most commonly use u-boot as the bootloader of choice. u-boot is an open source bootloader and is available on github.
 
 The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop).
 
