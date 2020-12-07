@@ -7,7 +7,7 @@ The workshop will provide the source files for the custom BSP and explain their 
 # Table of Contents
 1. [Get the custom layer source files](#get-the-custom-layer-source-files)
 2. [Generate custom u-boot source code](#generate-custom-u-boot-source-code)
-3. [Examine the custom layer](examine-the-custom-layer)
+3. [Examine the custom layer](#examine-the-custom-layer)
 
 
 # Get the custom layer source files
