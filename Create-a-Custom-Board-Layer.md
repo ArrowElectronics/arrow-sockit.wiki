@@ -24,13 +24,11 @@ Clone the meta-my-custom-soc-board layer.
 
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
-# Bootloader
+# Generate custom uboot source code
 
 ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
 
 The SoC FPGA HPS section is customized based on Platform Designer selections. This was described in the section [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System) in the [Custom SoC FPGA Workshop](https://github.com/ArrowElectronics/arrow-sockit/wiki/Custom-SoC-FPGA-Workshop).
-
-## Generate custom uboot source code
 
 The section described below is [derived from the Rocketboards Building Bootloader page](https://rocketboards.org/foswiki/Documentation/BuildingBootloader#Cyclone_V_SoC_45_Boot_from_SD_Card)
 
