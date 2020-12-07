@@ -5,8 +5,8 @@ This section will describe the constituent parts required in order to boot a Cus
 The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the Yocto Reference and Developers manuals.
 
 # Table of Contents
-1. [Get the custom layer source files](get-the-custom-layer-source-files)
-2. [Generate custom u-boot source code](generate-custom-u-boot-source-code)
+1. [Get the custom layer source files](#get-the-custom-layer-source-files)
+2. [Generate custom u-boot source code](#generate-custom-u-boot-source-code)
 
 
 # Get the custom layer source files
