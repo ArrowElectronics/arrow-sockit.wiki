@@ -86,9 +86,3 @@ Run the qts_filter to take the sources from the handoff folder and the ones gene
         $ ./arch/arm/mach-socfpga/qts-filter.sh cyclone5  ../../../ ../ ../../../../poky/meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/qts/
 
 
-
-
-### Move the files to the custom layer bsp
-
-        $ cp -a ../partial_source/software/bootloader/u-boot-socfpga/board/my-custom-soc-board/qts/ meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/qts/
-
