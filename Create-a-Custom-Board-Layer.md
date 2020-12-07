@@ -53,7 +53,7 @@ Copy the [partial source folder](https://github.com/ArrowElectronics/arrow-socki
 
 ### Generate source code with the bsp-editor
 
-        $ mkdir -p software/bootloader
+        $ cd partial_source && mkdir -p software/bootloader
 
 Run bsp-create-settings with no user options to convert the handoff data into source code
 
