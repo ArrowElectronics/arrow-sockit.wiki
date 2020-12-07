@@ -82,7 +82,7 @@ Run the qts_filter to take the sources from the handoff folder and the ones gene
 
 Clone the meta-my-custom-soc-board layer.
 
-        $ cd <path>/my_custom_project/poky
+        $ cd <path>/my_yocto_project/poky
 
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
