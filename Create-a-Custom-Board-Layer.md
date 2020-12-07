@@ -18,7 +18,7 @@ Clone the meta-my-custom-soc-board layer.
 ARM-based SoC processor systems require the following in order to boot to the Linux prompt
 
 1. FPGA Configuration Image file
-2. Bootloader
+2. u-boot Bootloader
 2. Linux Devicetree
 3. Linux Kernel with loadable drivers
 4. Linux Roof File System (rootfs)
