@@ -4,6 +4,11 @@ This section will describe the constituent parts required in order to boot a Cus
 
 The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the Yocto Reference and Developers manuals.
 
+# Table of Contents
+1. [Get the custom layer source files](get-the-custom-layer-source-files)
+2. [Generate custom u-boot source code](generate-custom-u-boot-source-code)  
+   Deals with the Linux "Software" aspects of development
+
 
 # Get the custom layer source files
 
@@ -25,7 +30,7 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
-# Generate custom uboot source code
+# Generate custom u-boot source code
 
 ARM processors most commonly use uboot as the bootloader of choice. uboot is an open source bootloader and is available on github.
 
