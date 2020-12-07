@@ -5,7 +5,7 @@ This section will describe the constituent parts required in order to boot a Cus
 The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the Yocto Reference and Developers manuals.
 
 
-# Get the Custom Layer source files
+# Get the custom layer source files
 
 Clone the meta-my-custom-soc-board layer.
 
