@@ -88,5 +88,5 @@ Clone the meta-my-custom-soc-board layer.
 
 ### Move the files to the custom layer bsp
 
-        $ cp -R ../partial/source/software/bootloader/u-boot-socfpga/board/my-custom-soc-board/qts /meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/qts
+        $ cp -a ../partial_source/software/bootloader/u-boot-socfpga/board/my-custom-soc-board/qts/ meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/qts/
 
