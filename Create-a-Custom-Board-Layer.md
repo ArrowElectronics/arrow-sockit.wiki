@@ -6,9 +6,9 @@ The workshop will provide the source files for the custom BSP and explain their 
 
 # Table of Contents
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
-1. [Get the custom layer source files](#get-the-custom-layer-source-files)
-2. [Generate custom u-boot source code](#generate-custom-u-boot-source-code)
-3. [Examine the custom layer](#examine-the-custom-layer)
+2. [Get the custom layer source files](#get-the-custom-layer-source-files)
+3. [Generate custom u-boot source code](#generate-custom-u-boot-source-code)
+4. [Examine the custom layer](#examine-the-custom-layer)
 
 # Requirements for Booting a custom SoC FPGA board
 
