@@ -5,9 +5,22 @@ This section will describe the constituent parts required in order to boot a Cus
 The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the Yocto Reference and Developers manuals.
 
 # Table of Contents
+1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 1. [Get the custom layer source files](#get-the-custom-layer-source-files)
 2. [Generate custom u-boot source code](#generate-custom-u-boot-source-code)
 3. [Examine the custom layer](#examine-the-custom-layer)
+
+# Requirements for Booting a custom SoC FPGA board
+
+ARM-based SoC processor systems require the following in order to boot to the Linux prompt
+
+1. FPGA Configuration Image file
+2. u-boot Bootloader
+2. Linux Devicetree
+3. Linux Kernel with loadable drivers
+4. Linux Roof File System (rootfs)
+
+The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
 
 # Get the custom layer source files
@@ -19,18 +32,6 @@ Clone the meta-my-custom-soc-board layer.
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
 # Generate custom u-boot source code
-
-## Requirements for Booting a custom SoC FPGA board
-
-ARM-based SoC processor systems require the following in order to boot to the Linux prompt
-
-1. FPGA Configuration Image file
-2. u-boot Bootloader
-2. Linux Devicetree
-3. Linux Kernel with loadable drivers
-4. Linux Roof File System (rootfs)
-
-The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
 ARM processors most commonly use u-boot as the bootloader of choice. u-boot is an open source bootloader and is available on github.
 
