@@ -11,8 +11,8 @@ The workshop will provide the source files for the custom BSP and explain their 
 4. [Create custom u-boot recipe](#generate-custom-u-boot-source-code)
 5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
-7. [Create custom MACHINE configuration](#generate-custom-u-boot-source-code)
-8. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
+7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
+8. [Create custom MACHINE configuration](#generate-custom-u-boot-source-code)
 
 # Requirements for Booting a custom SoC FPGA board
 
@@ -34,6 +34,10 @@ Clone the meta-my-custom-soc-board layer.
         $ cd <path>/my_yocto_project/poky
 
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
+
+# Examine the custom layer directory structure
+
+
 
 # Generate custom u-boot source code
 
