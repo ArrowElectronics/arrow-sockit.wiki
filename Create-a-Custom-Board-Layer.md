@@ -43,10 +43,10 @@ Clone the meta-my-custom-soc-board layer.
 
 | __Sub-directory__ | __Description__ |
 | --- | --- |
-| conf| contains custom board Machine definition |
-| recipes-bsp| Board Support Package recipes for u-boot and FPGA Image|
-| recipes-images| Build image recipes |
-| recipes-kernel| Linux Kernel related recipes |
+| conf| custom Machine definition |
+| recipes-bsp| BSP recipes for u-boot and FPGA configuration|
+| recipes-images| bitbake build recipes |
+| recipes-kernel| Linux Kernel recipes |
 | wic| SD Card image partition definition |
 
 <br><br>
