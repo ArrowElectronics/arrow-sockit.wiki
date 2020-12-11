@@ -37,6 +37,8 @@ Clone the meta-my-custom-soc-board layer.
 
 # Examine the custom layer directory structure
 
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-structure-layer.png" width="800" />
+
 # Create custom u-boot recipe
 
 ## Generate custom u-boot source code
