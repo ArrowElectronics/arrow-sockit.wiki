@@ -7,8 +7,12 @@ The workshop will provide the source files for the custom BSP and explain their 
 # Table of Contents
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
-3. [Generate custom u-boot source code](#generate-custom-u-boot-source-code)
-4. [Examine the custom layer](#examine-the-custom-layer)
+3. [Create FPGA configuration recipe](#generate-custom-u-boot-source-code)
+4. [Create custom u-boot recipe](#generate-custom-u-boot-source-code)
+5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
+6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
+7. [Create custom MACHINE configuration](#generate-custom-u-boot-source-code)
+8. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
 
 # Requirements for Booting a custom SoC FPGA board
 
@@ -18,7 +22,7 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 2. u-boot Bootloader
 2. Linux Devicetree
 3. Linux Kernel with loadable drivers
-4. Linux Roof File System (rootfs)
+4. Linux Root File System (rootfs)
 
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
