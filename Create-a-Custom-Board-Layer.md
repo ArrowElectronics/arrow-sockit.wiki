@@ -35,7 +35,7 @@ Clone the meta-my-custom-soc-board layer.
 
         $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
 
-# Examine the custom layer directory structure
+## Examine the custom layer directory structure
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-layer-structure.png" width="800" />
 
