@@ -39,6 +39,7 @@ Clone the meta-my-custom-soc-board layer.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-layer-structure.png" width="800" />
 
+
 | __Sub-directory__ | __Description__ |
 | --- | --- |
 | conf| contains custom Machine definition |
@@ -46,6 +47,7 @@ Clone the meta-my-custom-soc-board layer.
 | recipes-images| Build image recipes |
 | recipes-kernel| Linux Kernel related recipes |
 | wic| SD Card image partition definition |
+
 
 # Create custom u-boot recipe
 
