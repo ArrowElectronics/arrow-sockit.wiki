@@ -39,6 +39,7 @@ Clone the meta-my-custom-soc-board layer.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-layer-structure.png" width="800" />
 
+<br>
 
 | __Sub-directory__ | __Description__ |
 | --- | --- |
@@ -48,6 +49,7 @@ Clone the meta-my-custom-soc-board layer.
 | recipes-kernel| Linux Kernel related recipes |
 | wic| SD Card image partition definition |
 
+<br>
 
 # Create custom u-boot recipe
 
