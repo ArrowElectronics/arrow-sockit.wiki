@@ -2,13 +2,13 @@
 
 This section will describe the constituent parts required in order to boot a Custom board based on an Intel Cyclone V SoC FPGA. The reader will learn how to create a custom Yocto layer for this purpose. The Arrow SoCKit development kit will be designated the custom board and this portion of the workshop will use it for that purpose.
 
-The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the Yocto Reference and Developers manuals.
+The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the [Yocto Project Board Support Package (BSP) Developer's Guide.](https://www.yoctoproject.org/docs/2.7.4/bsp-guide/bsp-guide.html)
 
 # Table of Contents
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
-3. [Create FPGA configuration recipe](#create-fpga-configuration-recipe)
-4. [Create custom u-boot recipe](#create-custom-u-boot-recipe)
+3. [Review FPGA configuration recipe](#review-fpga-configuration-recipe)
+4. [Review custom u-boot recipe](#review-custom-u-boot-recipe)
 5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
 7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
@@ -39,19 +39,21 @@ Clone the meta-my-custom-soc-board layer.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-layer-structure.png" width="800" />
 
-<br>
+<br><br>
 
 | __Sub-directory__ | __Description__ |
 | --- | --- |
-| conf| contains custom Machine definition |
-| recipes-bsp| Board Support Package recipes for u-boot and FPGA Image configuration|
+| conf| contains custom board Machine definition |
+| recipes-bsp| Board Support Package recipes for u-boot and FPGA Image|
 | recipes-images| Build image recipes |
 | recipes-kernel| Linux Kernel related recipes |
 | wic| SD Card image partition definition |
 
-<br>
+<br><br>
 
-# Create custom u-boot recipe
+# Review FPGA configuration recipe
+
+# Review custom u-boot recipe
 
 ## Generate custom u-boot source code
 
