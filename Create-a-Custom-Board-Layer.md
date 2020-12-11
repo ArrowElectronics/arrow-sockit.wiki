@@ -7,8 +7,8 @@ The workshop will provide the source files for the custom BSP and explain their 
 # Table of Contents
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
-3. [Create FPGA configuration recipe](#generate-custom-u-boot-source-code)
-4. [Create custom u-boot recipe](#generate-custom-u-boot-source-code)
+3. [Create FPGA configuration recipe](#create-fpga-configuration-recipe)
+4. [Create custom u-boot recipe](#create-custom-u-boot-recipe)
 5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
 7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
@@ -37,9 +37,9 @@ Clone the meta-my-custom-soc-board layer.
 
 # Examine the custom layer directory structure
 
+# Create custom u-boot recipe
 
-
-# Generate custom u-boot source code
+## Generate custom u-boot source code
 
 ARM processors most commonly use u-boot as the bootloader of choice. u-boot is an open source bootloader and is available on github.
 
