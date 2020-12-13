@@ -8,11 +8,12 @@ The workshop will provide the source files for the custom BSP and explain their 
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
 3. [Review FPGA configuration recipe](#review-fpga-configuration-recipe)
+4. [Review custom MACHINE configuration](#review-custom-u-boot-source-code)
 4. [Review custom u-boot recipe](#review-custom-u-boot-recipe)
 5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
 7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
-8. [Create custom MACHINE configuration](#generate-custom-u-boot-source-code)
+
 
 # Requirements for Booting a custom SoC FPGA board
 
@@ -50,6 +51,23 @@ Clone the meta-my-custom-soc-board layer.
 | wic| SD Card image partition definition |
 
 <br><br>
+
+# Review custom MACHINE configuration
+
+The MACHINE configuration file defines the following
+
+1. custom MACHINE name
+2. u-boot build configuration
+3. Linux boot files and configuration parameters
+4. SD card partition definitions
+
+Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in the default editor, gedit.
+
+Line 9, defines the MACHINE name as "my-custom-soc-board". This is the MACHINE name that will be referenced the build/conf/local.conf.
+
+Line 7, selects the u-boot build configuration. This is defined in the socfpga.inc file in the include sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](review-custom-u-boot-recipe) section.
+
+
 
 # Review FPGA configuration recipe
 
