@@ -7,8 +7,8 @@ The workshop will provide the source files for the custom BSP and explain their 
 # Table of Contents
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
-3. [Review FPGA configuration recipe](#review-fpga-configuration-recipe)
-4. [Review custom MACHINE configuration](#review-custom-u-boot-source-code)
+3. [Review custom MACHINE configuration](#review-custom-u-boot-source-code)
+4. [Review FPGA configuration recipe](#review-fpga-configuration-recipe)
 4. [Review custom u-boot recipe](#review-custom-u-boot-recipe)
 5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
