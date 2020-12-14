@@ -8,7 +8,7 @@ The workshop will provide the source files for the custom BSP and explain their 
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
 3. [Review custom MACHINE configuration](review-custom-machine-configuration)
-4. [Review FPGA configuration recipe](#review-fpga-configuration-recipe)
+4. [Review FPGA configuration recipe](review-fpga-configuration-recipe)
 4. [Review custom u-boot recipe](#review-custom-u-boot-recipe)
 5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
@@ -52,90 +52,7 @@ Clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
-# Review custom MACHINE configuration
 
-The MACHINE configuration file defines the following
-
-1. custom MACHINE name
-2. u-boot build configuration
-3. SD card image
-4. extlinux.conf boot configuration
-
-
-Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in the default editor, gedit.
-
-## Create a custom MACHINE name
-
-[KMACHINE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KMACHINE) = "my-custom-soc-board" defines the MACHINE name. This is the MACHINE name that will be referenced the build/conf/local.conf.
-
-## Select a u-boot build configuration
-
-[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the socfpga.inc file in the include sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](#review-custom-u-boot-recipe) section.
-
-## Define SD card image
-
-Yocto creates an complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the sdimage-cyclone5-arria5.wks [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
-
-[WKS_FILE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WKS_FILE) ?= "sdimage-cyclone5-arria5.wks"<br/>
-[IMAGE_FSTYPES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_FSTYPES) +="wic"<br/>
-
-The partition specifics are listed in the sdimage-cyclone5-arria5.wks file which is located in the wic sub-directory. The contents are listed below
-
-\# short-description: Create an SD card image for the Cyclone 5 and Arria 5 SoCs<br/>
-\# long-description: Create an SD card image for the Cyclone 5 and Arria 5 SoCs.<br/>
-\# Boot files are located in the first vfat partition and u-Boot is located in<br/>
-\# the second partition. The Linux rootfs is located in the third partition<br/>
-
-[part](https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#part-or-partition) --source bootimg-partition --ondisk mmcblk -fstype=vfat --label boot --active --align 4 --size 16<br/>
-part --source rawcopy --sourceparams="file=u-boot-with-spl.sfp" --ondisk mmcblk --system-id=a2 --align 4<br/>
-part / --source rootfs --ondisk mmcblk --fstype=ext4 --label root --align 4<br/>
-
-### FAT partition contents
-
-The following lines in the my-custom-soc-board.conf file define the contents of the FAT partition.
-
-[IMAGE_BOOT_FILES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_BOOT_FILES) ?= "<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${FPGA_CONFIG}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${[KERNEL_DEVICETREE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KERNEL_DEVICETREE)}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${[KERNEL_IMAGETYPE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KERNEL_IMAGETYPE)}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;extlinux.conf;extlinux/extlinux.conf<br/>
-
-A snapshot of the partition contents is shown below.
-
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/sd_card_contents.png" width="600" /><br/><br/>
-
-| __Name__ | __Description__ |
-| --- | --- |
-| extlinux sub-directory containing the extlinux.conf file| u-boot boot configuration file |
-| socfpga_cyclone5_my_custom_soc_board.dtb| Linux flattened devicetree file |
-| soc_system.rbf| FPGA configuration Raw Binary File |
-| zImage| Linux kernel |<br/>
-
- 
-## Define a boot configuration
-
-u-boot can be configured to use the EXTLINUX boot methodology. Yocto automatically creates an extlinux.conf bootloader configuration file. This configuration file provides u-boot with the names and locations of the files needed to boot Linux. For more information examine the section titled "Boot Configuration Files" in the [u-boot README.distro file](https://gitlab.denx.de/u-boot/u-boot/raw/master/doc/README.distro)
-
-__extlinux.conf__ is created by Yocto based on the following portion of the my-custom-soc-board.conf file utilizing the [uboot-extlinux-config.bbclass](https://github.com/openembedded/openembedded-core/blob/master/meta/classes/uboot-extlinux-config.bbclass)
-
-UBOOT_EXTLINUX ?= "1"<br/>
-UBOOT_EXTLINUX_LABELS ?= "default"<br/>
-UBOOT_EXTLINUX_DEFAULT_LABEL ?= "my custom soc board"<br/>
-
-UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_my_custom_soc_board.dtb"<br/>
-UBOOT_EXTLINUX_ROOT_default ?= "root=/dev/mmcblk0p3"<br/>
-UBOOT_EXTLINUX_MENU_DESCRIPTION_default ?= "my custom soc board"<br/>
-UBOOT_EXTLINUX_KERNEL_IMAGE_default ?= "../${KERNEL_IMAGETYPE}"<br/>
-UBOOT_EXTLINUX_FDTDIR_default ?= "../"<br/>
-UBOOT_EXTLINUX_KERNEL_ARGS_default ?= "rootwait rw earlycon"<br/>
-
-This is a listing of the resultant extlinux.conf configuration file Yocto will create for the custom board
-
-__\#Generic Distro Configuration file generated by OpenEmbedded<br/>
-LABEL my custom soc board<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;KERNEL ../zImage<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FDT ../socfpga_cyclone5_my_custom_soc_board.dtb<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;APPEND root=/dev/mmcblk0p3 rootwait rw earlycon console=${console},${baudrate}<br/>__
 
 # Review FPGA configuration recipe
 
