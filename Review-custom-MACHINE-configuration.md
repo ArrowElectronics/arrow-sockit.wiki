@@ -1,8 +1,8 @@
-The MACHINE configuration file defines the following
+The MACHINE configuration file includes the following
 
 1. custom MACHINE name
-2. u-boot build configuration
-3. SD card image
+2. u-boot build configuration selection
+3. SD card image definition
 4. extlinux.conf boot configuration
 
 
