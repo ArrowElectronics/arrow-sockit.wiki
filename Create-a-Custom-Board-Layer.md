@@ -79,14 +79,14 @@ Yocto creates an complete SD card image file for the user. The image is created 
 WKS_FILE ?= "sdimage-cyclone5-arria5.wks"<br/>
 IMAGE_FSTYPES +="wic"<br/>
 
-The partition specific are listed in the sdimage-cyclone5-arria5.wks file whic is located in the wic sub-directory. The contents are listed below
+The partition specifics are listed in the sdimage-cyclone5-arria5.wks file which is located in the wic sub-directory. The contents are listed below
 
 \# short-description: Create an SD card image for the Cyclone 5 and Arria 5 SoCs<br/>
 \# long-description: Create an SD card image for the Cyclone 5 and Arria 5 SoCs.<br/>
 \# Boot files are located in the first vfat partition and u-Boot is located in<br/>
 \# the second partition. The Linux rootfs is located in the third partition<br/>
 
-part --source bootimg-partition --ondisk mmcblk --fstype=vfat --label boot --active --align 4 --size 16<br/>
+[part](https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#part-or-partition) --source bootimg-partition --ondisk mmcblk --fstype=vfat --label boot --active --align 4 --size 16<br/>
 part --source rawcopy --sourceparams="file=u-boot-with-spl.sfp" --ondisk mmcblk --system-id=a2 --align 4<br/>
 part / --source rootfs --ondisk mmcblk --fstype=ext4 --label root --align 4<br/>
 
