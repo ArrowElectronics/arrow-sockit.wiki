@@ -52,9 +52,9 @@ Clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
-__[Next Create a Custom Board Layer](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-a-Custom-Board-Layer)__
+__[Next Review custom MACHINE configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-machine-configuration)__
 
-__[Return to - Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
+__[Return to - Customizing your Build for Specific Hardware](https://github.com/ArrowElectronics/arrow-sockit/wiki/Customizing-your-Build-for-Specific-Hardware)__
 
 
 
