@@ -70,14 +70,14 @@ Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in 
 
 ## Select a u-boot build configuration
 
-UBOOT_CONFIG ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the socfpga.inc file in the include sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](#review-custom-u-boot-recipe) section.
+[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the socfpga.inc file in the include sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](#review-custom-u-boot-recipe) section.
 
 ## Define SD card image
 
 Yocto creates an complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the sdimage-cyclone5-arria5.wks [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
 
-WKS_FILE ?= "sdimage-cyclone5-arria5.wks"<br/>
-IMAGE_FSTYPES +="wic"<br/>
+[WKS_FILE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WKS_FILE) ?= "sdimage-cyclone5-arria5.wks"<br/>
+[IMAGE_FSTYPES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_FSTYPES) +="wic"<br/>
 
 The partition specifics are listed in the sdimage-cyclone5-arria5.wks file which is located in the wic sub-directory. The contents are listed below
 
@@ -92,10 +92,10 @@ part / --source rootfs --ondisk mmcblk --fstype=ext4 --label root --align 4<br/>
 
 The following lines in the my-custom-soc-board.conf file define the contents of the FAT partition.
 
-IMAGE_BOOT_FILES ?= "<br/>
+[IMAGE_BOOT_FILES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_BOOT_FILES) ?= "<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${FPGA_CONFIG}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${KERNEL_DEVICETREE}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${KERNEL_IMAGETYPE}<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${[KERNEL_DEVICETREE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KERNEL_DEVICETREE)}<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${[KERNEL_IMAGETYPE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KERNEL_IMAGETYPE)}<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;extlinux.conf;extlinux/extlinux.conf<br/>
 
 A snapshot of the partition contents is shown below.
