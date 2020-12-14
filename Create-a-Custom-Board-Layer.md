@@ -86,9 +86,11 @@ The partition specifics are listed in the sdimage-cyclone5-arria5.wks file which
 \# Boot files are located in the first vfat partition and u-Boot is located in<br/>
 \# the second partition. The Linux rootfs is located in the third partition<br/>
 
-[part](https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#part-or-partition) --source bootimg-partition --ondisk mmcblk --fstype=vfat --label boot --active --align 4 --size 16<br/>
+[part](https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#part-or-partition) --source bootimg-partition --ondisk mmcblk -fstype=vfat --label boot --active --align 4 --size 16<br/>
 part --source rawcopy --sourceparams="file=u-boot-with-spl.sfp" --ondisk mmcblk --system-id=a2 --align 4<br/>
 part / --source rootfs --ondisk mmcblk --fstype=ext4 --label root --align 4<br/>
+
+### FAT partition contents
 
 The following lines in the my-custom-soc-board.conf file define the contents of the FAT partition.
 
@@ -136,6 +138,31 @@ LABEL my custom soc board<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;APPEND root=/dev/mmcblk0p3 rootwait rw earlycon console=${console},${baudrate}<br/>__
 
 # Review FPGA configuration recipe
+
+This recipe's function is to move the FPGA Configuration RBF file from the custom meta layer to a build/tmp/deploy/images/<MACHINE> folder. It will then be combined into the SD card image as described in the previous section
+
+Open the recipe meta-my-custom-soc-board/recipes-bsp/rbf/my-custom-soc-board-rbf.bb in the default editor, gedit. The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.
+
+[FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/files:"
+
+The SRC_URI variable indicates that the RBF file is located in the files sub-directory
+
+[SRC_URI](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-SRC_URI) =   &nbsp;&nbsp;&nbsp;&nbsp;" \\<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file://soc_system.rbf \\<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<br/>
+
+The following lines of code create an intermediary images/MACHINE directory and install the RBF file there. The file is then copied to the build/tmp/deploy/images/<MACHINE> folder. 
+
+install -d ${D}/images/${MACHINE}/<br/>
+install -m 0777 ${[WORKDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WORKDIR)}/soc_system.rbf ${D}/images/${MACHINE}/<br/>
+cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-DEPLOY_DIR_IMAGE)}/images/${MACHINE}/<br/>
+
+The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design) by the reader.
+
+__Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.__
+
+path/intel_trn/hdl/projects/arrow_ghrd/partial_source/output_files
+
 
 # Review custom u-boot recipe
 
