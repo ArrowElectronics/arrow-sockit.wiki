@@ -161,8 +161,6 @@ The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-
 
 __Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.__
 
-path/intel_trn/hdl/projects/arrow_ghrd/partial_source/output_files
-
 
 # Review custom u-boot recipe
 
