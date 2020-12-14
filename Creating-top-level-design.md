@@ -23,6 +23,18 @@
 - This will assign all pins for the project. There are a few hundred so this will take a few minutes to complete.
 
 - Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />.
+
+## Convert the FPGA image file to the Raw Binary Format (RBF)
+
+1. Open a Nios II Embedded Command Shell
+
+2. Navigate to the FPGA image folder
+
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022 
+
+3. Convert the FPGA image file to the RBF format
+
+        $ quartus_cpf -c -o bitstream_compression=on sockit_ghrd.sof soc_system.rbf
   
 <br>  
 
