@@ -155,7 +155,7 @@ The following lines of code create an intermediary images/MACHINE directory and 
 
 install -d ${D}/images/${MACHINE}/<br/>
 install -m 0777 ${[WORKDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WORKDIR)}/soc_system.rbf ${D}/images/${MACHINE}/<br/>
-cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-DEPLOY_DIR_IMAGE)}/images/${MACHINE}/<br/>
+cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-DEPLOY_DIR)}/images/${MACHINE}/<br/>
 
 The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design) by the reader.
 
