@@ -32,7 +32,7 @@ The shell will look like this:
   
         $ cd <path>/intel_trn 
   
-- exec the clone command and naviage to the hdl sub-folder
+- exec the clone command and navigate to the hdl sub-folder
  
         $ git clone https://github.com/ArrowElectronics/hdl.git
 
