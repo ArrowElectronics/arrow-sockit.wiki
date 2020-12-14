@@ -143,7 +143,7 @@ This recipe's function is to move the FPGA Configuration RBF file from the custo
 
 Open the recipe meta-my-custom-soc-board/recipes-bsp/rbf/my-custom-soc-board-rbf.bb in the default editor, gedit. The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.
 
-[FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/files:"
+[FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-FILESEXTRAPATHS) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/files:"
 
 The SRC_URI variable indicates that the RBF file is located in the files sub-directory
 
