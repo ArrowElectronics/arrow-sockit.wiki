@@ -1,5 +1,3 @@
-# Review custom MACHINE configuration
-
 The MACHINE configuration file defines the following
 
 1. custom MACHINE name
