@@ -30,7 +30,7 @@
 
 2. Navigate to the FPGA image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022 
+        $ cd path/intel_trn/hdl/projects/arrow_ghrd/partial_source/output_files 
 
 3. Convert the FPGA image file to the RBF format
 
