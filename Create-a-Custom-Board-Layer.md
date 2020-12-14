@@ -46,7 +46,7 @@ Clone the meta-my-custom-soc-board layer.
 | --- | --- |
 | conf| custom Machine definition |
 | recipes-bsp| BSP recipes for u-boot and FPGA configuration|
-| recipes-images| bitbake build recipes |
+| recipes-images| rootfs build recipes |
 | recipes-kernel| Linux Kernel recipes |
 | wic| SD Card image partition definition |
 
