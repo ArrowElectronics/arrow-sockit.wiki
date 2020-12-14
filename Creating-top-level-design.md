@@ -34,7 +34,7 @@
 
 3. Convert the FPGA image file to the RBF format
 
-        $ quartus_cpf -c -o bitstream_compression=on sockit_ghrd.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on sockit_ghrd_top.sof soc_system.rbf
   
 <br>  
 
