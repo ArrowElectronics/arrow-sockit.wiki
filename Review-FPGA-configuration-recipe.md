@@ -19,3 +19,9 @@ cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.
 The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf) by the reader.
 
 __Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.__
+
+<br><br>
+
+__[Next Review custom u boot recipe](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-u-boot-recipe)__
+
+__[Return to - Review custom MACHINE configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-machine-configuration)__
