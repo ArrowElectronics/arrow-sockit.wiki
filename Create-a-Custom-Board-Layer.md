@@ -64,7 +64,7 @@ The MACHINE configuration file defines the following
 
 Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in the default editor, gedit.
 
-## create a custom MACHINE name
+## Create a custom MACHINE name
 
 [KMACHINE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KMACHINE) = "my-custom-soc-board" defines the MACHINE name. This is the MACHINE name that will be referenced the build/conf/local.conf.
 
@@ -74,11 +74,17 @@ UBOOT_CONFIG ??= "my-custom-soc-board" selects the u-boot build configuration. T
 
 ## Define SD card image
 
-yocto creates an complete SD card image file for the user. The image is created with binary, FAT and Linux EXT4 partition types. The partition specifics are defined by the following lines in the .conf file
+Yocto creates an complete SD card image file for the user. 
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/sd_card_contents.png" width="800" />
+
+The image is created with binary, FAT and Linux EXT4 partition types. The partition specifics are defined by the following lines in the .conf file
 
 WKS_FILE ?= "sdimage-cyclone5-arria5.wks"
 
 IMAGE_FSTYPES +="wic"
+
+The wks file is located in the wic sub-directory of the custom layer.
 
 
 ## Define a boot configuration
