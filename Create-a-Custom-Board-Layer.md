@@ -52,6 +52,10 @@ Clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
+__[Next Create a Custom Board Layer](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-a-Custom-Board-Layer)__
+
+__[Return to - Getting Started](https://github.com/ArrowElectronics/arrow-sockit/wiki/Getting-Started)__
+
 
 
 
