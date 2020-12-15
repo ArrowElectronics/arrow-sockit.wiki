@@ -20,7 +20,7 @@ The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-
 
 __Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.__
 
-<br><br>
+<br>
 
 __[Next Create u-boot for the custom board](https://github.com/ArrowElectronics/arrow-sockit/wiki/create-u-boot-for-the-custom-board)__
 
