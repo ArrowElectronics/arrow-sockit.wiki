@@ -116,11 +116,22 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 __recipes-bsp/u-boot/files/my-custom-soc-board__
 
-files/my-custom-soc-board/MAINTAINERS  Copy of sockit board. Lines 1,2, 4 and 5 modified
-files/my-custom-soc-board/Makefile  Copy of sockit board.
-files/my-custom-soc-board/socfpga.c  Copy of sockit board.
+files/my-custom-soc-board/MAINTAINERS   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
+files/my-custom-soc-board/Makefile  - Copy of sockit board.<br/>
+files/my-custom-soc-board/socfpga.c  - Copy of sockit board.<br/>
+files/my-custom-soc-board/qts/* - Created by the qts_filter utility. See the next section for details.
 
+__recipes-bsp/u-boot/files/__
 
+files/Makefile   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
+files/socfpga_cyclone5_my_custom_soc_board.dts   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
+files/socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
+
+files/socfpga_my_custom_soc_board_defconfig   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
+
+files/socfpga_my_custom_soc_board   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
+
+files/Kconfig   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
 
 
 
