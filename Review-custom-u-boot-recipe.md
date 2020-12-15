@@ -48,13 +48,17 @@ Quartus creates a hps_isw_handoff folder during compilation. This folder include
 * HPS clock settings
 * SDRAM selections
 
-For Cyclone V SoC and Arria V SoC, the handoff information created by Quartus compilation comes in several formats: C source code, XML and binary files. Bsp-editor takes this information and turns it into source code which is used to build u-boot. 
+For Cyclone V SoC and Arria V SoC, the handoff information created by Quartus compilation comes in several formats: C source code, XML and binary files. bsp-editor takes this information and turns it into source code which is used to build u-boot. qts_filter, in turn, takes the handoff information and the output of bsp-editor and creates board specific c source code for u-boot.
 
 The diagram below shows the typical u-boot build flow for Cyclone V SoC FPGAs. A later section will describe how to use the bsp-editor and qts_filter to create the two Source Code flow blocks. The rest of the u-boot build will be done by yocto using recipes created for this purpose.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/cv-new-flow.png" width="800" />
 
 # Source code file structure for u-boot
+
+It is useful to examine the file structure of u-boot. The reader will see which sections will be modified in order to add a new custom board. The following image shows the general directory structure of u-boot source code
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/u-boot-folder.png" width="600" />
 
 # Add a Custom Board to u-boot
 
