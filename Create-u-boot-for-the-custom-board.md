@@ -3,7 +3,7 @@
 1. [Typical HPS Boot Flow](#typical-hps-boot-flow)
 1. [HPS customization and u-boot](#hps-customization-and-u-boot)
 1. [Source code file structure for u-boot](#source-code-file-structure-for-u-boot)
-1. [Add a Custom u-boot recipe](#add-a-custom-u-boot-recipe)
+1. [Review custom u-boot recipe](#review-custom-u-boot-recipe)
 1. [Generate u-boot Custom Board source code based on the Quartus Handoff folder](#generate-u-boot-custom-board-source-code-based-on-the-quartus-handoff-folder)
 
 
@@ -104,7 +104,7 @@ This folder contains a header file required to provide custom board features nec
 
 This folder contains a Kconfig file. This provides additional build configurations for u-boot socfpga based machines.  The reader will need to modify this file to support a new custom board. The Yocto u-boot recipe for the custom board will need to copy the modified Kconfig file to the arch/arm/mach-socfpga folder.
 
-# Add a Custom u-boot recipe
+# Review custom u-boot recipe
 
 Open the file meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga_v2020.07.bb in the default editor, gedit.
 
@@ -124,7 +124,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 | files/socfpga_cyclone5_my_custom_soc_board.dts | Copy of sockit board | __Modified lines 9 and 10__ |
 | files/socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi | Copy of sockit board | none |
 | files/socfpga_my_custom_soc_board_defconfig | Copy of sockit board | __Modified line 8__ . Used in Kconfig file to select board build target. <br/> __Modified line 11 and added line 12__ . Enables and defines u-boot run-time BOOTCOMMAND. This will load the RBF file from the FAT partition into memory and configure the FPGA. Then it enables the HPS bridges to the FPGA. Lastly it initiates the Linux devicetree and Kernel boot sequence. <br/> __Modified line 16__. Defines the Linux Kernel devicetree. <br/> __Modified line 38__. Defines the u-boot devicetree | 
-| files/socfpga_my_custom_soc_board.h | Copy of sockit board | Modified lines 5,6 and 20 . Modify line 11 if the custom board has different density SDRAM |
+| files/socfpga_my_custom_soc_board.h | Copy of sockit board | __Modified lines 5,6 and 20__ . __Modify line 11__ if the custom board has different density SDRAM |
 | files/Kconfig | Copy of sockit board | __Added lines 189 to 191__. Direct u-boot build configuration based on Cyclone V socfpga device. <br/> __Added lines 236 and 254__. Direct u-boot to source custom board files from the /board/custom/my-custom-soc/board folder. <br/> __Added line 265__. Direct u-boot to source custom board include/configs custom header. |
 
 <br/>
