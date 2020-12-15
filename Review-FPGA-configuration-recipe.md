@@ -22,6 +22,6 @@ __Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/f
 
 <br><br>
 
-__[Next Review custom u boot recipe](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-u-boot-recipe)__
+__[Next Create u-boot for the custom board re](https://github.com/ArrowElectronics/arrow-sockit/wiki/create-u-boot-for-the-custom-board)__
 
 __[Return to - Review custom MACHINE configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-machine-configuration)__
