@@ -56,6 +56,8 @@ The diagram below shows the typical u-boot build flow for Cyclone V SoC FPGAs. A
 
 # Source code file structure for u-boot
 
+# Add a Custom Board to u-boot
+
 # Generate u-boot Custom Board source code based on the Quartus Handoff folder
 
 ### Open an SoC EDS Embedded shell
