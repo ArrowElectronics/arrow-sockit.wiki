@@ -9,8 +9,8 @@ The workshop will provide the source files for the custom BSP and explain their 
 2. [Get the custom layer source files](#get-the-custom-layer-source-files)
 3. [Review custom MACHINE configuration](review-custom-machine-configuration)
 4. [Review FPGA configuration recipe](review-fpga-configuration-recipe)
-4. [Create u-boot for the custom board](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-u-boot-for-the-custom-board)
-5. [Create Linux Kernel recipe](#generate-custom-u-boot-source-code)
+4. [Create u-boot for the custom board](create-u-boot-for-the-custom-board)
+5. [Review the Linux Kernel recipe](review-the-linux-kernel-recipe)
 6. [Create Linux Root File System image configuration](#generate-custom-u-boot-source-code)
 7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
 
