@@ -114,28 +114,24 @@ The files sub-directory contains all the created or modified files necessary to 
 
 Note: None of these files were created. Copies were made of their sockit board equivalents and modified accordingly.
 
-__recipes-bsp/u-boot/files/my-custom-soc-board__
+| File | Action | Modification |
+| --- | --- | --- |
+| files/my-custom-soc-board/MAINTAINERS | Copy of sockit board | __Modified lines 1,2, 4 and 5__ |
+| files/my-custom-soc-board/Makefile | Copy of sockit board | none |
+| files/my-custom-soc-board/socfpga.c | Copy of sockit board | none |
+| files/my-custom-soc-board/qts/* | Created by the qts_filter utility | See the next section for details |
+| files/Makefile |Copy of sockit board | __Added line 359__. Specify the custom board devicetree filename |
+| files/socfpga_cyclone5_my_custom_soc_board.dts | Copy of sockit board | __Modified lines 9 and 10__ |
+| files/socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi | Copy of sockit board | none |
+| files/socfpga_my_custom_soc_board_defconfig | Copy of sockit board | __Modified line 8__ . Used in Kconfig file to select board build target. <br/> __Modified line 11 and added line 12__ . Enables and defines u-boot run-time BOOTCOMMAND. This will load the RBF file from the FAT partition into memory and configure the FPGA. Then it enables the HPS bridges to the FPGA. Lastly it initiates the Linux devicetree and Kernel boot sequence. <br/> __Modified line 16__. Defines the Linux Kernel devicetree. <br/> __Modified line 38__. Defines the u-boot devicetree | 
+| files/socfpga_my_custom_soc_board.h | Copy of sockit board | Modified lines 5,6 and 20 . Modify line 11 if the custom board has different density SDRAM |
+| files/Kconfig | Copy of sockit board | __Added lines 189 to 191__. Direct u-boot build configuration based on Cyclone V socfpga device. <br/> __Added lines 236 and 254__. Direct u-boot to source custom board files from the /board/custom/my-custom-soc/board folder. <br/> __Added line 265__. Direct u-boot to source custom board include/configs custom header. |
 
-files/my-custom-soc-board/MAINTAINERS   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-files/my-custom-soc-board/Makefile  - Copy of sockit board.<br/>
-files/my-custom-soc-board/socfpga.c  - Copy of sockit board.<br/>
-files/my-custom-soc-board/qts/* - Created by the qts_filter utility. See the next section for details.
-
-__recipes-bsp/u-boot/files/__
-
-files/Makefile   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-files/socfpga_cyclone5_my_custom_soc_board.dts   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-files/socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-
-files/socfpga_my_custom_soc_board_defconfig   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-
-files/socfpga_my_custom_soc_board   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-
-files/Kconfig   - Copy of sockit board. Lines 1,2, 4 and 5 modified.<br/>
-
-
+<br/>
 
 # Generate u-boot Custom Board source code based on the Quartus Handoff folder
+
+The following steps guide the reader to create the custom source files for the /board/custom/my-custom-soc-board/qts u-boot folder.
 
 ### Open an SoC EDS Embedded shell
 
