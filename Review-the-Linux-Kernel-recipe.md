@@ -23,6 +23,8 @@ The following line of code copies the dts file to the dts source folder.
 
 cp ${TOPDIR}/../meta-my-custom-soc-board/recipes-kernel/linux/config/socfpga_cyclone5_my_custom_soc_board.dts ${S}/arch/${ARCH}/boot/dts <br/>
 
+Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2.7.4/kernel-dev/kernel-dev.html) for a more in depth understanding of Linux Kernel recipes.
+
 <br><br>
 
 __[Next Create Linux Root File System image configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-Linux-Root-File-System-image-configuration)__
