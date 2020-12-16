@@ -7,7 +7,9 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 
 # Table of Contents
 1. [Workshop Presentation]
-1. [Introduction to Yocto](#introduction-to-yocto) 
+1. [Introduction to Yocto](#introduction-to-yocto)
+    1. [Workshop goals](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
+    1. [Recommended References and Reading](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#recommended-references-and-reading) 
 1. [Prerequisites](#prerequisites)
 1. [Getting started](getting-started)
 1. [Customizing your Build for Specific Hardware](customizing-your-build-for-specific-hardware)
