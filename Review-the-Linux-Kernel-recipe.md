@@ -25,6 +25,6 @@ cp ${TOPDIR}/../meta-my-custom-soc-board/recipes-kernel/linux/config/socfpga_cyc
 
 <br><br>
 
-__[Next Review custom u boot recipe](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-u-boot-recipe)__
+__[Next Create Linux Root File System image configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/creat-linux-root-file-system-image-configuration)__
 
-__[Return to - Review custom MACHINE configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-machine-configuration)__
+__[Return to - Create u boot for the custom board](https://github.com/ArrowElectronics/arrow-sockit/wiki/create-u-boot-for-the-custom-board)__
