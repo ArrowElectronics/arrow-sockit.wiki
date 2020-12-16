@@ -12,7 +12,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 1. [Getting started](getting-started)
 1. [Customizing your Build for Specific Hardware](customizing-your-build-for-specific-hardware)
 1. [Create a Custom Board Layer](create-a-custom-board-layer)
-1. [Build the Custom Image](build-the-custom-board-image)
+1. [Build the Custom Image](build-the-custom-image)
 1. [Build Yocto](#build-yocto)
 1. [Navigating the Build](navigating-the-build)
 1. [Debugging the Build](debugging-the-build)
