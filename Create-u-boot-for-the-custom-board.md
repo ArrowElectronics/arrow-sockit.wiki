@@ -61,7 +61,7 @@ It is useful to examine the file structure of u-boot. The reader will see which 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/u-boot-folder.png" width="600" />
 <br/><br/>
 
-There are five sections of u-boot that need additions or modifications in order to support a new custom board.
+There are five sections of u-boot that need additions or modifications in order to support a new custom board. The snapshots below use the pre-installed sockit board as an example.
 
 1. board folder
 1. arch/arm/dts folder
