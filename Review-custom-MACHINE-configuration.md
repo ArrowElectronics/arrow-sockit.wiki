@@ -8,6 +8,8 @@ The MACHINE configuration file includes the following
 
 Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in the default editor, gedit.
 
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-machine-conf.png" width="600" /><br/><br/>
+
 ## Create a custom MACHINE name
 
 [KMACHINE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KMACHINE) = "my-custom-soc-board" defines the MACHINE name. This is the MACHINE name that will be referenced the build/conf/local.conf.
