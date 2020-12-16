@@ -12,8 +12,6 @@ The workshop will provide the source files for the custom BSP and explain their 
 4. [Create u-boot for the custom board](create-u-boot-for-the-custom-board)
 5. [Review the Linux Kernel recipe](review-the-linux-kernel-recipe)
 6. [Create Linux Root File System image configuration](creat-linux-root-file-system-image-configuration)
-7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
-
 
 # Requirements for Booting a custom SoC FPGA board
 
@@ -52,7 +50,7 @@ Clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
-__[Next Review custom MACHINE configuration](review-custom-machine-configuration)__
+__[Next Build the Custom image](build-the-custom-image)__
 
 __[Return to - Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
