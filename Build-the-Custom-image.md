@@ -1,4 +1,3 @@
-So far, all you have done is quickly built an image suitable for emulation only. This section shows you how to customize your build for specific hardware by adding a hardware layer into the Yocto Project development environment.
 The hardware layer for the custom board now exists. Add this layer to the build and reference the newly defined my-custom-soc-board MACHINE. Finally build the custom __console-image-minimal__, copy the image to an SD card and boot the custom board. 
 
 ## Change the Configuration to Build for the my-custom-soc-board MACHINE
