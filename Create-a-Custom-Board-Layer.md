@@ -54,6 +54,8 @@ __[Next - Build the Custom image](build-the-custom-image)__
 
 __[Return to - Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
+__[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
+
 
 
 
