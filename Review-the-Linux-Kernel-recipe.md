@@ -2,7 +2,11 @@ This recipe's function is to move the Linux devicetree source (dts) file from th
 
 The recipe will also specify Linux Kernel [configuration fragments](https://www.yoctoproject.org/docs/2.7.4/kernel-dev/kernel-dev.html#creating-config-fragments) to customize the Kernel build configuration.
 
-Open the recipe meta-my-custom-soc-board/recipes-kernel/linux/linux-altera-ltsi_4.14%.bbappend in the default editor, gedit. The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-kernel/linux/config sub directory.
+Open the recipe meta-my-custom-soc-board/recipes-kernel/linux/linux-altera-ltsi_4.14%.bbappend in the default editor, gedit. 
+
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-kernel-recipe.png" width="1000" /><br/><br/>
+
+The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-kernel/linux/config sub directory.
 
 [FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-FILESEXTRAPATHS) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/config:"
 
