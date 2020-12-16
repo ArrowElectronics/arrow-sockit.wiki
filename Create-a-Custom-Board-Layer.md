@@ -11,7 +11,7 @@ The workshop will provide the source files for the custom BSP and explain their 
 4. [Review FPGA configuration recipe](review-fpga-configuration-recipe)
 4. [Create u-boot for the custom board](create-u-boot-for-the-custom-board)
 5. [Review the Linux Kernel recipe](review-the-linux-kernel-recipe)
-6. [Create Linux Root File System image configuration](generate-custom-u-boot-source-code)
+6. [Create Linux Root File System image configuration](creat-linux-root-file-system-image-configuration)
 7. [Create custom SD card wic image configuration](#generate-custom-u-boot-source-code)
 
 
