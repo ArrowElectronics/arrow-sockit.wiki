@@ -24,7 +24,7 @@ First remove the meta-altera layer used previously. Use the bitbake-layers add-l
 
 ## Build the custom console-image-minimal
 
-Repeat the build. This will incrementally build portions of code specific to the cyclone5 MACHINE and the Linux version selected. This build will also take a significant amount of time since it has to rebuild targetting an ARM processor and not an x86 architecture as was done previously.
+Repeat the build. This will incrementally build portions of code specific to the my-custom-soc-board MACHINE and the Linux version selected. This build will not take as long as the previous build since it will be incremental.
 
         $ bitbake console-image-minimal
 
@@ -63,9 +63,9 @@ This order of operation is useful if the reader wishes to see the complete boot 
 
 Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access of peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section the reader will learn what constitutes a custom board BSP and how to create the individual items required.
 
-__[Next Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
+__[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
 
-__[Return to - Getting Started](Getting-Started)__
+__[Return to - Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
 
 
 
