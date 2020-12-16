@@ -44,16 +44,6 @@ Use the dd utility to write the yocto image to the SD card.
 
 Eject the mounted drive before removing the SD card media.
 
-## Connect to the target terminal
-
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/QSG_PC_201911.png" width="800" />
-
-* A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
-* Plug in the SoCKit DC power supply. Press the power button. (2)
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
-* Select __115200__ baud
-* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
-
 ## Boot the Linux image on the SoCKit board.
 
 * Plug in the SD card. (3)
