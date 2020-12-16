@@ -173,6 +173,6 @@ Run the qts_filter to take the sources from the handoff folder and the ones gene
 
 <br><br>
 
-__[Next Review the Linux Kernel recipe](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-the-linux-kernel-recipe)__
+__[Next Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
 
-__[Return to - Review FPGA configuration recipe](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-fpga-configuration-recipe)__
+__[Return to - Review FPGA configuration recipe](review-fpga-configuration-recipe)__
