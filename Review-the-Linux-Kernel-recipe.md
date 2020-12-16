@@ -4,7 +4,7 @@ The recipe will also specify Linux Kernel [configuration fragments](https://www.
 
 Open the recipe meta-my-custom-soc-board/recipes-kernel/linux/linux-altera-ltsi_4.14%.bbappend in the default editor, gedit. 
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-kernel-recipe.png" width="1000" /><br/><br/>
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-kernel-recipe.png" width="1000" />
 
 The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-kernel/linux/config sub directory.
 
