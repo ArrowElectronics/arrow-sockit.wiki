@@ -111,5 +111,7 @@ __[Next Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
 
 __[Return to - Getting Started](Getting-Started)__
 
+__[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
+
 
 
