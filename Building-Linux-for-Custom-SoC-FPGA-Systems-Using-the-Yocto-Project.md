@@ -17,7 +17,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
     1. [Review custom MACHINE configuration](review-custom-machine-configuration)
     1. [Review FPGA configuration recipe](review-fpga-configuration-recipe)
     1. [Create u-boot for the custom board](create-u-boot-for-the-custom-board)
-        1. [Typical HPS Boot Flow](#typical-hps-boot-flow)
+        1. [Typical HPS Boot Flow](create-u-boot-for-the-custom-board#typical-hps-boot-flow)
         1. [HPS customization and u-boot](#hps-customization-and-u-boot)
         1. [Source code file structure for u-boot](#source-code-file-structure-for-u-boot)
         1. [Review custom u-boot recipe](#review-custom-u-boot-recipe)
