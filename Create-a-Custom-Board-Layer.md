@@ -50,7 +50,7 @@ Clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
-__[Next Build the Custom image](build-the-custom-image)__
+__[Next - Build the Custom image](build-the-custom-image)__
 
 __[Return to - Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
