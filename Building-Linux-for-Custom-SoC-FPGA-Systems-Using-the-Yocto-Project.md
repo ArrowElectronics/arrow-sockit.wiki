@@ -79,4 +79,6 @@ SoC EDS is required to create the custom bootloader portion of the workshop.
 [Download the Standard 20.1 version of this tool](https://fpgasoftware.intel.com/soceds/20.1/?edition=standard&platform=windows&download_manager=direct) to the Linux host and follow the installation instructions. Select the Linux version of the Download.
 
 __[Next- Getting Started](Getting-Started)__
+
+__[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
  
