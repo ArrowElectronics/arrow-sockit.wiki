@@ -1,24 +1,27 @@
-This recipe's function is to move the FPGA Configuration RBF file from the custom meta layer to a build/tmp/deploy/images/<MACHINE> folder. It will then be combined into the SD card image as described in the previous section
+This recipe's function is to move the Linux devicetree source (dts) file from the custom meta layer to the [${WORKDIR}](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WORKDIR). Yocto will create a machine readable devicetree blob (dtb) version. It will then be combined with the SD card image as described in the previous section. Recall that the devicetree was defined in the my-custom-soc-board.conf MACHINE configuration file with the [KERNEL_DEVICETREE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KERNEL_DEVICETREE) variable.
 
-Open the recipe meta-my-custom-soc-board/recipes-bsp/rbf/my-custom-soc-board-rbf.bb in the default editor, gedit. The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.
+The recipe will also specify Linux Kernel [configuration fragments](https://www.yoctoproject.org/docs/2.7.4/kernel-dev/kernel-dev.html#creating-config-fragments) to customize the Kernel build configuration.
 
-[FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-FILESEXTRAPATHS) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/files:"
+Open the recipe meta-my-custom-soc-board/recipes-kernel/linux/linux-altera-ltsi_4.14%.bbappend in the default editor, gedit. The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-kernel/linux/config sub directory.
 
-The SRC_URI variable indicates that the RBF file is located in the files sub-directory
+[FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-FILESEXTRAPATHS) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/config:"
 
-[SRC_URI](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-SRC_URI) =   &nbsp;&nbsp;&nbsp;&nbsp;" \\<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file://soc_system.rbf \\<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<br/>
+The SRC_URI_append statement below only applies to the my-custom-soc-board MACHINE for the listed files. .cfg files are automatically identified as Linux Kernel defconfig fragment files. The contents of each listed .cfg file is appended to the Linux Kernel defconfig file which in turn defines which modules (drivers) are included with the build. 
 
-The following lines of code create an intermediary images/MACHINE directory and install the RBF file there. The file is then copied to the build/tmp/deploy/images/<MACHINE> folder. 
+[SRC_URI_append_my-custom-soc-board](http://www.embeddedlinux.org.cn/OEManual/src_uri_variable.html#id348230) +=   &nbsp;&nbsp;&nbsp;&nbsp;" \\<br/>
 
-install -d ${D}/images/${MACHINE}/<br/>
-install -m 0777 ${[WORKDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WORKDIR)}/soc_system.rbf ${D}/images/${MACHINE}/<br/>
-cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-DEPLOY_DIR)}/images/${MACHINE}/<br/>
+file://socfpga_cyclone5_my_custom_soc_board.dts \
+file://socfpga-4.14-ltsi/cfg/altvipfb.cfg \
+file://socfpga-4.14-ltsi/cfg/block.cfg \
+file://socfpga-4.14-ltsi/cfg/cma.cfg \
+file://socfpga-4.14-ltsi/cfg/configfs.cfg \
+file://socfpga-4.14-ltsi/cfg/gpio-keys.cfg \
+file://socfpga-4.14-ltsi/cfg/led-triggers.cfg \
+file://socfpga-4.14-ltsi/cfg/usb-gadget.cfg \
 
-The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf) by the reader.
+The following line of code copies the dts file to the dts source folder. 
 
-__Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.__
+cp ${TOPDIR}/../meta-my-custom-soc-board/recipes-kernel/linux/config/socfpga_cyclone5_my_custom_soc_board.dts ${S}/arch/${ARCH}/boot/dts <br/>
 
 <br><br>
 
