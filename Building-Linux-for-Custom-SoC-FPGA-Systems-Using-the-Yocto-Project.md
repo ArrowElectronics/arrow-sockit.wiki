@@ -41,7 +41,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
         1. [Review custom u-boot recipe](create-u-boot-for-the-custom-board#review-custom-u-boot-recipe)
         1. [Generate u-boot Custom Board source code based on the Quartus Handoff folder](create-u-boot-for-the-custom-board#generate-u-boot-custom-board-source-code-based-on-the-quartus-handoff-folder)
     1. [Review the Linux Kernel recipe](review-the-linux-kernel-recipe)
-    1. [Create Linux Root File System image configuration](creat-linux-root-file-system-image-configuration)
+    1. [Create Linux Root File System image configuration](Create-Linux-Root-File-System-image-configuration)
 1. [Build the Custom Image](build-the-custom-image)
 1. [Build Yocto](#build-yocto)
 1. [Navigating the Build](navigating-the-build)
