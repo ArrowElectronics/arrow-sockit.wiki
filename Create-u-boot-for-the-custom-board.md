@@ -108,6 +108,8 @@ This folder contains a Kconfig file. This provides additional build configuratio
 
 Open the file meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga_v2020.07.bb in the default editor, gedit.
 
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-u-boot-recipe.png" width="600" />
+
 The files sub-directory contains all the created or modified files necessary to facilitate building u-boot for the custom board. The reader will review the files identifying necessary additions or modifications. The u-boot scripts declares the files in the local files sub-directory. It creates a qts folder in the u-boot source directory. Lastly it copies the files to their respective directories in the u-boot source folder.
 
 ## Review the source files.
