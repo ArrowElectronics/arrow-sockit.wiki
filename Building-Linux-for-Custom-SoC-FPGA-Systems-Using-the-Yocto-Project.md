@@ -6,18 +6,18 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/yp-how-it-works-new-diagram.png" width="500" />
 
 # Table of Contents
-1. 1. [Workshop Presentation]
-1. 2. [Introduction to Yocto](#introduction-to-yocto) 
-1. 3. [Prerequisites](#prerequisites)
-1. 4. [Getting started](getting-started)
-1. 5. [Customizing your Build for Specific Hardware](customizing-your-build-for-specific-hardware)
-1. 5. [Create a Custom Board Layer](create-a-custom-board-layer)
-1. 6. [Build the Custom Image](build-the-custom-board-image)
-1. 7. [Build Yocto](#build-yocto)
-1. 8. [Navigating the Build](navigating-the-build)
-1. 9. [Debugging the Build](debugging-the-build)
-1. 10. [Useful Commands](useful-commands)
-1. 11. [Additional Learning](additional-learning)
+1. [Workshop Presentation]
+1. [Introduction to Yocto](#introduction-to-yocto) 
+1. [Prerequisites](#prerequisites)
+1. [Getting started](getting-started)
+1. [Customizing your Build for Specific Hardware](customizing-your-build-for-specific-hardware)
+1. [Create a Custom Board Layer](create-a-custom-board-layer)
+1. [Build the Custom Image](build-the-custom-board-image)
+1. [Build Yocto](#build-yocto)
+1. [Navigating the Build](navigating-the-build)
+1. [Debugging the Build](debugging-the-build)
+1. [Useful Commands](useful-commands)
+1. [Additional Learning](additional-learning)
 
 
 ## Introduction to Yocto
