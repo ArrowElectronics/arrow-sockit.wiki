@@ -32,7 +32,7 @@ Clone the meta-my-custom-soc-board layer.
 
         $ cd <path>/my_yocto_project/poky
 
-        $ git clone https://github.com/ArrowElectronics/arrow-sockit -b warrior
+        $ git clone https://github.com/arow-socfpga/meta-my-custom-soc-board -b warrior-sockit
 
 ## Examine the custom layer directory structure
 
