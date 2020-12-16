@@ -32,7 +32,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 1. [Additional Learning](additional-learning)
 
 
-## Introduction to Yocto
+# Introduction to Yocto
 
 The Yocto Project is an open source collaboration project that helps developers create custom Linux-based systems for embedded products, regardless of the hardware architecture. The project provides a flexible set of tools and a space where embedded developers worldwide can share technologies, software stacks, configurations and best practices which can be used to create tailored Linux images for embedded devices.
 
@@ -40,7 +40,7 @@ The project provides a standard to delivering hardware support and software stac
 
 Historically the project grew from, and works with the OpenEmbedded Project which is where the build system and some of the meta-data are derived.
 
-### Workshop goals
+## Workshop goals
 
 Yocto is a broad subject that requires extensive knowledge. This workshop aims to introduce the reader to this build system and the tools that are available from the Yocto Foundation that will assist in self-learning and developing expertise. This workshop will incrementally walk the reader through increasingly complex build systems. While Yocto by definition supports multiple processor architectures, this workshop will focus on SoC FPGAs from Intel.
 
@@ -48,7 +48,7 @@ The workshop will target an Arrow SoCKit Development Board for convenience. Thes
 
 Finally, the reader will learn how to create a custom layer to support booting Linux on their own custom Intel SoC FPGA hardware platforms.
 
-### Recommended References and Reading
+## Recommended References and Reading
 
 The [yocto Project organization](https://www.yoctoproject.org/) provides a rich set of resources for developers. Areas that we recommend include
 
