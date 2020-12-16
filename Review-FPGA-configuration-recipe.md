@@ -4,7 +4,7 @@ Open the recipe meta-my-custom-soc-board/recipes-bsp/rbf/my-custom-soc-board-rbf
 
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-rbf.png" width="600" />
-
+<br/>
 The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.
 
 [FILESEXTRAPATHS_prepend](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-FILESEXTRAPATHS) := "${[THISDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-THISDIR)}/files:"
