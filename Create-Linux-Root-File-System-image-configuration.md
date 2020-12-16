@@ -14,6 +14,6 @@ The __gcc cross compiler tools__ could be added to the image by simply adding th
 
 <br><br>
 
-__[Next Build the Custom image](build-the-custom-image)__
+__[Next - Build the Custom image](build-the-custom-image)__
 
-__[Return to - Create u boot for the custom board](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-the-linux-kernel-recipe)__
+__[Return to - Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
