@@ -11,6 +11,8 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
     1. [Workshop goals](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
     1. [Recommended References and Reading](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#recommended-references-and-reading) 
 1. [Prerequisites](#prerequisites)
+    1. [Linux host](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#linux-host)
+    1. [SoC Embedded Development Suite](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#soc-embedded-development-suite)
 1. [Getting started](getting-started)
 1. [Customizing your Build for Specific Hardware](customizing-your-build-for-specific-hardware)
 1. [Create a Custom Board Layer](create-a-custom-board-layer)
