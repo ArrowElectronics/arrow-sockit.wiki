@@ -83,9 +83,9 @@ LABEL my custom soc board<br/>
 
 <br><br>
 
-__[Next Review FPGA configuration recipe](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-fpga-configuration-recipe)__
+__[Next Review FPGA configuration recipe](review-fpga-configuration-recipe)__
 
-__[Return to - Create a Custom Board Layer](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-a-Custom-Board-Layer)__
+__[Return to - Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
 
 
 
