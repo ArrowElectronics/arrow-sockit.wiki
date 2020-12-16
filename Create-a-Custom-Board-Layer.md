@@ -52,9 +52,9 @@ Clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
-__[Next Review custom MACHINE configuration](https://github.com/ArrowElectronics/arrow-sockit/wiki/review-custom-machine-configuration)__
+__[Next Review custom MACHINE configuration](review-custom-machine-configuration)__
 
-__[Return to - Customizing your Build for Specific Hardware](https://github.com/ArrowElectronics/arrow-sockit/wiki/Customizing-your-Build-for-Specific-Hardware)__
+__[Return to - Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
 
 
