@@ -43,6 +43,13 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
     1. [Review the Linux Kernel recipe](review-the-linux-kernel-recipe)
     1. [Create Linux Root File System image configuration](Create-Linux-Root-File-System-image-configuration)
 1. [Build the Custom Image](build-the-custom-image)
+    1. [Change the Configuration to Build for the my-custom-soc-board MACHINE](build-the-custom-image#change-the-configuration-to-build-for-the-my-custom-soc-board-machine)
+    1. [Add the meta-my-custom-soc-board Layer to the Layer Configuration File](build-the-custom-image#add-the-meta-my-custom-soc-board-layer-to-the-layer-configuration-file)
+    1. [Build the custom console-image-minimal](build-the-custom-image#build-the-custom-console-image-minimal)
+    1. [Copy the Linux image to a micro SD card](build-the-custom-image#copy-the-linux-image-to-a-micro-sd-card)
+    1. [Boot the Linux image on the SoCKit board](Build-the-Custom-image#boot-the-linux-image-on-the-sockit-board)
+    1. [
+    1. [
 1. [Build Yocto](#build-yocto)
 1. [Navigating the Build](navigating-the-build)
 1. [Debugging the Build](debugging-the-build)
