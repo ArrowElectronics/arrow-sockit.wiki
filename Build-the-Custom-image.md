@@ -46,12 +46,8 @@ Eject the mounted drive before removing the SD card media.
 
 ## Boot the Linux image on the SoCKit board.
 
-* Plug in the SD card. (3)
-* Press the Warm Reset button to begin the boot. (4)
-
-This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
-
-Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access of peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section the reader will learn what constitutes a custom board BSP and how to create the individual items required.
+* Plug in the SD card.
+* Press the Warm Reset button to begin the boot.
 
 
 __[Return to - Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
