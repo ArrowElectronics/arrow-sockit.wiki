@@ -6,13 +6,13 @@ The MACHINE configuration file includes the following
 4. extlinux.conf boot configuration
 
 
-Open the file [meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/conf/machine/my-custom-soc-board.conf) in the default editor, gedit.
+Open the file path/poky/meta-my-custom-soc-board/conf/machine/[my-custom-soc-board.conf](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/conf/machine/my-custom-soc-board.conf) in the default editor, gedit.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-machine-conf.png" width="800" /><br/><br/>
 
 ## Create a custom MACHINE name
 
-[KMACHINE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KMACHINE) = "my-custom-soc-board" defines the MACHINE name. This is the MACHINE name that will be referenced the build/conf/local.conf.
+[KMACHINE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-KMACHINE) = "my-custom-soc-board" defines the MACHINE name. This is the MACHINE name that will be referenced in build/conf/local.conf.
 
 ## Select a u-boot build configuration
 
@@ -20,7 +20,7 @@ Open the file [meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf](h
 
 ## Define SD card image
 
-Yocto creates an complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the sdimage-cyclone5-arria5.wks [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
+Yocto creates an complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the [sdimage-cyclone5-arria5.wks](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/wic/sdimage-cyclone5-arria5.wks) [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
 
 [WKS_FILE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WKS_FILE) ?= "sdimage-cyclone5-arria5.wks"<br/>
 [IMAGE_FSTYPES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_FSTYPES) +="wic"<br/>
