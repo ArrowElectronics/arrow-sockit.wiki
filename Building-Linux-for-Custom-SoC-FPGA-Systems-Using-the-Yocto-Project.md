@@ -77,6 +77,8 @@ Yocto is complex and requires a good understanding of its concepts and tools. Th
 * [Yocto Project Documentation](https://docs.yoctoproject.org/2.7.4/) for the Warrior release.
 * [Community Resources](https://www.yoctoproject.org/learn/) which include Technical articles, presentations and books.
 
+Hyper-links of key words have been provided in the pages that follow and provide a deeper explanation of their function based on the reference material listed above.
+
 # Prerequisites
 
 ## Linux host
