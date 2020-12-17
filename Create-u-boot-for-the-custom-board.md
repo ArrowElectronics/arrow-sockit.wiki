@@ -159,7 +159,7 @@ Run bsp-create-settings with no user options to convert the handoff data into so
 
         $ cd software/bootloader
 
-        $ git clone -b socfpga_v2020.07 https://github.com/altera-opensource/u-boot-socfpga
+        $ git clone -b socfpga_v2020.07 https://github.com/arrow-socfpga/u-boot-socfpga
 
         $ cd u-boot-socfpga
 
