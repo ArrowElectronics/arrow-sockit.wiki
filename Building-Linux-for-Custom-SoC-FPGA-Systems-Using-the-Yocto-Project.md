@@ -46,6 +46,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
     1. [Build the custom console-image-minimal](build-the-custom-image#build-the-custom-console-image-minimal)
     1. [Copy the Linux image to a micro SD card](build-the-custom-image#copy-the-linux-image-to-a-micro-sd-card)
     1. [Boot the Linux image on the SoCKit board](Build-the-Custom-image#boot-the-linux-image-on-the-sockit-board)
+    1. [Review the boot log](https://github.com/ArrowElectronics/arrow-sockit/wiki/Build-the-Custom-image#review-the-boot-log)
 1. [Navigating the Build](navigating-the-build)
 1. [Debugging the Build](debugging-the-build)
 1. [Useful Commands](useful-commands)
