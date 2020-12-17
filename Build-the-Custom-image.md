@@ -49,6 +49,12 @@ Eject the mounted drive before removing the SD card media.
 * Plug in the SD card.
 * Press the Warm Reset button to begin the boot.
 
+## Review the boot log
+
+Review the console boot log. The reader should see many of the custom layer features reflected there. A [copy of a boot log](https://github.com/ArrowElectronics/arrow-sockit/blob/master/boot_log.pdf) has been provided. All relevant customizations are shown highlighted. 
+
+Show references to the customization
+
 
 __[Return to - Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
 
