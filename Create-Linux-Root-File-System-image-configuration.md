@@ -9,7 +9,7 @@ The console-image-minimal image recipe adds the previously explored custom __u-b
 
 The __gcc cross compiler tools__ could be added to the image by simply adding the line item __gcc__ to the IMAGE_INSTALL variable.
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/core-image.png" width="800" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/core-image.png" width="800" /><br><br>
 
 A more complete [console-image.bb](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-images/yocto/console-image.bb) recipe is also available and build many more system resource into the image.
 
