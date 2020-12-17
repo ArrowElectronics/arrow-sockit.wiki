@@ -6,7 +6,7 @@ The MACHINE configuration file includes the following
 4. extlinux.conf boot configuration
 
 
-Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in the default editor, gedit.
+Open the file [meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/conf/machine/my-custom-soc-board.conf) in the default editor, gedit.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-machine-conf.png" width="800" /><br/><br/>
 
@@ -16,7 +16,7 @@ Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in 
 
 ## Select a u-boot build configuration
 
-[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the u-boot-socfpga-common.inc file in the recipes-bsp/u-boot sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](review-custom-u-boot-recipe) section.
+[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the [u-boot-socfpga-common.inc](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/u-boot/u-boot-socfpga-common.inc) file in the recipes-bsp/u-boot sub-directory.
 
 ## Define SD card image
 
