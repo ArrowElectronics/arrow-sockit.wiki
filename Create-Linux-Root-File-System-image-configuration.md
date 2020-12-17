@@ -1,4 +1,4 @@
-[For reference this is a good article to read describing custom yocto images.](https://hub.mender.io/t/how-to-create-custom-images-using-yocto-project/902)
+[For reference, this is a an article describing custom yocto images.](https://hub.mender.io/t/how-to-create-custom-images-using-yocto-project/902)
 
 Yocto provides a number of reference images. [Custom images](https://www.yoctoproject.org/docs/2.7.4/dev-manual/dev-manual.html#usingpoky-extend-customimage-custombb) can be derived from them. __inherit core-image__ and __IMAGE_INSTALL__ are a way to do this.
 
