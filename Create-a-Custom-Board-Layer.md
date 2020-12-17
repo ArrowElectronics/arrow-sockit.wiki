@@ -49,7 +49,7 @@ cd back to the poky directory and clone the meta-my-custom-soc-board layer.
 
 <br><br>
 
-__[Next - Build the Custom image](build-the-custom-image)__
+__[Next - Review the custom MACHINE configuration](review-custom-machine-configuration)__
 
 __[Return to - Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
