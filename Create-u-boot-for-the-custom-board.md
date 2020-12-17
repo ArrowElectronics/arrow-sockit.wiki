@@ -58,7 +58,7 @@ The diagram below shows the typical u-boot build flow for Cyclone V SoC FPGAs. A
 
 It is useful to examine the file structure of u-boot. The reader will see which sections must be modified in order to add a new custom board. The following image shows the general directory structure of u-boot source code
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/u-boot-folder.png" width="600" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/u-boot-folder.png" width="800" />
 <br/><br/>
 
 There are five sections of u-boot that need additions or modifications in order to support a new custom board. The snapshots below use the pre-installed sockit board as an example.
@@ -106,7 +106,7 @@ This folder contains a Kconfig file. This provides additional build configuratio
 
 # Review custom u-boot recipe
 
-Open the file meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga_v2020.07.bb in the default editor, gedit.
+Open the file poky/meta-my-custom-soc-board/recipes-bsp/u-boot/[u-boot-socfpga_v2020.07.bb](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/u-boot/u-boot-socfpga_v2020.07.bb) in the default editor, gedit.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-u-boot-recipe.png" width="800" /><br/><br/>
 
