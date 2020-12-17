@@ -40,7 +40,7 @@ Use the dd utility to write the yocto image to the SD card.
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
-        $ sudo dd if=tmp/deploy/images/cyclone5/workshop-my-custom-soc-board.wic of=/dev/sdX bs=1M seek=0 && sync
+        $ sudo dd if=tmp/deploy/images/my-custom-soc-board/workshop-my-custom-soc-board.wic of=/dev/sdX bs=1M seek=0 && sync
 
 Eject the mounted drive before removing the SD card media.
 
