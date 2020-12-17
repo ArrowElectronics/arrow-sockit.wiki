@@ -64,13 +64,13 @@ Historically the project grew from, and works with the OpenEmbedded Project whic
 
 Yocto is a broad subject that requires extensive knowledge. This workshop aims to introduce the reader to this build system and the tools that are available from the Yocto Foundation that will assist in self-learning and developing expertise. This workshop will incrementally walk the reader through increasingly complex build systems. While Yocto by definition supports multiple processor architectures, this workshop will focus on SoC FPGAs from Intel.
 
-The workshop will target an Arrow SoCKit Development Board for convenience. These are [readily available at arrow.com](https://www.arrow.com/en/products/sockit/arrow-development-tools). The reader will initially build an x86 based yocto distribution that can be emulated on an x86 host. A custom Intel (formerly Altera) layer will be added to support Intel and third party (Including Arrow) SoC FPGA custom hardware development kits. A simple Linux system will be built that boots on the Arrow SoCKit Development kit. This will be implemented by adding the Altera BSP layer to the Yocto build system.
+The workshop will target an Arrow SoCKit Development Board for convenience. These are [readily available at arrow.com](https://www.arrow.com/en/products/sockit/arrow-development-tools). The reader will initially build an x86 based Yocto distribution that can be emulated on an x86 host. A custom Intel (formerly Altera) layer will be added to support Intel and third party (Including Arrow) SoC FPGA custom hardware development kits. A simple Linux system will be built that boots on the Arrow SoCKit Development kit. This will be implemented by adding the Altera BSP layer to the Yocto build system.
 
-Finally, the reader will learn how to create a custom layer to support booting Linux on their own custom Intel SoC FPGA hardware platforms.
+Finally, the reader will learn how to create a custom layer to support booting Linux on their own custom Intel SoC FPGA hardware platforms. Again, the SoCKit board will be used as a target for this purpose.
 
 ## Recommended References and Reading
 
-The [yocto Project organization](https://www.yoctoproject.org/) provides a rich set of resources for developers. Areas that we recommend include
+Yocto is complex and requires a good understanding of its concepts and tools. This workshop does not attempt to fill that void. It is expected that the reader will self educate regarding the details of the Yocto Project. The [yocto Project organization](https://www.yoctoproject.org/) provides a rich set of resources for developers. Areas that we recommend include
 
 * [Getting Started: The Yocto Project Overview](https://www.yoctoproject.org/software-overview/)
 * [Yocto Project Overview and Concepts Manual](https://www.yoctoproject.org/docs/2.7.4/overview-manual/overview-manual.html)
