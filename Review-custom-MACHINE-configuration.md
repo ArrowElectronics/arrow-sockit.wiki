@@ -16,7 +16,7 @@ Open the file meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf in 
 
 ## Select a u-boot build configuration
 
-[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the u-boot-socfpga-common.inc file in the recipes-bsp/u-boot sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](#review-custom-u-boot-recipe) section.
+[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the u-boot-socfpga-common.inc file in the recipes-bsp/u-boot sub-directory. This will be examined in more detail in the  [Review custom u-boot recipe](review-custom-u-boot-recipe) section.
 
 ## Define SD card image
 
