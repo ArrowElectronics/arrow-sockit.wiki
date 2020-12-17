@@ -2,9 +2,9 @@ This section is derived from the [Yocto Project Quick Build Manual](https://www.
 
 The Yocto Project combines, maintains, and validates three (3) key development elements.
 
-A set of integrated tools to make working with embedded Linux successful, including tools for automated building and testing, processes for board support and license compliance, and component information for custom Linux-based embedded operating systems
-A reference embedded distribution (called Poky)
-The OpenEmbedded build system, co-maintained with the OpenEmbedded Project
+* A set of integrated tools to make working with embedded Linux successful, including tools for automated building and testing, processes for board support and license compliance, and component information for custom Linux-based embedded operating systems.
+* A reference embedded distribution (called Poky).
+* The OpenEmbedded build system, co-maintained with the OpenEmbedded Project.
 There are many different open source components and tools within the Yocto Project umbrella.
 
 Poky, the reference embedded OS is actually a working BUILD EXAMPLE which will build a small embedded OS with the included build system (BitBake, the build engine, and OpenEmbedded-Core, the core build system metadata).
