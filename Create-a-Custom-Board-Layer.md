@@ -28,10 +28,9 @@ The custom Yocto Layer will provide recipes to customize all five of these requi
 
 # Get the custom layer source files
 
-Clone the meta-my-custom-soc-board layer.
+cd back to the poky directory and clone the meta-my-custom-soc-board layer.
 
-        $ cd <path>/my_yocto_project/poky
-
+        $ cd ../poky
         $ git clone https://github.com/arrow-socfpga/meta-my-custom-soc-board -b warrior-sockit
 
 ## Examine the custom layer directory structure
