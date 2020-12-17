@@ -118,10 +118,10 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 | File | Action | Modification |
 | --- | --- | --- |
-| files/my-custom-soc-board/MAINTAINERS | Copy of sockit board | __Modified lines 1,2, 4 and 5__ |
-| files/my-custom-soc-board/Makefile | Copy of sockit board | none |
-| files/my-custom-soc-board/socfpga.c | Copy of sockit board | none |
-| files/my-custom-soc-board/qts/* | Created by the qts_filter utility | See the next section for details |
+| files/my-custom-soc-board/[MAINTAINERS](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/u-boot/files/my-custom-soc-board/MAINTAINERS) | Copy of sockit board | __Modified lines 1,2, 4 and 5__ |
+| files/my-custom-soc-board/[Makefile](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/u-boot/files/my-custom-soc-board/Makefile) | Copy of sockit board | none |
+| files/my-custom-soc-board/[socfpga.c](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/u-boot/files/my-custom-soc-board/socfpga.c) | Copy of sockit board | none |
+| files/my-custom-soc-board/[qts](https://github.com/arrow-socfpga/meta-my-custom-soc-board/tree/warrior-sockit/recipes-bsp/u-boot/files/my-custom-soc-board/qts)/* | Created by the qts_filter utility | See the next section for details |
 | files/Makefile |Copy of sockit board | __Added line 359__. Specify the custom board devicetree filename |
 | files/socfpga_cyclone5_my_custom_soc_board.dts | Copy of sockit board | __Modified lines 9 and 10__ |
 | files/socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi | Copy of sockit board | none |
