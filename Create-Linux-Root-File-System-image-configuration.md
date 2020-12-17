@@ -11,7 +11,7 @@ The __gcc cross compiler tools__ could be added to the image by simply adding th
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/core-image.png" width="800" /><br><br>
 
-A more complete [console-image.bb](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-images/yocto/console-image.bb) recipe is also available and build many more system resource into the image.
+A more complete [console-image.bb](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-images/yocto/console-image.bb) recipe is also available. When built it will provide many more system resources in the image.
 
 
 <br><br>
