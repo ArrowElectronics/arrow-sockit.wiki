@@ -6,8 +6,9 @@ Note: By convention, layer names start with the string "meta-".
 
 ## Clone the Layer 
 
-Use Git to make a local copy of the layer on your machine. You can put the copy in the top level of the Poky repository created earlier:
+Use Git to make a local copy of the layer on your machine. You can put the copy in the top level of the Poky repository created earlier. cd back to the poky directory and then add the meta-altera layer.
 
+     $ cd ../
      $ git clone https://github.com/kraj/meta-altera.git
 
 The hardware layer now exists with other layers inside the Poky reference repository on your build host as meta-altera and contains all the metadata needed to support hardware from Altera, which is owned by Intel.
@@ -29,7 +30,7 @@ Continuing with the build/conf/local.conf file.
 
 ## Change the Configuration to set the number of Processor Threads
 
-If your build machine has at least 8GB of DRAM then it is advisable to specify the number of threads = 8, otherwise use 4. This specifies how many build processes can be managed in parallel and can shorten build times.
+If your build machine has at least 8GB of DRAM then it is advisable to specify the number of threads = 8, otherwise use 4. This specifies how many build processes can be managed in parallel and can shorten build times. If your machine has many processor cores and an extreme amount of DRAM (eg. 64GB) then a value of 32 is reasonable.
 
 Continuing with the build/conf/local.conf file.
 
@@ -42,7 +43,7 @@ Before you can use a layer during a build, you must add it to your bblayers.conf
 
 Use the bitbake-layers add-layer command to add the layer to the configuration file:
 
-     $ cd build
+     $ cd ../build
      $ bitbake-layers add-layer ../meta-altera
      $ cd ..
 
@@ -84,7 +85,7 @@ Use the dd utility to write the yocto image to the SD card.
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
-        $ sudo dd if=tmp/deploy/images/cyclone5/core-image-minimal-cyclone5<build_number>.rootfs.wic of=/dev/sdX bs=1M seek=0 && sync
+        $ sudo dd if=tmp/deploy/images/cyclone5/core-image-minimal-cyclone5.wic of=/dev/sdX bs=1M seek=0 && sync
 
 Eject the mounted drive before removing the SD card media.
 
@@ -94,7 +95,7 @@ Eject the mounted drive before removing the SD card media.
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
 * Plug in the SoCKit DC power supply. Press the power button. (2)
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
