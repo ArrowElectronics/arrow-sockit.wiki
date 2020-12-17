@@ -3,7 +3,7 @@ This recipe's function is to move the FPGA Configuration RBF file from the custo
 Open the recipe poky/meta-my-custom-soc-board/recipes-bsp/rbf/[my-custom-soc-board-rbf.bb](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/rbf/my-custom-soc-board-rbf.bb) in the default editor, gedit. 
 
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-rbf.png" width="600" /><br/><br/>
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-rbf.png" width="800" /><br/><br/>
 <br/>
 The following line extends the bitbake search path to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.
 
