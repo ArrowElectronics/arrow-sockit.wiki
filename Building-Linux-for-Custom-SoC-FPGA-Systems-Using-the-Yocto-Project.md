@@ -49,7 +49,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
     1. [Review the boot log](https://github.com/ArrowElectronics/arrow-sockit/wiki/Build-the-Custom-image#review-the-boot-log)
 1. [Examine the live system](examine-the-live-system)
     1. [The Platform Designer memory map](examine-the-live-system#the-platform-designer-memory-map)
-    1. [Examine the fpga_leds](examine-the-live-system#review-the-devicetree)
+    1. [Examine the devicetree](examine-the-live-system#review-the-devicetree)
     1. [Review the devicetree](examine-the-live-system#examine-the-devicetree)
     1. [Modify the fpga_leds state](examine-the-live-system#modify-the-fpga_leds-state)
 1. [Navigating the Build](navigating-the-build)
