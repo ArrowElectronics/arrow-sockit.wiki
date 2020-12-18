@@ -139,7 +139,7 @@ The following steps guide the reader to create the custom source files for the /
 
 Open an Embedded shell. Source the embedded_command_shell script
 
-        $ ~/intelFPGA/20.1/embedded/embedded_command_shell.sh
+        $ ~/intelFPGA_lite/20.1/embedded/embedded_command_shell.sh
 
 Copy the [partial source folder](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design) to this folder.
 
