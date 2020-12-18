@@ -28,6 +28,8 @@
 
 1. Open a Nios II Embedded Command Shell
 
+        $ ./intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
+
 2. Navigate to the FPGA image folder
 
         $ cd path/intel_trn/hdl/projects/arrow_ghrd/partial_source/output_files 
