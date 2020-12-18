@@ -2,7 +2,7 @@ This recipe's function is to move the Linux devicetree source (dts) file from th
 
 The recipe will also specify Linux Kernel [configuration fragments](https://www.yoctoproject.org/docs/2.7.4/kernel-dev/kernel-dev.html#creating-config-fragments) to customize the Kernel build configuration.
 
-Open the recipe meta-my-custom-soc-board/recipes-kernel/linux/[linux-altera-ltsi_4.14%.bbappend](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-kernel/linux/linux-altera-ltsi_4.14%25.bbappend) in the default editor, gedit. a [.bbappend](https://www.yoctoproject.org/docs/2.7.4/dev-manual/dev-manual.html#using-bbappend-files) file will append its text to that of the .bb file with the same base filename
+Open the recipe my_yocto_project/poky/meta-my-custom-soc-board/recipes-kernel/linux/[linux-altera-ltsi_4.14%.bbappend](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-kernel/linux/linux-altera-ltsi_4.14%25.bbappend) in the default editor, gedit. a [.bbappend](https://www.yoctoproject.org/docs/2.7.4/dev-manual/dev-manual.html#using-bbappend-files) file will append its text to that of the .bb file with the same base filename
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-kernel-recipe.png" width="1000" />
 
