@@ -1,5 +1,23 @@
 The reader has now built a Linux distribution tailored to the custom soc board. It is useful to explore the booted Linux system and examine some peripherals in the FPGA mapped to to Cortex-A9 processor.
 
+## The Platform Designer memory map.
+
+Recall in the [Building the Golden Hardware Reference Design (GHRD)](Golden-Hardware-Reference-Design-(GHRD)#lightweight-hps-to-fpga-address-map) section of the workshop that the FPGA peripherals to be added were listed with their respective address offsets within the FPGA.
+
+### Lightweight HPS-to-FPGA Address Map
+
+The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| sys_id | 0x1_0000 | 8 | Unique system ID |
+| led_pio | 0x1_0040 | 8 | LED output display |
+| dipsw_pio | 0x1_0080 | 8 | Push button input |
+| button_pio | 0x1_00c0 | 8 | DIP switch input |
+| jtag_uart | 0x2_0000 | 8| JTAG UART console |
+
+The Lightweight HPS-to-FPGA bridge resides in the HPS memory map at 0xff20_0000. The FPGA peripherals addresses are added as an offset to this base address when viewed from the HPS portion of the device.
+
 ## Review the devicetree
 
 The devicetree for my-custom-soc-board was built using the methodology described in this section on [Rocketboards](https://rocketboards.org/foswiki/Documentation/HOWTOCreateADeviceTree#Main_system_device_tree_integration_method). A few different approaches are discussed and this Linux build employed the [Main system device tree integration method](https://rocketboards.org/foswiki/Documentation/HOWTOCreateADeviceTree#Main_system_device_tree_integration_method).
