@@ -79,6 +79,6 @@ A User space application can access the fpga_leds by addressing them using the s
 
 
 
-__[Return to - Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
+__[Return to - Build the Custom image](build-the-custom-image)__
 
 __[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
