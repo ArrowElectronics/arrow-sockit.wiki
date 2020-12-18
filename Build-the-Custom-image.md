@@ -55,7 +55,7 @@ Review the console boot log. The reader should see many of the custom layer feat
 
 Show references to the customization
 
-__[Next - [Examine the live system](examine-the-live-system)__
+__[Next - Examine the live system](examine-the-live-system)__
 
 __[Return to - Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
 
