@@ -28,9 +28,11 @@ The peripherals declared in the my_custom_soc_board_fpga.dtsi devicetree include
 
         $ ls /sys/class/leds
 
-## Examine fpga_led0 features
+Examine fpga_led0 features
 
         $ ls /sys/class/leds/fpga_led0
+
+The compatible - "gpio-leds" statement in the devicetree directs Linux to load the [appropriate driver](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/drivers/leds/leds-gpio.c) at boot time.
 
 ## Modify the fpga_leds state
 
@@ -43,6 +45,10 @@ Turn the LED on
 Turn the LED off
 
         $ echo 1 > /sys/class/leds/fpga_led0/brightness
+
+The brightness property is provided and implemented by the driver.
+
+A User space application can access the fpga_leds by addressing them by using the same  __/sys/class/leds/fpga_led0/brightness__ syntax.
 
 
 
