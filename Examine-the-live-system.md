@@ -48,7 +48,7 @@ Turn the LED off
 
 The brightness property is provided and implemented by the driver.
 
-A User space application can access the fpga_leds by addressing them by using the same  __/sys/class/leds/fpga_led0/brightness__ syntax.
+A User space application can access the fpga_leds by addressing them using the same  __/sys/class/leds/fpga_led0/brightness__ syntax.
 
 
 
