@@ -128,5 +128,5 @@ In order to run the memory test for 4 locations, type the following command in t
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-memory.png" width="900" />
 
 **[Next - Validating the GHRD with System Console](https://github.com/ArrowElectronics/arrow-sockit/wiki/Validating-the-GHRD-with-System-Console)**   
-**[Creating top level design](Creating-top-level-design)
+**[Back to  - Creating top level design](Creating-top-level-design)**
 **[Back to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
