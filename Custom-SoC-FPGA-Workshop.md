@@ -1,7 +1,3 @@
-## Overview  
-
-The Custom SoC FPGA Workshop
-
 # Table of Contents
 
 1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-sockit/blob/master/Arrow%20SoCkit%20HW%20Workshop_20.1.pdf)
