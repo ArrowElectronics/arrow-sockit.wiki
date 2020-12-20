@@ -13,7 +13,6 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - JTAG Master
    - JTAG UART
    - System ID  
-
   
 <details>
   <summary><b>Resources</b></summary> 
