@@ -14,14 +14,17 @@ The build system is downloaded with Poky build instruction "files" called recipe
 
 ## Clone Poky
 
-Create a working directory.
+Navigate to the socfpga_yocto_workshop directory.
 
-        $ mkdir my_yocto_project
-        $ cd my_yocto_project
+        $ cd ~/socfpga-project/socfpga_yocto_workshop
 
 Clone the reference embedded distribution (called Poky). Checkout the warrior branch.
 
         $ git clone -b warrior git://git.yoctoproject.org/poky.git
+
+Move the workshop custom layer to the poky directory
+
+        $ mv meta-my-custom-soc-board poky
 
 ## Initialize the Build Environment
 
