@@ -3,7 +3,7 @@
 # Overview
 Welcome to the Arrow Electronics SoC FPGA Workshop wiki site. These pages are dedicated to instructing the reader on how to customise an SoC FPGA and publish a Linux build system for their custom Intel&reg; SoC FPGA based design using the Yocto Project. 
 
-add picture of SoC FPGA and / or SoCKit and /or Yocto
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/intro_picture.PNG" width="1000"/>
 
 # Table of Contents
 1. [Prerequisites](Prerequesites)
