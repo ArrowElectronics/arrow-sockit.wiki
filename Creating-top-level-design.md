@@ -32,7 +32,7 @@
 
 2. Navigate to the FPGA image folder
 
-        $ cd path/intel_trn/hdl/projects/arrow_ghrd/partial_source/output_files 
+        $ cd ~/socfpga-workshop/socfpga_hw_workshop/sockit_ghrd/output_files 
 
 3. Convert the FPGA image file to the RBF format
 
