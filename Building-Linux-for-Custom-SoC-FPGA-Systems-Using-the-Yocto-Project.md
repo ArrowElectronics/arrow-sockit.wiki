@@ -8,9 +8,6 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
 1. [Introduction to Yocto](#introduction-to-yocto)
     1. [Workshop goals](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
     1. [Recommended References and Reading](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#recommended-references-and-reading) 
-1. [Prerequisites](#prerequisites)
-    1. [Linux host](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#linux-host)
-    1. [SoC Embedded Development Suite](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#soc-embedded-development-suite)
 1. [Getting started](getting-started)
     1. [Clone Poky](getting-started#clone-poky)
     1. [Initialize the Build Environment](getting-started#initialize-the-build-environment)
@@ -85,26 +82,6 @@ Yocto is complex and requires a good understanding of its concepts and tools. Th
 
 Hyper-links of key words have been provided in the pages that follow and provide a deeper explanation of their function based on the reference material listed above.
 
-# Prerequisites
-
-## Linux host
-
-A linux host is required to build with yocto. We recommend a core i5 or i7 machine with at least 50 Gbytes of free disk space. 100 Gbytes of free disk space is preferred.
-
-The [following linux distributions](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#detailed-supported-distros) are supported by yocto. We recommend using [Ubuntu 16.04 (LTS)](https://releases.ubuntu.com/16.04/) since this project has successfully built with it.
-
-The user must install [the following packages](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ubuntu-packages) on the Ubuntu 16.04 LTS host.
-
-        $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
-          build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
-          xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev \
-          xterm
-
-## SoC Embedded Development Suite
-
-SoC EDS is required to create the custom bootloader portion of the workshop.
-
-[Download the Standard 20.1 version of this tool](https://fpgasoftware.intel.com/soceds/20.1/?edition=standard&platform=windows&download_manager=direct) to the Linux host and follow the installation instructions. Select the Linux version of the Download.
 
 __[Next- Getting Started](Getting-Started)__
 
