@@ -6,9 +6,10 @@ Welcome to the Arrow Electronics SoC FPGA Workshop wiki site. These pages are de
 add picture of SoC FPGA and / or SoCKit and /or Yocto
 
 # Table of Contents
+1. [Prerequisites](prerequesites)
 1. [Designing with Custom SoC FPGAs](Custom-SoC-FPGA-Workshop)  
    Focus is on the SoC FPGA "Hardware" development
-2. [Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki/Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)  
+1. [Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki/Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)  
    Deals with the Linux "Software" aspects of development
 
 
