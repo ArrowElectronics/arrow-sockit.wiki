@@ -45,7 +45,8 @@ Verify that the JTAG chain is correctly configured. The JTAG chain switch is loc
 
         Player --> Removable Devices --> Altera CV SoCKit --> Connect (Disconnect from Host)
 
-   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/connect-blaster.png" width="800"/>
+
+ <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/connect-blaster.png" width="800"/>
 
   - Open a shell 
 
