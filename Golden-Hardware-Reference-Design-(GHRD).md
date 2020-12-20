@@ -5,13 +5,13 @@ https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/
 
 ## Table of Contents
 
-1. [Overview](overview)
-1. [MPU Address Maps](mpu-address-maps)
-1. [Quartus build](quartus-build)
-1. [Creating project framework](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-Project-Framework)
-1. [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)
-1. [Adding other Peripherals](https://github.com/ArrowElectronics/arrow-sockit/wiki/Adding-other-Peripherals)
-1. [Creating top-level design](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design)
+1. [Overview](#overview)
+1. [MPU Address Maps](#mpu-address-maps)
+1. [Quartus build](#quartus-build)
+1. [Creating project framework](Create-Project-Framework)
+1. [Creating Processor System](Creating-Processor-System)
+1. [Adding other Peripherals](Adding-other-Peripherals)
+1. [Creating top-level design](Creating-top-level-design)
 
 ## Overview
 The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
