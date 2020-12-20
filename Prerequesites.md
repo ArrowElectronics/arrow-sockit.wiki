@@ -16,9 +16,9 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 ## Clone the Workshop source code
 
-### Open a shell in the VM player
+* Open a shell in the VM player
 
-### Clone the workshop source code
+* Clone the workshop source code
 
         $ cd ~
 
