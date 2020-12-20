@@ -103,6 +103,6 @@ The build will produce the following items:
 ***
 <br>  
 
-__Next - [Create-Project-Framework](Create-Project-Framework)__<br>
-__Return to - [Yocto Example Using the SoCKit GSRD: Table of Contents](https://github.com/ArrowElectronics/arrow-sockit/wiki/yocto-example-using-the-sockit-gsrd)__<br>  
-__Return to - [Building Linux for Custom SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-sockit/wiki)** __<br>
+__Next - [Create Project Framework](Create-Project-Framework)__<br>
+__Return to - [ Designing with Custom SoC FPGAs](Custom-SoC-FPGA-Workshop)__<br>  
+
