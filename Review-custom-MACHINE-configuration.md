@@ -6,7 +6,7 @@ The MACHINE configuration file includes the following
 4. extlinux.conf boot configuration
 
 
-Open the file my_yocto_project/poky/meta-my-custom-soc-board/conf/machine/[my-custom-soc-board.conf](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/conf/machine/my-custom-soc-board.conf) in the default editor, gedit.
+Open the file my_yocto_project/poky/meta-my-custom-soc-board/conf/machine/[my-custom-soc-board.conf](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/conf/machine/my-custom-soc-board.conf) in the default editor, gedit.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-machine-conf.png" width="800" /><br/><br/>
 
