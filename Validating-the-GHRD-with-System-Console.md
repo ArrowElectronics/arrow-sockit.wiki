@@ -100,7 +100,9 @@ System Console will read the push button interrupt status every five seconds and
 
 The <nop>GHRD contains a JTAG UART soft IP core, that can be used to transfer data between FPGA and the host PC. On the host PC, the data is handled by the nios2-terminal application.
 
-1. Start the Nios II Command shell. Start --> Intel FPGA 20.1.0.711 Lite Edition --> Nios II Command Shell
+1. Start the Nios II Command shell. 
+
+        $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
 
 2. Start the **nios2-terminal** application from a NIOS II command shell:
 
