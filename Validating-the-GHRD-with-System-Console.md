@@ -106,7 +106,7 @@ The <nop>GHRD contains a JTAG UART soft IP core, that can be used to transfer da
 
 2. Start the **nios2-terminal** application from a NIOS II command shell:
 
-<pre>$ nios2-terminal.exe</pre>
+        $ nios2-terminal.exe
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/nios-terminal-started.png" width="900" />
 
