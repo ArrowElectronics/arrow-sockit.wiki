@@ -129,4 +129,5 @@ In order to run the memory test for 4 locations, type the following command in t
 
 **[Next - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)**   
 **[Back to  - Creating top level design](Creating-top-level-design)**
+**[Back to - Building the GHRD](Golden-Hardware-Reference-Design)**
 
