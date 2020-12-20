@@ -6,7 +6,7 @@ https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/
 ## Table of Contents
 
 1. [Overview](#overview)
-1. [MPU Address Maps](#mpu-address-maps)
+1. [HPS Address Maps](#hps-address-maps)
 1. [Quartus build](#quartus-build)
 1. [Creating project framework](Create-Project-Framework)
 1. [Creating Processor System](Creating-Processor-System)
