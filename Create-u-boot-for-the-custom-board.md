@@ -165,8 +165,6 @@ Run the qts_filter to take the sources from the handoff folder and the ones gene
 
         $ ./arch/arm/mach-socfpga/qts-filter.sh cyclone5  ../../../ ../  ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/qts/
 
-        $ cd ~/socfpga-workshop/poky/meta-my-custom-soc-board
-
 <br><br>
 
 __[Next Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
