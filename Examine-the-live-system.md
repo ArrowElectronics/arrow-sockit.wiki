@@ -6,9 +6,9 @@ Recall in the [Building the Golden Hardware Reference Design (GHRD)](Golden-Hard
 
 ### Lightweight HPS-to-FPGA Address Map
 
-The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
+The memory map of system peripherals in the FPGA portion of the SoC as viewed by the HPS (Cortex-A9) processor, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
 
-| __Periheral__ | __Address Offset__ | __HPS Address__ | __Size (bytes)__ | __Attribute__ |
+| __Periheral__ | __Platform Designer Address Offset__ | __HPS Address__ | __Size (bytes)__ | __Attribute__ |
 | --- | --- | --- | --- | --- |
 | sys_id | 0x1_0000 | 0xff21_0000 | 8 | Unique system ID |
 | led_pio | 0x1_0040 | 0xff21_0040 | 8 | LED output display |
