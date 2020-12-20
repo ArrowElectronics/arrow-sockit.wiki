@@ -8,13 +8,13 @@ Recall in the [Building the Golden Hardware Reference Design (GHRD)](Golden-Hard
 
 The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
 
-| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
-| --- | --- | --- | --- |
-| sys_id | 0x1_0000 | 8 | Unique system ID |
-| led_pio | 0x1_0040 | 8 | LED output display |
-| dipsw_pio | 0x1_0080 | 8 | Push button input |
-| button_pio | 0x1_00c0 | 8 | DIP switch input |
-| jtag_uart | 0x2_0000 | 8| JTAG UART console |
+| __Periheral__ | __Address Offset__ | __HPS Address__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- | --- |
+| sys_id | 0x1_0000 | 0xff21_0000 | 8 | Unique system ID |
+| led_pio | 0x1_0040 | 0xff21_0040 | 8 | LED output display |
+| dipsw_pio | 0x1_0080 | 0xff21_0080 | 8 | Push button input |
+| button_pio | 0x1_00c0 | 0xff21_00c0 | 8 | DIP switch input |
+| jtag_uart | 0x2_0000 | 0xff22_0000 | 8| JTAG UART console |
 
 The Lightweight HPS-to-FPGA bridge resides in the HPS memory map at 0xff20_0000. The FPGA peripherals addresses are added as an offset to this base address when viewed from the HPS portion of the device.
 
