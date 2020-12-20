@@ -4,7 +4,7 @@
 
 - Open a shell
 
-        $ ~/intelFPGA_lite/20.1/quartus/bin/quartus
+        $ ~/intelFPGA_lite/20.1/quartus/bin/quartus &
 
 ## Use the **New Project Wizard** to create a new project. 
 
