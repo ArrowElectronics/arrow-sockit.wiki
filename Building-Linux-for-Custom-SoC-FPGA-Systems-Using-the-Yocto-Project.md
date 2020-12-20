@@ -26,7 +26,7 @@ Welcome to the Arrow Electronics Linux wiki site. These pages are dedicated to i
     1. [Boot the Linux image on the SoCKit board.](customizing-your-build-for-specific-hardware#boot-the-linux-image-on-the-sockit-board)
 1. [Create a Custom Board Layer](create-a-custom-board-layer)
     1. [Requirements for Booting a custom SoC FPGA board](create-a-custom-board-layer#requirements-for-booting-a-custom-soc-fpga-board)
-    1. [Get the custom layer source files](create-a-custom-board-layer#get-the-custom-layer-source-files)
+    1. [Examine the custom layer directory structure](create-a-custom-board-layer#examine-the-custom-layer-directory-structure)
     1. [Review custom MACHINE configuration](review-custom-machine-configuration)
     1. [Review FPGA configuration recipe](review-fpga-configuration-recipe)
     1. [Create u-boot for the custom board](create-u-boot-for-the-custom-board)
