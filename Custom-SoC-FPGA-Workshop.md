@@ -11,6 +11,14 @@
     1. [Adding other Peripherals](Adding-other-Peripherals)
     1. [Creating top-level design](Creating-top-level-design)
 1. [Validating the GHRD with System Console](Validating-the-GHRD-with-System-Console)
+    1. [Overview](Validating-the-GHRD-with-System-Console#overview)
+    1. [Reference Material](Validating-the-GHRD-with-System-Console#reference-material)
+    1. [Program the FPGA](Validating-the-GHRD-with-System-Console#program-the-fpga)
+    1. [Start System Console](Validating-the-GHRD-with-System-Console#start-system-console)
+    1. [Controlling LEDs](Validating-the-GHRD-with-System-Console#controlling-leds)
+    1. [Reading Push Button State](Validating-the-GHRD-with-System-Console#reading-push-button-state)
+    1. [Sending Characters Using JTAG UART](Validating-the-GHRD-with-System-Console#sending-characters-using-jtag-uart)
+    1. [Exercising Onchip RAM](Validating-the-GHRD-with-System-Console#exercising-onchip-ram)
   
   
 <br>  
