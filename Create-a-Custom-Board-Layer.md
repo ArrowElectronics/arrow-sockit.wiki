@@ -30,8 +30,6 @@ The custom Yocto Layer will provide recipes to customize all five of these requi
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-layer-structure.png" width="800" />
 
-<br><br>
-
 | __Sub-directory__ | __Description__ |
 | --- | --- |
 | conf| custom Machine definition |
