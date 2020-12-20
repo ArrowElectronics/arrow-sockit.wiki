@@ -15,7 +15,6 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - System ID  
 
   
-<< Note: The links in this "Resources" section point to pages in the Data_storm wiki. Most are Intel PSG 18.1 pdf files. Is this what we want?? >>
 <details>
   <summary><b>Resources</b></summary> 
   <ul> 
