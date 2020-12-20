@@ -43,8 +43,8 @@
 ***
 <br>  
 
-**[Next - Validating the GHRD with System Console](https://github.com/ArrowElectronics/arrow-sockit/wiki/Validating-the-GHRD-with-System-Console)**   
-**[Back to Making Connections in Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**  
-**[Back to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
+**[Next - Validating the GHRD with System Console](Validating-the-GHRD-with-System-Console)**   
+**[Back to Adding other Peripherals](adding-other-peripherals)**  
+**[Back to Building the GHRD]Golden-Hardware-Reference-Design)**
 
 
