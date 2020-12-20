@@ -1,6 +1,6 @@
 This recipe's function is to move the FPGA Configuration RBF file from the custom meta layer to a build/tmp/deploy/images/<MACHINE> folder. It will then be combined into the SD card image as described in the previous section
 
-Open the recipe my_yocto_project/poky/meta-my-custom-soc-board/recipes-bsp/rbf/[my-custom-soc-board-rbf.bb](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-bsp/rbf/my-custom-soc-board-rbf.bb) in the default editor, gedit. 
+Open the recipe my_yocto_project/poky/meta-my-custom-soc-board/recipes-bsp/rbf/[my-custom-soc-board-rbf.bb](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/rbf/my-custom-soc-board-rbf.bb) in the default editor, gedit. 
 
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-rbf.png" width="800" /><br/><br/>
