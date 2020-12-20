@@ -23,7 +23,9 @@ cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.
 
 The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf) by the reader.
 
-__Copy the soc_system.rbf file to the meta-my-custom-soc-board/recipes-bsp/rbf/files sub directory.__
+Copy the FPGA configuration file to the custom layer
+
+        $ cp ~/socfpga-workshop/socfpga_hw_workshop/sockit_ghrd/output_files/soc_system.rbf ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/rbf/files
 
 <br>
 
