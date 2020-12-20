@@ -45,6 +45,6 @@
 
 **[Next - Validating the GHRD with System Console](Validating-the-GHRD-with-System-Console)**   
 **[Back to - Adding other Peripherals](adding-other-peripherals)**  
-**[Back to - Building the GHRD](Golden-Hardware-Reference-Design)**
+**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**
 
 
