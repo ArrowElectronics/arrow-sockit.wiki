@@ -51,13 +51,13 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/Lab1_1b.png" width="500"/>   
 
-## MPU Address Maps
+## HPS Address Maps
 
 This section presents the address maps as seen from the MPU (A9) side.
 
 ### HPS-to-FPGA Address Map
 
-The memory map of soft IP peripherals, as viewed by the microprocessor unit (MPU), starts at HPS-to-FPGA address offset 0xC000_0000.  
+The memory map of soft IP peripherals, as viewed by the HPS (Cortex-A9) processor, starts at HPS-to-FPGA address offset 0xC000_0000.  
 The offset of each peripheral in the FPGA portion of the SoC is as follows:
 
 | __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
