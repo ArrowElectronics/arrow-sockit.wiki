@@ -125,8 +125,8 @@ The <nop>GHRD contains an FPGA Onchip memory soft IP core. The System Console TC
 In order to run the memory test for 4 locations, type the following command in the System Console:
 <pre>mem_rand_test 4</pre>
 
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-memory.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-memory.png" width="900" /><br><br>
 
-**[Next - Validating the GHRD with System Console](https://github.com/ArrowElectronics/arrow-sockit/wiki/Validating-the-GHRD-with-System-Console)**<br>   
-**[Back to  - Creating top level design](Creating-top-level-design)**<br>
-**[Back to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**<br>
+**[Next - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)**   
+**[Back to  - Creating top level design](Creating-top-level-design)**
+
