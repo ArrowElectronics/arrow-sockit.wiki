@@ -40,11 +40,22 @@ Verify that the JTAG chain is correctly configured. The JTAG chain switch is loc
 ### Connect the USB Blaster II as a device to the VM  
 
   - Turn your SoCKit on by pressing the red power button next to the power connector. 
-  - Open a NIOS II 20.1 Command Shell  
-Select the Windows Start button then go to: Intel PSG 20.1.0.711 Lite Edition -> NIOS II Command Shell  
+
+  - Connect the Blaster to the Virtual Machine. From within the VM press
+
+        Player --> Removable Devices --> Altera CV SoCKit --> Connect (Disconnect from Host)
+
+   <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/connect-blaster.png" width="800"/>
+
+  - Open a Nios II Command Shell 
+
+        $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh 
+ 
+        $ jtagconfig
+  
   - Type jtagconfig at the prompt and press enter.  
   - If the jtagconfig command fails (“No JTAG hardware available”message), then the driver is not installed.  
-  - Follow the steps in this document to install the driver [USB BlasterInstall](https://github.com/ArrowElectronics/arrow-sockit/blob/master/USB_BlasterInstall.jpg). Go to section **3.1. Installing the Intel FPGA Download Cable Driver on Windows**.  
+
 
 ***
 
