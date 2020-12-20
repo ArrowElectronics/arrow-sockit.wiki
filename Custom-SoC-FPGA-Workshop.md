@@ -10,10 +10,10 @@ The Custom SoC FPGA Workshop
     1. [Overview](Golden-Hardware-Reference-Design-(GHRD)#overview)
     1. [HPS Address Maps](Golden-Hardware-Reference-Design-(GHRD)#hps-address-maps)
     1. [Quartus build](Golden-Hardware-Reference-Design-(GHRD)#quartus-build)
-    1. [Creating project framework](Golden-Hardware-Reference-Design-(GHRD)#Create-Project-Framework)
-    1. [Creating Processor System](Golden-Hardware-Reference-Design-(GHRD)#Creating-Processor-System)
-    1. [Adding other Peripherals](Golden-Hardware-Reference-Design-(GHRD)#Adding-other-Peripherals)
-    1. [Creating top-level design](Golden-Hardware-Reference-Design-(GHRD)#Creating-top-level-design)
+    1. [Creating project framework](Create-Project-Framework)
+    1. [Creating Processor System](Creating-Processor-System)
+    1. [Adding other Peripherals](Adding-other-Peripherals)
+    1. [Creating top-level design](Creating-top-level-design)
 1. [Validating the GHRD with System Console](Validating-the-GHRD-with-System-Console)
   
   
