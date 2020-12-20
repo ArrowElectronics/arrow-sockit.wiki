@@ -6,7 +6,7 @@ The workshop will provide the source files for the custom BSP and explain their 
 
 # Table of Contents
 1. [Requirements for Booting a custom SoC FPGA board](#requirements-for-booting-a-custom-soc-fpga-board)
-2. [Examine the custom layer directory structure](#examine-the-custom-layer-directory-structure)
+2. [Examine the meta-my-custom-soc-board layer directory structure](#examine-the-meta-my-custom-soc-board layer-directory-structure)
 3. [Review custom MACHINE configuration](review-custom-machine-configuration)
 4. [Review FPGA configuration recipe](review-fpga-configuration-recipe)
 4. [Create u-boot for the custom board](create-u-boot-for-the-custom-board)
