@@ -3,6 +3,16 @@
 The Golden Hardware Reference Design (GHRD) for the SoCKit provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
 https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the _[ARM Cortex-A9](https://developer.arm.com/ip-products/processors/cortex-a/cortex-a9)_ processors. This design is intended as a starting point for new designs.  
 
+## Table of Contents
+
+1. [Overview](overview)
+1. [MPU Address Maps](mpu-address-maps)
+1. [Quartus build](quartus-build)
+1. [Creating project framework](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-Project-Framework)
+1. [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)
+1. [Adding other Peripherals](https://github.com/ArrowElectronics/arrow-sockit/wiki/Adding-other-Peripherals)
+1. [Creating top-level design](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design)
+
 ## Overview
 The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
 
@@ -12,8 +22,8 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - Four user I/O for LED outputs
    - JTAG Master
    - JTAG UART
-   - System ID  
-  
+   - System ID
+
 <details>
   <summary><b>Resources</b></summary> 
   <ul> 
@@ -76,13 +86,7 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 | button_pio | f2h_irq0 | 4 push button inputs (either level) |
 | jtag_uart | f2h_irq0 | JTAG UART |
 
-## Table of Contents
-
-Follow these steps to create and build the GHRD
-1. [Creating project framework](https://github.com/ArrowElectronics/arrow-sockit/wiki/Create-Project-Framework)
-1. [Creating Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)
-1. [Adding other Peripherals](https://github.com/ArrowElectronics/arrow-sockit/wiki/Adding-other-Peripherals)
-1. [Creating top-level design](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-top-level-design)
+## Quartus build
   
 Use Quartus&reg; Prime Lite version 20.1. for the build. A full build should take between 25 to 60 minutes. 
 
