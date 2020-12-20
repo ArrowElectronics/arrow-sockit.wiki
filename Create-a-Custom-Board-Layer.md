@@ -26,14 +26,10 @@ ARM-based SoC processor systems require the following in order to boot to the Li
 The custom Yocto Layer will provide recipes to customize all five of these requirements.
 
 
-# Get the custom layer source files
-
-cd back to the poky directory and clone the meta-my-custom-soc-board layer.
+# Examine the custom layer directory structure
 
         $ cd ../poky
-        $ git clone https://github.com/arrow-socfpga/meta-my-custom-soc-board -b warrior-sockit
 
-## Examine the custom layer directory structure
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-layer-structure.png" width="800" />
 
