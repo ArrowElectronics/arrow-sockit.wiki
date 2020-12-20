@@ -8,38 +8,10 @@ The HPS is configured using **Platform Designer**, Intel PSG's SoC/FPGA IP integ
 
 Platform Designer is also used to define the HPS peripheral pin outs; **Quartus** is used to define the FPGA peripheral pin outs. These two Intel PSG FPGA development tools generate the files needed for the transfer of design information from the hardware to the software domain.  
 
-A portion of the hardware modules will create a set of handoff files that are required to build a **preloader**, a system register set (including FPGA registers), and the files required to create a **Device Tree** that will support any operating system. 
-
-For instance, the **.socpinfo** file will be used by the software designer to create a Device Tree which will in turn be utilized to provide an interface for the device drivers in Linux or other operating system.
-
-### Platform Designer creates the files required for Hardware to Software domain transfer:
-******************* _This sections needs to be updated, new diagram_ *************************  
-The diagram below shows three main areas of transfer from the hardware to software domains.
-  1. The files necessary to create a custom preloader
-  2. The .svd file that describes the FPGA peripherals and is used by the DS-5 register function
-  3. The sopcinfo file that describes all of the HPS devices selected in Platform Designer and also those custom peripherals added in the FPGA. These are used to build a device tree. The device tree is used by the Linux kernel to determine which device drivers to load at boot time.
-
-<br>  
-
-## Getting Started  
-
-### Quartus Prime tools 
-The user must download and install the Intel&reg; Quartus&reg; Prime Software; either the Standard or Lite versions will work. This workshop was done with Quartus Lite Edition version 20.1.  
-
-This link is to a video called [Introduction to Using the Intel® Quartus® Prime Software](https://www.youtube.com/watch?v=Ah6XQUHTumo) (uses the Standard Edition but it applies to the Lite as well).   
-
-
-This is the link to [Download Quartus Prime 20.1 Lite Edition](https://fpgasoftware.intel.com/?edition=lite).
-Verify that the **Lite Edition** and **20.1** are selected, then follow instructions to download and install.  
-  
-
 ### Acquire the SocKit  
 If you don't already have a SocKit it can be purchased from Arrow here: [Arrow's SocKit](https://www.arrow.com/en/products/sockit/arrow-development-tools)  
 
-### Install WSL 1  
-Windows Subsystem for Linux (WSL) is required to run various Quartus tools. Intel has put together instructions for doing this. Refer to the following link:  
-[How to install the Windows* Subsystem for Linux* (WSL) on Windows* OS?](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/tools/2019/how-do-i-install-the-windows--subsystem-for-linux---wsl--on-wind.html?wapkw=wsl)  
-            
+          
 ### Get the Cyclone V SoCKit ready for the Labs  
 Connect cables to the connectors shown in the diagram below. All cables are provided in your SoCKit.
 
@@ -65,7 +37,7 @@ Verify that the JTAG chain is correctly configured. The JTAG chain switch is loc
   - HSMC_EN should be disabled (left position) and the HPS_EN should be enabled (right position).  
    <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SW4.jpg" width="500"/>   
 
-### Verify the USB Blaster II Device Driver is Installed  
+### Connect the USB Blaster II as a device to the VM  
 
   - Turn your SoCKit on by pressing the red power button next to the power connector. 
   - Open a NIOS II 20.1 Command Shell  
