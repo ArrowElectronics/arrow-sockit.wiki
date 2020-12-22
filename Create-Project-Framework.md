@@ -8,6 +8,10 @@
 
 ## Use the **New Project Wizard** to create a new project. 
 
+- Open the New Project Wizard
+
+        File --> New Project Wizard
+
 - Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **sockit_ghrd**, and the top-level design entity to **sockit_ghrd_top** and click **Next**.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/NewProjWizard.png" width="800" />  
