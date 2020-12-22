@@ -48,7 +48,7 @@ Verify that the JTAG chain is correctly configured. The JTAG chain switch is loc
 
  <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/connect-blaster.png" width="800"/>
 
-  - Open a shell 
+  - Open a shell (Ctrl + Alt + T)
 
         $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh 
  
