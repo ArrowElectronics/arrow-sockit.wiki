@@ -2,7 +2,7 @@
 
 ## Launch [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
 
-- Open a shell
+- Open a shell (Ctrl + Alt + T)
 
         $ ~/intelFPGA_lite/20.1/quartus/bin/quartus &
 
