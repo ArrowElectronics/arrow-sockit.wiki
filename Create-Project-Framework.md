@@ -18,7 +18,7 @@
   
 - On the next screen select **Empty project** and click **Next**.  
 
-- On the **Add Files** screen, navigate to the `partial_source` folder in the repository and select the `.v` and `.sdc` files. Click __Open__.  
+- On the **Add Files** screen select the `.v` and `.sdc` files. Click __Open__.  
 
   ___Note:___ _Only the `.v` file may be visible.  In the File Name category, select __All Files__ to see all files._  
 
