@@ -53,7 +53,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 ## HPS Address Maps
 
-This section presents the address maps as seen from the MPU (A9) side.
+This section presents the address maps as seen from the HPS processor (Cortex-A9) side.
 
 ### HPS-to-FPGA Address Map
 
