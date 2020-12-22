@@ -66,7 +66,7 @@ The offset of each peripheral in the FPGA portion of the SoC is as follows:
 
 ### Lightweight HPS-to-FPGA Address Map
 
-The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
+The memory map of system peripherals in the FPGA portion of the SoC as viewed by the HPS (Cortex-A9) processor, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is as follows:
 
 | __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
 | --- | --- | --- | --- |
