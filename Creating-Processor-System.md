@@ -26,6 +26,7 @@ This action opens the **HPS** configuration window. Make the following changes:
      Change **f2h_sdram0** type to be **Avalon-MM Bidirectional** and **256-bit**  
    - **Resets**  
      Leave the first two boxes unchecked
+
      Check **Enable FPGA-to-HPS debug reset request**  
      Check **Enable FPGA-to-HPS warm reset request**  
      Check **Enable FPGA-to-HPS cold reset request**  
@@ -43,7 +44,7 @@ This action opens the **HPS** configuration window. Make the following changes:
    Set the peripheral pins as follows, leave all others at their default (unused):   
 
    | | | |
-   |------|--------------|-----------|
+   | --- | --- | --- |
    | Ethernet Media Access Controller | _EMAC1 pin_ to **HPS I/O Set 0** | _EMAC1 mode_ to **RGMII** |
    | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1 SS** |
    | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |
@@ -95,6 +96,7 @@ This action opens the **HPS** configuration window. Make the following changes:
 
 - Select the **Memory Parameters** sub-tab and set the following: 
    |||  
+   | -- | -- |
    |_Parameters_|--|  
    | **Memory device speed grade** | 800.0 MHz |
    | **Total interface width** | 32 (which will automatically update the Number of DQS groups to 4)| 
