@@ -103,6 +103,7 @@ The build will produce the following items:
 ***
 <br>  
 
+__Back to - [Getting Started with the SoCKit board](Getting-Started-with-the-SoCKit-board)__<br>
 __Next - [Create Project Framework](Create-Project-Framework)__<br>
 __Return to - [ Designing with Custom SoC FPGAs](Custom-SoC-FPGA-Workshop)__<br>  
 
