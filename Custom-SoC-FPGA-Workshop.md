@@ -27,7 +27,7 @@
 ***
   
 
-**[Back top Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
+**[Arrow SoC FPGA Workshops](https://github.com/ArrowElectronics/arrow-sockit/wiki)**
 
 
   
