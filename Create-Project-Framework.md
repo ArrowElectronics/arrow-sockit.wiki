@@ -41,4 +41,4 @@
 
 **[Back to - Building the Golden Hardware Reference Design (GHRD)](Golden-Hardware-Reference-Design-(GHRD))**  
 **[Next - Create Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)**  
-**[GHRD Top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
+**[Back to - GHRD top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**    
