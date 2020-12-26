@@ -39,5 +39,6 @@
 <br>  
 <br>  
 
+**[Back to - Quartus build](#quartus-build)**  
 **[Next - Create Processor System](https://github.com/ArrowElectronics/arrow-sockit/wiki/Creating-Processor-System)**  
-**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
+**[GHRD Top](https://github.com/ArrowElectronics/arrow-sockit/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
