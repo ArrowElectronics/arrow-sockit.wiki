@@ -16,7 +16,7 @@ The build system is downloaded with Poky build instruction "files" called recipe
 
 Navigate to the socfpga_yocto_workshop directory.
 
-        $ cd ~/socfpga-project/socfpga_yocto_workshop
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop
 
 Clone the reference embedded distribution (called Poky). Checkout the warrior branch.
 
