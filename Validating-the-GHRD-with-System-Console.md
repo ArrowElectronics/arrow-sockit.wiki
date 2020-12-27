@@ -46,7 +46,7 @@ For more information about System Console, refer to
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
 
 
-3. Run the GHRD script by typing *source ghrd_sc_script.tcl*
+3. Run the GHRD script by typing *source ghrd_sc_script.tcl* in the _Tcl Console_
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-script.png" width="900" />
 
