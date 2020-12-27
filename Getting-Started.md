@@ -33,7 +33,7 @@ From within the poky directory, run the oe-init-build-env environment setup scri
         $ cd poky
         $ source oe-init-build-env
 
-A notification will advise the user that the [local.conf](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#structure-build-conf-local.conf) file has been automatically created with default settings since it was not defined by the user. There will be instructions showing how to do customize this later in the workshop.
+A notification will advise the user that the [local.conf](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#structure-build-conf-local.conf) file has been automatically created with default settings since it was not defined by the user. There will be instructions showing how to customize this later in the workshop.
 
 ## Build the Image
 
