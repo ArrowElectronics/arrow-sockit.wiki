@@ -4,9 +4,9 @@ In general, layers are repositories that contain related sets of instructions an
 
 Note: By convention, layer names start with the string "meta-".
 
-## Clone the Layer 
+## Clone the hardware Layer 
 
-Use Git to make a local copy of the layer on your machine. You can put the copy in the top level of the Poky repository created earlier. cd back to the poky directory and then add the meta-altera layer.
+We will use "meta-altera" as the hardware layer. Use Git to make a local copy of the hardware layer on your machine. You can put the copy in the top level of the Poky repository created earlier. cd back to the poky directory and then add the meta-altera layer.
 
      $ cd ../
      $ git clone https://github.com/kraj/meta-altera.git
