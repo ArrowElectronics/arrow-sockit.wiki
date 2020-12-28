@@ -79,7 +79,7 @@ Yocto builds a complete SD card image, including formatting for binary, FAT, and
 
 Insert a micro SD card (at least 4GB) into a USB adaptor. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card adaptor into a USB slot. The new drive letter will show up as /dev/sdX/ where 'X' represents the actual letter (a,b,c,d etc).
 
-        $cat proc/partitions
+        $cat /proc/partitions
 
 Use the dd utility to write the yocto image to the SD card. 
 
