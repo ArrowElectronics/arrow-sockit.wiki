@@ -20,7 +20,7 @@ Open the file my_yocto_project/poky/meta-my-custom-soc-board/conf/machine/[my-cu
 
 ## Define SD card image
 
-Yocto creates an complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the [sdimage-cyclone5-arria5.wks](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/wic/sdimage-cyclone5-arria5.wks) [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
+Yocto creates a complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the [sdimage-cyclone5-arria5.wks](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/wic/sdimage-cyclone5-arria5.wks) [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
 
 [WKS_FILE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WKS_FILE) ?= "sdimage-cyclone5-arria5.wks"<br/>
 [IMAGE_FSTYPES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_FSTYPES) +="wic"<br/>
