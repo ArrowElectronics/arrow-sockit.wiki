@@ -149,7 +149,7 @@ Open an Embedded shell. Source the embedded_command_shell script
 
 Run bsp-create-settings with no user options to convert the handoff data into source code
 
-        $ bsp-create-settings --type spl --bsp-dir software/bootloader --preloader-settings-dir "hps_isw_handoff/sockit_ghrd_hps_0" --settings software/bootloader/settings.bsp
+        $ bsp-create-settings --type spl --bsp-dir software/bootloader --preloader-settings-dir "complete_source/hps_isw_handoff/sockit_ghrd_hps_0" --settings software/bootloader/settings.bsp
 
 ### Retrieve the qts-filter utility
 
