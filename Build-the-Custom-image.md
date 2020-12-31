@@ -1,4 +1,4 @@
-The hardware layer for the custom board now exists. Add this layer to the build and reference the newly defined my-custom-soc-board MACHINE. Finally build the custom __console-image-minimal__, copy the image to an SD card and boot the custom board. 
+The hardware layer for the custom board now exists. Add this layer to the build and reference the newly defined my-custom-soc-board MACHINE. Finally, build the custom __console-image-minimal__, copy the image to an SD card and boot the custom board. 
 
 ## Change the Configuration to Build for the my-custom-soc-board MACHINE
 
