@@ -4,7 +4,7 @@ The following pages are dedicated to instructing the reader on how to publish a 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/yp-how-it-works-new-diagram.png" width="800" />
 
 # Table of Contents
-1. [Yocto Presentation](ypdd-2017.10-ELCE-Prague.pdf)
+1. [Yocto Presentation - Start Here](https://github.com/ArrowElectronics/arrow-sockit/blob/master/ypdd-2017.10-ELCE-Prague.pdf)
 1. [Workshop Presentation]
 1. [Introduction to Yocto](#introduction-to-yocto)
     1. [Workshop goals](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
