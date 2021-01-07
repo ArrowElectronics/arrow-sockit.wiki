@@ -47,9 +47,9 @@ This will take up to a few hours to build. Later additions to the build environm
 
 Once this particular image is built, you can start QEMU, which is a [Quick EMUlator](https://www.yoctoproject.org/docs/2.7.4/dev-manual/dev-manual.html#dev-manual-qemu) that ships with the Yocto Project.
 
-        $ runqemu qemux86
+        $ sudo runqemu qemux86 
 
-This will launch the emulated Linux operating system in a new shell. Use 'root' as the login.
+Use the password soceds1 for the sudo prompt. This will launch the emulated Linux operating system in a new shell. Use 'root' as the login.
 
 __[Next- Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
