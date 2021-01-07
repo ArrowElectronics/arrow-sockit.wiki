@@ -139,7 +139,7 @@ The following steps guide the reader to create the custom source files for the /
 
 Open an Embedded shell. Source the embedded_command_shell script
 
-        $ source ~/intelFPGA_lite/20.1/embedded/embedded_command_shell.sh
+        $ ~/intelFPGA_lite/20.1/embedded/embedded_command_shell.sh
 
 ### Generate source code with the bsp-editor
 
