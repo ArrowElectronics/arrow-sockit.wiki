@@ -12,6 +12,11 @@ The MACHINE variable in the build/conf/local.conf file specifies the machine for
 
 ## Add the meta-my-custom-soc-board Layer to the Layer Configuration File
 
+Ensure that the OE environment is set up correctly. Open a shell (Ctrl+Alt+T)
+
+        $ cd cd ~/socfpga-workshop/socfpga_yocto_workshop/poky
+        $ source oe-init-build-env
+
 Before you can use a layer during a build, you must add it to your bblayers.conf file, which is found in the Build Directory's conf directory.
 
 First remove the meta-altera layer used previously. Use the bitbake-layers add-layer command to add the layer to the configuration file:
