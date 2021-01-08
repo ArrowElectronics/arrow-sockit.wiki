@@ -129,7 +129,7 @@ In order to run the memory test for 4 locations, type the following command in t
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-memory.png" width="900" /><br><br>
 
-**[Next - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project)**   
+**[Next - Building a Custom Linux BSP for SoC FPGA Systems Using the Yocto Project](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project)**   
 **[Back to - Creating top level design](Creating-top-level-design)**
 
 **[Back to -  Designing with Custom SoC FPGAs](Custom-SoC-FPGA-Workshop)**
