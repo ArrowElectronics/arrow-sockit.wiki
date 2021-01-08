@@ -82,9 +82,9 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 | __Periheral__ | __Interrupt Number__ | __Attribute__ |
 | --- | --- | --- |
-| dipsw_pio | f2h_irq0 | 4 DIP switch inputs (falling edge) |
-| button_pio | f2h_irq0 | 4 push button inputs (either level) |
-| jtag_uart | f2h_irq0 | JTAG UART |
+| dipsw_pio | f2h_irq0 #0| 4 DIP switch inputs (falling edge) |
+| button_pio | f2h_irq0 #1| 4 push button inputs (either level) |
+| jtag_uart | f2h_irq0 #2| JTAG UART |
 
 ## Quartus build
   
