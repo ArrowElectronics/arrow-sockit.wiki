@@ -88,7 +88,7 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 ## Quartus build
   
-Use Quartus&reg; Prime Lite version 20.1. for the build. A full build should take between 25 to 60 minutes. 
+Use Quartus&reg; Prime Lite version 20.1. for the build. A full build should take between 25 to 60 minutes. The Build instructions will be described in a lter section,.
 
 The build will produce the following items:  
 
