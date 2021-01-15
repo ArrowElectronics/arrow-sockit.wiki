@@ -39,7 +39,7 @@ All of the peripherals will be added before any connections are made. Because th
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/ButtonPIO.png" width="400" />  
 
 - Click **Finish**  
-- Rename it **button_pio**   
+- Rename it **button_pio**. To do this, highlight the peripheral and either hit F2 or right-click and select _Rename_.    
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 
 
@@ -111,7 +111,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Click **Finish**.
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/SysID.png" width="400" />  
 
-- Highlight the System ID peripheral and either hit F2 or right-click and select _Rename_. Rename the peripheral to **sysid_qsys**.  
+- Rename the peripheral to **sysid_qsys**.  
 
 
 ## Add JTAG to Avalon Master Bridges
@@ -148,7 +148,7 @@ All of the peripherals will be added before any connections are made. Because th
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InSysSourceProbes.png" width="400" />  
 
 - Leave the default name **in_system_sources_probes_0**  
-- Double-Click in the Export column of **external_connections**, type "issp_hps_resets", then press the **enter** 
+- Double-Click in the Export column of **sources**, type "issp_hps_resets", then press the **enter** 
 
 ## Make System Connections 
 - At this point all the peripherals have been added to the system. The next step is to connect the clock, reset, master, and slave buses 
