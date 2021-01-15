@@ -152,7 +152,6 @@ All of the peripherals will be added before any connections are made. Because th
 
 ## Make System Connections 
 - At this point all the peripherals have been added to the system. The next step is to connect the clock, reset, master, and slave buses 
-- Use the diagram below to make these system connections
 - There are two methods for establishing a connection:
   1. By clicking the small circle that intersects the horizontal and vertical bus lines.
   2. Right-clicking the component, select _Connections_, and then select the bus(es) desired.
@@ -164,6 +163,7 @@ All of the peripherals will be added before any connections are made. Because th
 
 <br>
 
+- Use the diagram below to make these system connections
 - There are many connections, and for an orderly process of going about this it is recommended that the user start with the left-most vertical spine (clk_0.clk), go down making all connections, then go to the next vertical spine. 
 Note that there are several master buses that have no connections: hps_0.hsf_reset, hps_0.hsf_axi_master, and hps_0.f2h_irq1.
 
