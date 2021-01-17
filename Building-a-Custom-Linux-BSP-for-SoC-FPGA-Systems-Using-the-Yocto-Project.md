@@ -84,7 +84,6 @@ Yocto is complex and requires a good understanding of its concepts and tools. Th
 Hyper-links of key words have been provided in the pages that follow and provide a deeper explanation of their function based on the reference material listed above.
 
 
-__[Next- Getting Started](Getting-Started)__
-
-__[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
+__Next- [Getting Started](Getting-Started)__  
+__Return to - [Arrow SoC FPGA Workshops](https://github.com/ArrowElectronics/arrow-sockit/wiki)__
  
