@@ -106,7 +106,7 @@ This folder contains a Kconfig file. This provides additional build configuratio
 
 # Review custom u-boot recipe
 
-Open the file my_yocto_project/poky/meta-my-custom-soc-board/recipes-bsp/u-boot/[u-boot-socfpga_v2020.07.bb](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga_v2020.07.bb) in the default editor, gedit.
+Open the file socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/u-boot/[u-boot-socfpga_v2020.07.bb](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga_v2020.07.bb) in the default editor, gedit.
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-u-boot-recipe.png" width="800" /><br/><br/>
 
