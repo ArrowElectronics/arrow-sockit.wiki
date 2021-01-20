@@ -167,6 +167,6 @@ Run the qts_filter to take the sources from the handoff folder and the ones gene
 
 <br><br>
 
-__[Next Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
+__Next [Review the Linux Kernel recipe](review-the-linux-kernel-recipe)__
 
-__[Return to - Review FPGA configuration recipe](review-fpga-configuration-recipe)__
+__Return to - [Review FPGA configuration recipe](review-fpga-configuration-recipe)__
