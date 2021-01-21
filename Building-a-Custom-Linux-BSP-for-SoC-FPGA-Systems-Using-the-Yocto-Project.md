@@ -20,7 +20,7 @@ The following pages are dedicated to instructing the reader on how to publish a 
     1. [Change the Configuration to Build for a Specific Linux Kernel](customizing-your-build-for-specific-hardware#change-the-configuration-to-build-for-a-specific-linux-kernel)
     1. [Change the Configuration to set the number of Processor Threads](customizing-your-build-for-specific-hardware#change-the-configuration-to-set-the-number-of-processor-threads)
     1. [Add Your Layer to the Layer Configuration File](customizing-your-build-for-specific-hardware#add-your-layer-to-the-layer-configuration-file)
-    1. [Modify the configuration to target the Arrow SoCKit Development kit. Correct an Error in cyclone5.conf](customizing-your-build-for-specific-hardware#modify-the-configuration-to-target-the-arrow-sockit-development-kit-correct-an-error-in-cyclone5conf)
+    1. [Modify the configuration to target the Arrow SoCKit Development kit.](customizing-your-build-for-specific-hardware#modify-the-configuration-to-target-the-arrow-sockit-development-kit)
     1. [Rebuild](customizing-your-build-for-specific-hardware#rebuild)
     1. [Copy the Linux image to a micro SD card.](customizing-your-build-for-specific-hardware#copy-the-linux-image-to-a-micro-sd-card)
     1. [Connect to the target terminal](customizing-your-build-for-specific-hardware#connect-to-the-target-terminal)
