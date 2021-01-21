@@ -120,7 +120,7 @@ This action opens the **HPS** configuration window. Make the following changes:
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_board_settings.png" width="500" />  
 <br><br>  
 
-- Close the HPS configuration window by clicking the 'x' in the Parameters tab at the top.
+- Close the HPS configuration window by clicking the **Finish** button.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps.png" width="800" />  
 <br><br>  
