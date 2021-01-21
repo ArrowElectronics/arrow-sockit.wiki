@@ -46,7 +46,7 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
      $ cd build
      $ bitbake-layers add-layer ../meta-altera
 
-## Modify the configuration to target the Arrow SoCKit Development kit. Correct an Error in cyclone5.conf
+## Modify the configuration to target the Arrow SoCKit Development kit.
 
 The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the SoCKit.
 
@@ -59,11 +59,7 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
 
         UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
 
-4. Navigate to line 16. There is a name mismatch for the deo nano board. Modify this to the following so the Yocto build does not error out.
-
-        socfpga_cyclone5_deo_sockit.dtb
-
-5. Save the file
+4. Save the file
 
 
 ## Rebuild
