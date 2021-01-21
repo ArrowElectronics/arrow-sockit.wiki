@@ -21,7 +21,6 @@ Before you can use a layer during a build, you must add it to your bblayers.conf
 
 First remove the meta-altera layer used previously. Use the bitbake-layers add-layer command to add the layer to the configuration file:
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/build
         $ bitbake-layers remove-layer ../meta-altera
         $ bitbake-layers add-layer ../meta-my-custom-soc-board
 
