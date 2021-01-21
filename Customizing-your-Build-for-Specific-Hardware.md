@@ -43,7 +43,7 @@ Before you can use a layer during a build, you must add it to your bblayers.conf
 
 Use the bitbake-layers add-layer command to add the layer to the configuration file:
 
-     $ cd ../build
+     $ cd build
      $ bitbake-layers add-layer ../meta-altera
      $ cd ..
 
