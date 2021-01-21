@@ -26,7 +26,7 @@ The devicetree source is hierarchical and uses a number of files. The custom soc
 <br/><br/>
 | __File__ | __Description__ |
 | --- | --- |
-| [socfpga_cyclone5_my_custom_soc_board.dts](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-kernel/linux/config/devicetree/socfpga_cyclone5_my_custom_soc_board.dts) | custom, board specific, top level. enables selected HPS peripherals |
+| [socfpga_cyclone5_my_custom_soc_board.dts](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-kernel/linux/config/devicetree/socfpga_cyclone5_my_custom_soc_board.dts) | custom, board specific, top level. enables selected HPS peripherals |
 | [socfpga_cylone5.dtsi](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/arch/arm/boot/dts/socfpga_cyclone5.dtsi) | basic system setup for linux | 
 | [socfpga.dtsi](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/arch/arm/boot/dts/socfpga.dtsi) | defines all HPS peripherals | 
 | [my_custom_soc_board_fpga.dtsi](https://github.com/arrow-socfpga/meta-my-custom-soc-board/blob/warrior-sockit/recipes-kernel/linux/config/devicetree/my_custom_soc_board_fpga.dtsi) | defines all custom FPGA peripherals. declares fpga_leds |
