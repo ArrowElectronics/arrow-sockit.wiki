@@ -45,7 +45,6 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
 
      $ cd build
      $ bitbake-layers add-layer ../meta-altera
-     $ cd ..
 
 ## Modify the configuration to target the Arrow SoCKit Development kit. Correct an Error in cyclone5.conf
 
