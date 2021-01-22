@@ -110,7 +110,7 @@ Open the file socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/u
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/custom-u-boot-recipe.png" width="800" /><br/><br/>
 
-The _**files**_ sub-directory referenced in the recipe above, contains all the created or modified files necessary to facilitate building u-boot for the custom board. The reader will review the files identifying necessary additions or modifications. The u-boot scripts declares the files in the local files sub-directory. It creates a qts folder in the u-boot source directory. Lastly it copies the files to their respective directories in the u-boot source folder.
+The _**files**_ [sub-directory](https://github.com/arrow-socfpga/socfpga-workshop/tree/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files) referenced in the recipe above, contains all the created or modified files necessary to facilitate building u-boot for the custom board. The reader will review the files identifying necessary additions or modifications. The u-boot scripts declares the files in the local files sub-directory. It creates a qts folder in the u-boot source directory. Lastly it copies the files to their respective directories in the u-boot source folder.
 
 ## Review the source files
 
