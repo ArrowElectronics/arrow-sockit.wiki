@@ -35,7 +35,7 @@ The custom Yocto Layer will provide recipes to customize all five of these requi
 | conf| custom Machine definition |
 | recipes-bsp| BSP recipes for u-boot and FPGA configuration|
 | recipes-images| rootfs build recipes |
-| recipes-kernel| Linux Kernel recipes |
+| recipes-kernel| Linux Kernel recipes & Device tree |
 | wic| SD Card image partition definition |
 
 <br><br>
