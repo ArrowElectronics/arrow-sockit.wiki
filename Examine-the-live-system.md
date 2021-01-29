@@ -50,7 +50,7 @@ Examine fpga_led0 features
 
         $ ls /sys/class/leds/fpga_led0
 
-The compatible - "gpio-leds" statement in the devicetree directs Linux to load the [appropriate driver](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/drivers/leds/leds-gpio.c) at boot time.
+The compatible "gpio-leds" statement in the [devicetree](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-kernel/linux/config/devicetree/my_custom_soc_board_fpga.dtsi) on line 129 directs Linux to load the [appropriate driver](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/drivers/leds/leds-gpio.c) at boot time.
 
 ## Modify the fpga_leds state
 
