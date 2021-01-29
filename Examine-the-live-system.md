@@ -34,7 +34,7 @@ The devicetree source is hierarchical and uses a number of files. The custom soc
 
 ## Examine the devicetree
 
-At boot time the devicetree is loaded into memory by the bootloader and then parsed by the Linux kernel during boot. It is useful to examine the kernel view the devicetree in a live system.
+At boot time the devicetree is loaded into memory by the bootloader and then parsed by the Linux kernel during boot. It is useful to examine the kernel to view the devicetree in a live system.
 
 Login to the Linux system. Use 'root' at the login prompt.
 
