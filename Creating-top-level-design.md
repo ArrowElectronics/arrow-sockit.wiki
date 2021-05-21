@@ -18,7 +18,7 @@
 - Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
    - At the tcl prompt, type 
  
-    `$ cd ~/socfpga-workshop/sockit_ghrd`      
+    `$ cd ~/socfpga-workshop/socfpga_hw_workshop/sockit_ghrd`      
     `$ source sockit_ghrd_assign.tcl`
 
 - This will assign all pins for the project. There are a few hundred so this will take a few minutes to complete.
