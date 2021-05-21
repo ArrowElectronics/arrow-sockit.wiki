@@ -98,7 +98,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Change the _IRQ_PORT_COUNT_ to 3
 - Leave the rest of the setting at their default
 - Click **Finish**
-<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InterruptCapture.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/InterruptLatencyCounter.png" width="400" />  
 
 - Rename it **ILC**
 
