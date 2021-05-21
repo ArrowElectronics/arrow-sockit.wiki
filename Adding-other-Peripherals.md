@@ -19,7 +19,7 @@ All of the peripherals will be added before any connections are made. Because th
 
 ## Add Avalon MM Pipeline Bridge
 - Type "pipeline" in the IP Catalog search bar to filter the component library
-- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **Avaon-MM Pipeline Bridge** 
+- In the _IP Catalog_ under _Basic Functions > Bridges and Adaptors > Memory Mapped_ find the **Avlaon-MM Pipeline Bridge** 
 - Double-click it to add it to the **System Contents**
 - The dialog box for the component settings will be displayed
 - Check the box for _Use automatically-determined address width_
