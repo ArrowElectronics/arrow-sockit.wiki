@@ -11,7 +11,7 @@
 
 ## Overview
 
-System Console is an FPGA system debugging tool that is part of the Quartus II package.
+System Console is an FPGA system debugging tool that is part of the Quartus Prime package.
 
 This page demonstrates how to use the System Console to control the development board peripherals:
    * Turn LEDs on and off
@@ -39,9 +39,9 @@ For more information about System Console, refer to
 
 ## Start System Console
 
-1. In Quartus II, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
+1. In Quartus Prime, go to *File -&gt; Open Project* and select the file *~/sockit_ghrd/sockit_ghrd_top.qpf*
 
-2. In Quartus II, open the System Console window by going to Tools --> System Debugging Tools --> System Console
+2. In Quartus Prime, open the System Console window by going to Tools --> System Debugging Tools --> System Console
 
 <img src="https://github.com/ArrowElectronics/arrow-sockit/blob/master/hardware_lab/system-console-started.png" width="900" />
 
